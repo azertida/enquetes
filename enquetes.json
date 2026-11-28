@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-27T18:30:06.420762+00:00",
-  "window_start": "2026-11-27",
-  "window_end": "2026-12-04",
+  "generated_at": "2026-11-28T14:26:49.876948+00:00",
+  "window_start": "2026-11-28",
+  "window_end": "2026-12-05",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,139 +13,11 @@
   ],
   "missing_channels": [],
   "series_count": 65,
-  "count": 54,
+  "count": 53,
   "programmes": [
     {
-      "start": "2026-11-27T13:25:00+00:00",
-      "stop": "2026-11-27T14:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Mascarade",
-      "description": "Lors de la fête des Grenats, des hommes habillés en paille, les Grenats (ouvriers, employés...) en poursuivent d'autres habillés en blanc (patrons, médecins...) et tentent de les salir avec des torchons imbibés de lie de vin. Un blanc reste à terre, mort : Bruno, le président du carnaval. Qui peut bien en vouloir à cette figure tant aimée du village ? Les avis sont partagés. Paul pense que le meurtrier est un blanc. Léa n'est pas d'accord, il est plus discret d'être en Grenat pour tuer un blanc comme Bruno. Qui aura raison ? Pourquoi a-t-on tué Bruno ?",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "4.9.0/1",
-        "onscreen": "S05E10"
-      }
-    },
-    {
-      "start": "2026-11-27T14:25:00+00:00",
-      "stop": "2026-11-27T15:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Avant l'oubli - 1",
-      "description": "Léa Soler rentre de vacances avec la volonté d'être heureuse pour Paul, son ex-mari et de reprendre sa vie en main. Mais très vite, la commandante se rend compte qu'entre les bonnes résolutions et leur mise en pratique, il y a un gouffre...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "4.10.0/1",
-        "onscreen": "S05E11"
-      }
-    },
-    {
-      "start": "2026-11-27T15:25:00+00:00",
-      "stop": "2026-11-27T16:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Avant l'oubli - 2",
-      "description": "Léa Soler rentre de vacances avec la volonté d'être heureuse pour Paul, son ex-mari et de reprendre sa vie en main. Mais très vite, la commandante se rend compte qu'entre les bonnes résolutions et leur mise en pratique, il y a un gouffre...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "4.11.0/1",
-        "onscreen": "S05E12"
-      }
-    },
-    {
-      "start": "2026-11-27T20:10:00+00:00",
-      "stop": "2026-11-27T21:05:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "La forêt",
-      "description": "Entre Paris et Tokyo, Astrid, Raphaëlle et l'inspectrice japonaise Reiko Kondo unissent leurs forces pour faire éclater la vérité sur la mort d'Apu Tanaka. Fausses identités.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "6.1.0/1",
-        "onscreen": "S07E02"
-      }
-    },
-    {
-      "start": "2026-11-27T21:05:00+00:00",
-      "stop": "2026-11-27T22:00:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Le pensionnat",
-      "description": "Astrid et Raphaëlle enquêtent sur le décès d'un élève dans un pensionnat, découvrant un lien avec l'affaire Odin, ce qui complique leur investigation.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "5.1.0/1",
-        "onscreen": "S06E02"
-      }
-    },
-    {
-      "start": "2026-11-27T22:00:00+00:00",
-      "stop": "2026-11-27T22:50:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "L'oeil du dragon",
-      "description": "Un diamant exceptionnel est exposé à Paris mais le jour de l'ouverture au public, le responsable de la sécurité est retrouvé mort, le crâne fracassé. Quant au diamant, il a mystérieusement disparu...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "3.0.0/1",
-        "onscreen": "S04E01"
-      }
-    },
-    {
-      "start": "2026-11-27T22:50:00+00:00",
-      "stop": "2026-11-27T23:50:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Les 1001 Nuits",
-      "description": "Le corps d'un homme d'origine iranienne est retrouvé chez lui carbonisé. Combustion spontanée ou crime diabolique ? Astrid et Raphaëlle découvrent rapidement qu'il vivait sous une fausse identité....",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "3.1.0/1",
-        "onscreen": "S04E02"
-      }
-    },
-    {
-      "start": "2026-11-27T23:50:00+00:00",
-      "stop": "2026-11-28T01:25:00+00:00",
-      "channel": "France 2",
-      "title": "Capitaine Marleau",
-      "subtitle": "Chambre avec vue",
-      "description": "Catherine Rougemont, une ancienne policière qui gère un hôtel en bord de mer, est victime d'une tentative de meurtre. Enfermée dans sa grange en feu, elle a été sauvée in extremis par sa cuisinière. Marleau, qui a été naguère sa stagiaire, est convaincue que Catherine connaît l'auteur. Mais cette dernière demeure mutique pour protéger ses pensionnaires, des femmes battues qu'elle héberge, mais également son petit-fils de 16 ans, Gabriel.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Capitaine Marleau",
-      "episode_nums": {
-        "xmltv_ns": "1.0.0/1",
-        "onscreen": "S02E01"
-      }
-    },
-    {
-      "start": "2026-11-28T13:49:00+00:00",
-      "stop": "2026-11-28T15:30:00+00:00",
+      "start": "2026-11-28T13:46:00+00:00",
+      "stop": "2026-11-28T15:27:00+00:00",
       "channel": "La Une",
       "title": "Meurtres à Etretat",
       "subtitle": "",
@@ -157,8 +29,8 @@
       "episode_nums": {}
     },
     {
-      "start": "2026-11-28T15:30:00+00:00",
-      "stop": "2026-11-28T16:33:00+00:00",
+      "start": "2026-11-28T15:27:00+00:00",
+      "stop": "2026-11-28T16:30:00+00:00",
       "channel": "La Une",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "Retour vers le passé",
@@ -173,8 +45,8 @@
       }
     },
     {
-      "start": "2026-11-28T16:33:00+00:00",
-      "stop": "2026-11-28T17:34:00+00:00",
+      "start": "2026-11-28T16:30:00+00:00",
+      "stop": "2026-11-28T17:31:00+00:00",
       "channel": "La Une",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "Génération libérée",
@@ -269,7 +141,7 @@
       }
     },
     {
-      "start": "2026-11-28T21:34:00+00:00",
+      "start": "2026-11-28T21:33:00+00:00",
       "stop": "2026-11-28T22:29:00+00:00",
       "channel": "La Une",
       "title": "Astrid et Raphaëlle",
@@ -363,7 +235,7 @@
     },
     {
       "start": "2026-11-29T16:39:00+00:00",
-      "stop": "2026-11-29T17:41:00+00:00",
+      "stop": "2026-11-29T17:40:00+00:00",
       "channel": "La Une",
       "title": "Munch",
       "subtitle": "Destins croisés - 1",
@@ -859,6 +731,118 @@
       "episode_nums": {
         "xmltv_ns": "6.5.0/1",
         "onscreen": "S07E06"
+      }
+    },
+    {
+      "start": "2026-12-04T13:35:00+00:00",
+      "stop": "2026-12-04T14:35:00+00:00",
+      "channel": "France 3",
+      "title": "Tandem",
+      "subtitle": "On ne joue pas avec le feu",
+      "description": "Plongez au cœur d'une divorce party qui tourne au cauchemar quand un strip-teaser habillé en pompier est retrouvé mort. Qui était cet homme au charme enflammé, se faisant appeler Jo Fire? Paul et Léa remontent jusqu'à sa caserne d'affectation... Mais qui pourrait en vouloir à ce héros du feu? Les conséquences d'une intervention qui a mal tourné ou un règlement de compte personnel ? Les révélations brûlantes ne font que commencer.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tandem",
+      "episode_nums": {
+        "xmltv_ns": "6.0.0/1",
+        "onscreen": "S07E01"
+      }
+    },
+    {
+      "start": "2026-12-04T14:35:00+00:00",
+      "stop": "2026-12-04T15:25:00+00:00",
+      "channel": "France 3",
+      "title": "Tandem",
+      "subtitle": "A couteaux tirés",
+      "description": "Lorsqu'un homme affirme avoir échappé à une tentative de meurtre et accuse l'ex-mari de sa compagne, la gendarmerie ne prête pas attention à cette affirmation, car les deux ex-conjoints se déchirent pour obtenir la garde de leur fils et s'accusent mutuellement des pires horreurs. Cependant, la situation prend une tournure dramatique lorsque l'homme est retrouvé assassiné le soir-même. Les deux ex-conjoints s'accusent mutuellement, mais qui dit la vérité ? Et si la vérité était bien plus complexe qu'elle n'y paraissait ? Une enquête fascinante commence alors pour découvrir la vérité cachée derrière cette guerre acharnée pour la garde de leur enfant.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tandem",
+      "episode_nums": {
+        "xmltv_ns": "6.1.0/1",
+        "onscreen": "S07E02"
+      }
+    },
+    {
+      "start": "2026-12-04T15:25:00+00:00",
+      "stop": "2026-12-04T16:25:00+00:00",
+      "channel": "France 3",
+      "title": "Tandem",
+      "subtitle": "Terre promise",
+      "description": "Lorsqu'une main sectionnée est retrouvée sur une plage isolée, Paul est confronté à un mystère insondable : qui est le propriétaire de cette main et où est le reste du corps ? Les premières constatations de Frank révèlent que le propriétaire de la main était déjà mort avant que celle-ci ne soit sectionnée et que la main a été immergée dans de l'eau douce avant d'être jetée dans l'eau salée. Qui pourrait être assez sinistre pour mutiler un corps de cette manière ? Et pourquoi ? L'enquêteur doit trouver des réponses avant que le tueur ne frappe à nouveau.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tandem",
+      "episode_nums": {
+        "xmltv_ns": "6.2.0/1",
+        "onscreen": "S07E03"
+      }
+    },
+    {
+      "start": "2026-12-04T19:59:00+00:00",
+      "stop": "2026-12-04T21:45:00+00:00",
+      "channel": "La Une",
+      "title": "Le voyageur",
+      "subtitle": "La femme oubliée",
+      "description": "En ce début de printemps, Élise Macéna intervient à nouveau en faveur de Kandinsky, tombé dans les griffes de l'IGPN. Le Voyageur ne sait plus comment remercier cet ange protecteur. Il s'étonne qu'une riche héritière consacre toute sa vie à une activité de commissaire. Macéna finit par lui dévoiler son secret, et la raison, pour laquelle elle est devenue policière : Anita Favreau, sa mère, a été assassinée, alors qu'elle était âgée de huit ans. Le crime n'a jamais été élucidé. Ayant la conviction, qu'Élise Macéna ne sera jamais délivrée de ce drame tant que l'affaire ne sera pas résolue, et malgré les protestations de la commissaire qui considère impossible de résoudre un crime aussi ancien, Kandinsky se rend dans le Jura, à Mérivel, un village en bordure d'un lac aux eaux émeraudes. Le policier va s'immerger dans le petit monde d'Anita, une libraire, généreuse et altruiste. Mais qui donc a bien pu assassiner une femme aussi attachante, et surtout pourquoi ?",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Le Voyageur",
+      "episode_nums": {
+        "xmltv_ns": "2.3.0/1",
+        "onscreen": "S03E04"
+      }
+    },
+    {
+      "start": "2026-12-04T20:10:00+00:00",
+      "stop": "2026-12-04T21:00:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "La bombe écarlate",
+      "description": "Un tueur au visage couvert d'un masque à gaz sème la panique en abandonnant ses victimes, le visage peint en rouge. C'est Nicolas Perran, désormais commandant, qui est chargé de l'affaire. Il est rassuré de l'aide et du soutien d'Astrid, pendant que Raphaëlle peine à décoller du canapé. En suivant la piste d'un ancien camp de vacances, l'enquête de l'équipe fait peu à peu ressurgir une sordide machination criminelle...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "6.2.0/1",
+        "onscreen": "S07E03"
+      }
+    },
+    {
+      "start": "2026-12-04T21:00:00+00:00",
+      "stop": "2026-12-04T21:55:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Le boli maudit",
+      "description": "Une statuette africaine ensanglantée est retrouvée près du corps sans vie d'Adrien Dorval, un ingénieur retraité de 65 ans qui avait ouvert un atelier de poterie. Le médecin légiste constate que le torse de la victime a été entaillé post-mortem. Fait étrange : la statuette n'est pas l'arme du crime. Adrien Dorval a en effet été tué avec un rouleau à argile retrouvé dans une poubelle à proximité de la scène de crime. L'enquête met progressivement Astrid et Raphaëlle sur la piste d'une vengeance machiavélique. La policière et la documentaliste ne sont pas au bout de leur surprises. Par ailleurs, Raphaëlle craint d'être mise au placard...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "5.2.0/1",
+        "onscreen": "S06E03"
+      }
+    },
+    {
+      "start": "2026-12-04T21:55:00+00:00",
+      "stop": "2026-12-04T22:45:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "30.000 pieds",
+      "description": "Un tueur en série rapatrié en avion sous la surveillance de Raphaëlle, meurt durant le vol, victime d'un mystérieux accident de décompression. Aidée par Astrid au téléphone, Raphaëlle trouve la preuve qu'il s'agit d'un assassinat et que le coupable est parmi les passagers. Raphaëlle va devoir mener une enquête tout en finesse pour découvrir qui a tué et aussi quels sont les motifs du crime. Est-ce une vengeance ou un acte plus complexe perpétré en plein vol au vu et au su de tous.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "3.2.0/1",
+        "onscreen": "S04E03"
       }
     }
   ]
