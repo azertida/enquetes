@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T17:14:00.120673+00:00",
-  "window_start": "2026-11-28",
-  "window_end": "2026-12-05",
+  "generated_at": "2026-11-29T14:28:42.254309+00:00",
+  "window_start": "2026-11-29",
+  "window_end": "2026-12-06",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,197 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 65,
-  "count": 53,
+  "count": 47,
   "programmes": [
-    {
-      "start": "2026-11-28T13:46:00+00:00",
-      "stop": "2026-11-28T15:27:00+00:00",
-      "channel": "La Une",
-      "title": "Meurtres à Etretat",
-      "subtitle": "",
-      "description": "Etretat, station balnéaire huppée du Pays des Hautes Falaises, vit sereinement jusqu'au jour où Gilbert Maréchal, grand notable local, est retrouvé mort après être tombé des falaises. La police retrouve une lettre de suicide sur lui, mais tout porte à croire qu'il s'agit d'un meurtre...Karine et Victor sont en charge de l'enquête alors que des secrets familiaux planent sur le clan Maréchal... Sans compter que Gilbert, fervent religieux, a légué sa fortune à une abbaye dont l'une des nonnes a disparu le jour même de sa mort...Ces deux affaires sont-elles liées ?Qui pouvait en vouloir à Gilbert Maréchal, homme apprécié de tous, généreux et dévoué ?",
-      "category": "Drama",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {}
-    },
-    {
-      "start": "2026-11-28T15:27:00+00:00",
-      "stop": "2026-11-28T16:30:00+00:00",
-      "channel": "La Une",
-      "title": "Léo Mattéï, brigade des mineurs",
-      "subtitle": "Retour vers le passé",
-      "description": "Le squelette d'une fillette de douze ans est déterré dans le bois de Vincennes. Le corps semble être sous terre depuis trois ans. Trois filles peuvent correspondre dont celle de Mattéï, disparue il y a trois ans...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Léo Mattéi",
-      "episode_nums": {
-        "xmltv_ns": "2.4.0/1",
-        "onscreen": "S03E05"
-      }
-    },
-    {
-      "start": "2026-11-28T16:30:00+00:00",
-      "stop": "2026-11-28T17:31:00+00:00",
-      "channel": "La Une",
-      "title": "Léo Mattéï, brigade des mineurs",
-      "subtitle": "Génération libérée",
-      "description": "Une jeune fille de seize ans, Marie, s'enfuit en pleine nuit, pieds nus, avant de s'évanouir. Elle est amenée à l'hôpital où l'on découvre qu'elle n'a plus de sous-vêtements. Par ailleurs, elle porte des traces de coups. Elle vient très probablement d'être victime de viol.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Léo Mattéi",
-      "episode_nums": {
-        "xmltv_ns": "2.5.0/1",
-        "onscreen": "S03E06"
-      }
-    },
-    {
-      "start": "2026-11-28T19:48:00+00:00",
-      "stop": "2026-11-28T21:28:00+00:00",
-      "channel": "La Une",
-      "title": "Alexandra Ehle",
-      "subtitle": "Faux semblants",
-      "description": "Une femme est retrouvée dans la salle des miroirs d'un musée. Son image se reflète à l'infini, accentuant le morbide de la scène. Quand Antoine se rend à son adresse, surprise : la victime est devant lui, en vie. Mais alors qui est le corps mystérieux sur la table d'autopsie d'Alex ? Le mystère s'épaissit quand Alex réalise que la victime s'était fait refaire le nez et le menton en quelques mois seulement. Des opérations très lourdes pour devenir le sosie d'une autre. Mais dans quel but ? En parallèle, Alex tombe sur une bucket-list qu'elle s'était écrite ado. Se trouvant devenue un peu trop \" normale \", elle décide de l'exaucer avec l'aide de son ancien meilleur pote, Jérôme Babonneau...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Alexandra Ehle",
-      "episode_nums": {
-        "xmltv_ns": "6.1.0/1",
-        "onscreen": "S07E02"
-      }
-    },
-    {
-      "start": "2026-11-28T20:00:00+00:00",
-      "stop": "2026-11-28T20:30:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Maloney",
-      "subtitle": "Ruée vers l'or",
-      "description": "Les enquêtes rocambolesques du détective Philip Maloney, un privé bourru qui mène ses investigations avec esprit et malice. D'après les pièces radiophoniques cultes de l'auteur suisse Roger Graf.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Maloney",
-      "episode_nums": {
-        "xmltv_ns": "0.7.0/1",
-        "onscreen": "S01E08"
-      }
-    },
-    {
-      "start": "2026-11-28T20:10:00+00:00",
-      "stop": "2026-11-28T21:40:00+00:00",
-      "channel": "France 3",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres à Tournai",
-      "description": "Un bras avec un tatouage d'abeille est retrouvé sous le Pont des Trous à Tournai. Le bras a pu dériver longtemps sur l'Escaut avant d'être retrouvé sous le pont. Compte tenu de cette incertitude sur le lieu du crime, Mathilde, inspectrice de Tournai, se voit assistée de Vincent, un policier français. Leur enquête va les mener sur le fil de l'Escaut, dans le milieu des bateliers et sur les traces d'une abeille mystérieuse, symbole de Tournai hérité de Childéric Ier, roi des Francs, à l'époque où la ville était la capitale du Royaume de France...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "10.9.0/1",
-        "onscreen": "S11E10"
-      }
-    },
-    {
-      "start": "2026-11-28T20:30:00+00:00",
-      "stop": "2026-11-28T20:58:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Maloney",
-      "subtitle": "L'enveloppe",
-      "description": "Les enquêtes rocambolesques du détective Philip Maloney, un privé bourru qui mène ses investigations avec esprit et malice. D'après les pièces radiophoniques cultes de l'auteur suisse Roger Graf.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Maloney",
-      "episode_nums": {
-        "xmltv_ns": "0.8.0/1",
-        "onscreen": "S01E09"
-      }
-    },
-    {
-      "start": "2026-11-28T20:58:00+00:00",
-      "stop": "2026-11-28T21:31:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Maloney",
-      "subtitle": "Sale affaire",
-      "description": "Les enquêtes rocambolesques du détective Philip Maloney, un privé bourru qui mène ses investigations avec esprit et malice. D'après les pièces radiophoniques cultes de l'auteur suisse Roger Graf.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Maloney",
-      "episode_nums": {
-        "xmltv_ns": "0.9.0/1",
-        "onscreen": "S01E10"
-      }
-    },
-    {
-      "start": "2026-11-28T21:33:00+00:00",
-      "stop": "2026-11-28T22:29:00+00:00",
-      "channel": "La Une",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "La bombe écarlate",
-      "description": "Un tueur au visage couvert d'un masque à gaz sème la panique en abandonnant ses victimes, le visage peint en rouge. En suivant la piste d'un ancien camp de vacances, l'enquête d'Astrid et Raphaëlle fait peu à peu ressurgir une sordide machination criminelle...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "6.2.0/1",
-        "onscreen": "S07E03"
-      }
-    },
-    {
-      "start": "2026-11-28T21:40:00+00:00",
-      "stop": "2026-11-28T23:15:00+00:00",
-      "channel": "France 3",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres à la Pointe du Raz",
-      "description": "Le corps d'une vieille femme est retrouvé échoué sur la plage, au pied de la Pointe du Raz. Alors que les premiers éléments de l'enquête semble se diriger vers une noyade, la piste du meurtre est finalement envisagée. Cette affaire criminelle réveille une vielle légende Bretonne encore particulièrement répandue dans la région. Il s'agit de l'histoire d'Ankou, un ouvrier de la mort, qui vient à bord de sa charrette, recueillir les âmes des défunts pour les faire passer sur l'autre rive. Les enquêteurs cherchent à comprendre qui joue ainsi sur les peurs des habitants...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "7.6.0/1",
-        "onscreen": "S08E07"
-      }
-    },
-    {
-      "start": "2026-11-28T21:49:00+00:00",
-      "stop": "2026-11-28T23:22:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Poulets grillés",
-      "subtitle": "Les secrets de l'hôtel",
-      "description": "Qui a tué Sofia Popova, la femme de ménage du charmant hôtel tenu par la famille Leroy ? Une nouvelle enquête pour la 4e brigade.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Poulets grillés",
-      "episode_nums": {
-        "xmltv_ns": "1.2.0/1",
-        "onscreen": "S02E03"
-      }
-    },
-    {
-      "start": "2026-11-28T22:29:00+00:00",
-      "stop": "2026-11-28T23:32:00+00:00",
-      "channel": "La Une",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Le livre de Thot",
-      "description": "Une femme est retrouvée morte dans les sous-sols d'une église copte, embaumée comme une momie par un jeune homme qui réussit à s'échapper. Peu à peu, l'enquête oriente les recherches vers un mystérieux livre de l'Égypte antique qui renfermerait les secrets de l'immortalité...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "6.3.0/1",
-        "onscreen": "S07E04"
-      }
-    },
     {
       "start": "2026-11-29T14:29:00+00:00",
       "stop": "2026-11-29T16:00:00+00:00",
@@ -843,6 +654,99 @@
       "episode_nums": {
         "xmltv_ns": "3.2.0/1",
         "onscreen": "S04E03"
+      }
+    },
+    {
+      "start": "2026-12-05T13:50:00+00:00",
+      "stop": "2026-12-05T15:34:00+00:00",
+      "channel": "La Une",
+      "title": "Meurtres au Mont Ventoux",
+      "subtitle": "",
+      "description": "À l'occasion des obsèques de son oncle, Alexia Méjean dite Alex, trente-huit ans, retourne dans son village natal où elle suscite visiblement la méfiance... Elle est pressée de vendre la belle propriété dont elle hérite, avec ses truffières qui ont fait la richesse de son oncle et qui sont aujourd'hui l'objet de toutes les convoitises. Vingt-cinq ans plus tôt, Alex alors adolescente s'était publiquement rebellée contre les superstitions locales liées au Drac, un dragon maléfique qui se cacherait dans les eaux d'une source voisine. Le lendemain matin, sa meilleure amie était retrouvée morte, le visage lacéré. Alex, accusée d'avoir défié le Drac, avait alors été éloignée du village par ses parents. Quand elle apprend que son oncle n'est pas mort de mort naturelle, Alex décide de rester. D'autant que d'autres décès récents sont tout aussi suspects. C'est Marc Messac, Son amour de jeunesse devenu officier de gendarmerie, qui est chargé de l'enquête...",
+      "category": "Mystery",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {}
+    },
+    {
+      "start": "2026-12-05T15:34:00+00:00",
+      "stop": "2026-12-05T16:38:00+00:00",
+      "channel": "La Une",
+      "title": "Léo Mattéï, brigade des mineurs",
+      "subtitle": "La déchirure",
+      "description": "Lucie Dervin est une mère heureuse. Mais un après-midi, alors qu'elle accompagne sa fille, Iris, au parc en bas de chez elle, celle-ci se fait kidnapper sous ses yeux. La police parvient à arrêter la voleuse qui prétend que Iris est sa fille à elle, enlevée à sa naissance dans la clinique où elle a accouché... La Brigade des Mineurs est saisie. A quelle famille appartient Iris ? Dervin ou Mosquera ? Mattéi et son équip A quelle famille appartient Iris ? Dervin ou Mosquera ? Mattéi et son équipe se retrouvent à gérer l'enquête la plus délicate de leur histoire.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Léo Mattéi",
+      "episode_nums": {
+        "xmltv_ns": "3.1.0/1",
+        "onscreen": "S04E02"
+      }
+    },
+    {
+      "start": "2026-12-05T16:38:00+00:00",
+      "stop": "2026-12-05T17:38:00+00:00",
+      "channel": "La Une",
+      "title": "Léo Mattéï, brigade des mineurs",
+      "subtitle": "Un homme en colère",
+      "description": "Au cœur d'une forêt, Guillard, flic à la BRB, exhume un sac rempli de billets de banque et découvre le cadavre d'une jeune fille... Anéanti, il réenterre le tout avec un air déterminé. Au même moment, il est appelé par la Brigade des Mineurs car le fils de son actuelle compagne vient d'agresser un copain de classe avec un couteau de combat. Furieux, Guillard fonce à la Brigade faire libérer le gamin. Sous la pression d Sous la pression de ce grand flic, Mattéi accepte de libérer le gamin, mais décide d'enquêter discrètement sur Guillard qui semble avoir des choses à cacher.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Léo Mattéi",
+      "episode_nums": {
+        "xmltv_ns": "3.0.0/1",
+        "onscreen": "S04E01"
+      }
+    },
+    {
+      "start": "2026-12-05T19:51:00+00:00",
+      "stop": "2026-12-05T21:35:00+00:00",
+      "channel": "La Une",
+      "title": "Alexandra Ehle",
+      "subtitle": "Message pour l'éternité",
+      "description": "Une momie non répertoriée est retrouvée dans les réserves du musée archéologique de Bordeaux. Il s'agit de François Von Kert, brillant archéologue et président de l'Université de Lettres de Bordeaux, qui a disparu depuis 70 jours. En l'autopsiant, Alex, aidée de Paolo, un jeune et charmant spécialiste de la momification, découvre que la technique employée par le meurtrier est clairement celle d'un expert qui connait parfaitement les rituels de la mythologie égyptienne. Dès lors, Alex s'interroge sur les motivations du meurtrier : pourquoi avoir choisi une technique aussi difficile pour faire disparaître le corps ? D'autant plus que cette technique présente un risque non négligeable de laisser des traces d'ADN... Qu'est-ce qui a poussé le tueur à un geste aussi fou ?",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Alexandra Ehle",
+      "episode_nums": {
+        "xmltv_ns": "4.0.0/1",
+        "onscreen": "S05E01"
+      }
+    },
+    {
+      "start": "2026-12-05T21:40:00+00:00",
+      "stop": "2026-12-05T22:34:00+00:00",
+      "channel": "La Une",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Sainte-Honorine",
+      "description": "Un batelier est retrouvé mort assassiné sur sa péniche, le long des quais de la Seine. L'enquête oriente progressivement les recherches sur la piste d'une terrible vengeance...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "6.4.0/1",
+        "onscreen": "S07E05"
+      }
+    },
+    {
+      "start": "2026-12-05T22:34:00+00:00",
+      "stop": "2026-12-05T23:30:00+00:00",
+      "channel": "La Une",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Les survivants",
+      "description": "Le corps d'un père de famille est retrouvé en pleine forêt, tué par une flèche. L'affaire se corse pour nos enquêteurs lorsqu'ils découvrent que la victime était adepte du survivalisme...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "6.5.0/1",
+        "onscreen": "S07E06"
       }
     }
   ]
