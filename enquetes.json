@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T17:13:28.067240+00:00",
-  "window_start": "2026-11-29",
-  "window_end": "2026-12-06",
+  "generated_at": "2026-11-30T17:17:34.420308+00:00",
+  "window_start": "2026-11-30",
+  "window_end": "2026-12-07",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -15,67 +15,6 @@
   "series_count": 65,
   "count": 47,
   "programmes": [
-    {
-      "start": "2026-11-29T14:29:00+00:00",
-      "stop": "2026-11-29T16:00:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Meurtres en Gironde",
-      "subtitle": "",
-      "description": "Éliane Caron, militante écologique, a été assassinée. À côté du cadavre se trouve une édition rare du célèbre roman « Thérèse Desqueroux » de François Mauriac, natif de la région.",
-      "category": "Mystery",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {}
-    },
-    {
-      "start": "2026-11-29T14:45:00+00:00",
-      "stop": "2026-11-29T16:20:00+00:00",
-      "channel": "France 3",
-      "title": "Alex Hugo",
-      "subtitle": "La balade sauvage",
-      "description": "Alex est averti de la fugue de deux jeunes garçons de 12 et 10 ans, partis avec un pistolet volé à leur père, un militaire fraîchement rentré du Mali. Pour Alex, cette histoire a une résonance particulière. Ces deux enfants seuls dans la nature, avec une arme à feu, dont ils ne mesurent pas la dangerosité, lui est insupportable et monopolise toute son attention...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Alex Hugo",
-      "episode_nums": {
-        "xmltv_ns": "4.0.0/1",
-        "onscreen": "S05E01"
-      }
-    },
-    {
-      "start": "2026-11-29T16:39:00+00:00",
-      "stop": "2026-11-29T17:40:00+00:00",
-      "channel": "La Une",
-      "title": "Munch",
-      "subtitle": "Destins croisés - 1",
-      "description": "Munch est prise en otage en plein Palais de justice par un homme désespéré. Accusé du meurtre d'une jeune nageuse, il crie son innocence et part en cavale avec son fils de 7 ans. Touchée par leur drame, Munch va prendre le dossier à bras le corps et accepter de garder le petit garçon au cabinet, entraînant son équipe dans une aventure complètement border-line...",
-      "category": "Drama",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Munch",
-      "episode_nums": {
-        "xmltv_ns": "1.0.0/1",
-        "onscreen": "S02E01"
-      }
-    },
-    {
-      "start": "2026-11-29T21:35:00+00:00",
-      "stop": "2026-11-29T23:10:00+00:00",
-      "channel": "France 3",
-      "title": "Commissaire Dupin",
-      "subtitle": "Les secrets de Brocéliande",
-      "description": "Lors d'une escapade dominicale dans la forêt de Brocéliande, le commissaire Dupin manque de renverser une jeune femme qui vient de trouver le cadavre de son mari, Fabien Cadiou. Quelques instants plus tard, un deuxième corps, celui d'un dénommé Paul Picard, est retrouvé non loin de là, et Dupin apprend que les deux hommes étaient meilleurs amis. Son enquête progresse rapidement, et il apparaît que Picard s'était introduit chez Cadiou pour commettre un cambriolage, avant d'être lui-même tué à son tour. Qu'est-il venu chercher chez son ami ? Les deux hommes, passionnés par la légende du Roi Arthur, s'étaient opposés à la construction d'un parc d'attractions dans la forêt de Brocéliande et étaient en conflit avec le promoteur du projet, qui devient alors un suspect idéal.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "0.6.0/1",
-        "onscreen": "S01E07"
-      }
-    },
     {
       "start": "2026-11-30T13:05:00+00:00",
       "stop": "2026-11-30T13:35:00+00:00",
@@ -614,7 +553,7 @@
       "channel": "France 2",
       "title": "Astrid et Raphaëlle",
       "subtitle": "La bombe écarlate",
-      "description": "Un tueur au visage couvert d'un masque à gaz sème la panique en abandonnant ses victimes, le visage peint en rouge. C'est Nicolas Perran, désormais commandant, qui est chargé de l'affaire. Il est rassuré de l'aide et du soutien d'Astrid, pendant que Raphaëlle peine à décoller du canapé. En suivant la piste d'un ancien camp de vacances, l'enquête de l'équipe fait peu à peu ressurgir une sordide machination criminelle...",
+      "description": "Un tueur au visage couvert d'un masque à gaz sème la panique en abandonnant ses victimes, le visage peint en rouge. C'est Nicolas Perran, désormais commandant, qui est chargé de l'affaire.",
       "category": "Crime",
       "icon": "",
       "origine": "serie",
@@ -630,7 +569,7 @@
       "channel": "France 2",
       "title": "Astrid et Raphaëlle",
       "subtitle": "Le boli maudit",
-      "description": "Une statuette africaine ensanglantée est retrouvée près du corps sans vie d'Adrien Dorval, un ingénieur retraité de 65 ans qui avait ouvert un atelier de poterie. Le médecin légiste constate que le torse de la victime a été entaillé post-mortem. Fait étrange : la statuette n'est pas l'arme du crime. Adrien Dorval a en effet été tué avec un rouleau à argile retrouvé dans une poubelle à proximité de la scène de crime. L'enquête met progressivement Astrid et Raphaëlle sur la piste d'une vengeance machiavélique. La policière et la documentaliste ne sont pas au bout de leur surprises. Par ailleurs, Raphaëlle craint d'être mise au placard...",
+      "description": "Une statuette africaine ensanglantée est retrouvée près d'un cadavre. L'enquête met Astrid et Raphaëlle sur la piste d'une vengeance machiavélique.",
       "category": "Crime",
       "icon": "",
       "origine": "serie",
@@ -747,6 +686,70 @@
       "episode_nums": {
         "xmltv_ns": "6.5.0/1",
         "onscreen": "S07E06"
+      }
+    },
+    {
+      "start": "2026-12-06T14:29:00+00:00",
+      "stop": "2026-12-06T16:04:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres en Guadeloupe",
+      "description": "La lieutenant Telumée Magloire, de retour sur sa terre natale en Guadeloupe, doit enquêter sur le meurtre mystérieux d'un puissant industriel. Sa hiérarchie l'oblige à faire équipe avec un flic réserviste, vieux loup solitaire, le piquant Jean-Baptiste Lonteau pour qui, l'île n'a pas de secrets. Alors qu'un deuxième meurtre a lieu, tout aussi étrange que le premier, ils vont devoir découvrir ensemble qui sème la terreur, entre intrigantes traditions locales comme le quimbois et la réalité sociale et culturelle du pays.Une enquête qui va également résonner douloureusement avec leur histoire intime et personnelle. Une affaire dont ils ne ressortiront pas indemnes mais qui les aidera chacun à avancer et à (se) pardonner.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "9.7.0/1",
+        "onscreen": "S10E08"
+      }
+    },
+    {
+      "start": "2026-12-06T14:40:00+00:00",
+      "stop": "2026-12-06T16:20:00+00:00",
+      "channel": "France 3",
+      "title": "Alex Hugo",
+      "subtitle": "Mémoire morte",
+      "description": "Suite à un accident de voiture, Alex a perdu la mémoire et ne se souvient plus des six derniers mois de sa vie. Un pistolet qui a visiblement servi est découvert à l'intérieur de son véhicule. Et dans la cuisine de son chalet, plusieurs bouteilles d'alcool vides sont retrouvées...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Alex Hugo",
+      "episode_nums": {
+        "xmltv_ns": "4.1.0/1",
+        "onscreen": "S05E02"
+      }
+    },
+    {
+      "start": "2026-12-06T15:06:00+00:00",
+      "stop": "2026-12-06T16:44:00+00:00",
+      "channel": "La Une",
+      "title": "Commissaire Dupin",
+      "subtitle": "Les secrets de Brocéliande",
+      "description": "Lors d'une escapade dominicale dans la forêt de Brocéliande, le commissaire Dupin manque de renverser une jeune femme qui vient de trouver le cadavre de son mari, Fabien Cadiou. Quelques instants plus tard, un deuxième corps, celui d'un dénommé Paul Picard, est retrouvé non loin de là, et Dupin apprend que les deux hommes étaient meilleurs amis. Son enquête progresse rapidement et il apparaît que Picard s'est introduit chez Cadiou pour commettre un cambriolage, avant d'être lui-même tué à son tour. Qu'est-il venu chercher chez son ami ? Les deux hommes, passionnés par la légende du Roi Arthur, s'étaient opposés à la construction d'un parc d'attractions dans la forêt de Brocéliande et étaient en conflit avec le promoteur du projet, qui devient alors un suspect idéal.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "0.6.0/1",
+        "onscreen": "S01E07"
+      }
+    },
+    {
+      "start": "2026-12-06T16:44:00+00:00",
+      "stop": "2026-12-06T17:42:00+00:00",
+      "channel": "La Une",
+      "title": "Munch",
+      "subtitle": "Destins croisés - 2",
+      "description": "Accusé du meurtre d'une jeune nageuse, un homme crie son innocence. Il part en cavale avec son fils de 7 ans, orphelin de mère. Munch va prendre le dossier à bras le corps et accepter de garder le petit garçon en fugue au cabinet.",
+      "category": "Drama",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Munch",
+      "episode_nums": {
+        "xmltv_ns": "1.1.0/1",
+        "onscreen": "S02E02"
       }
     }
   ]
