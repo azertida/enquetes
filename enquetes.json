@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T21:42:15.852468+00:00",
-  "window_start": "2026-11-30",
-  "window_end": "2026-12-07",
+  "generated_at": "2026-12-02T00:11:01.657620+00:00",
+  "window_start": "2026-12-02",
+  "window_end": "2026-12-09",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,271 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 65,
-  "count": 47,
+  "count": 44,
   "programmes": [
-    {
-      "start": "2026-11-30T13:05:00+00:00",
-      "stop": "2026-11-30T13:35:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Maloney",
-      "subtitle": "Ruée vers l'or",
-      "description": "Les enquêtes rocambolesques du détective Philip Maloney, un privé bourru qui mène ses investigations avec esprit et malice. D'après les pièces radiophoniques cultes de l'auteur suisse Roger Graf.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Maloney",
-      "episode_nums": {
-        "xmltv_ns": "0.7.0/1",
-        "onscreen": "S01E08"
-      }
-    },
-    {
-      "start": "2026-11-30T13:25:00+00:00",
-      "stop": "2026-11-30T14:30:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "La malédiction de Nostradamus",
-      "description": "Julius Suton, historien spécialisé sur la vie de Nostradamus, est retrouvé mort au pied de la tour des Pins avec un mystérieux vélin à la main. Est-ce l'une des prophéties perdues de Nostradamus? Le vélin prédit-il la mort de notre victime ou est-ce qu'il indique le lieu où se cache le crâne de Nostradamus comme semble le penser Paul?",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "5.0.0/1",
-        "onscreen": "S06E01"
-      }
-    },
-    {
-      "start": "2026-11-30T13:35:00+00:00",
-      "stop": "2026-11-30T14:03:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Maloney",
-      "subtitle": "L'enveloppe",
-      "description": "Les enquêtes rocambolesques du détective Philip Maloney, un privé bourru qui mène ses investigations avec esprit et malice. D'après les pièces radiophoniques cultes de l'auteur suisse Roger Graf.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Maloney",
-      "episode_nums": {
-        "xmltv_ns": "0.8.0/1",
-        "onscreen": "S01E09"
-      }
-    },
-    {
-      "start": "2026-11-30T14:03:00+00:00",
-      "stop": "2026-11-30T14:35:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Maloney",
-      "subtitle": "Sale affaire",
-      "description": "Les enquêtes rocambolesques du détective Philip Maloney, un privé bourru qui mène ses investigations avec esprit et malice. D'après les pièces radiophoniques cultes de l'auteur suisse Roger Graf.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Maloney",
-      "episode_nums": {
-        "xmltv_ns": "0.9.0/1",
-        "onscreen": "S01E10"
-      }
-    },
-    {
-      "start": "2026-11-30T14:30:00+00:00",
-      "stop": "2026-11-30T15:30:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Le droit chemin",
-      "description": "Le frère François est retrouvé mort devant les portes de son abbaye. Que faisait ce novice dehors en pleine nuit ? Paul retrouve dans sa cellule une bible remplie d'annotations étranges et d'un schéma qui évoque la Larme de Saint Louis, le légendaire diamant disparu. Le jeune frère aurait-il retrouvé la relique et l'aurait-on tué pour la récupérer ? Ou son meurtre est-il lié à son passé étrange comme semble le penser Léa ?",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "5.1.0/1",
-        "onscreen": "S06E02"
-      }
-    },
-    {
-      "start": "2026-11-30T15:30:00+00:00",
-      "stop": "2026-11-30T16:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Esprit de corps 1/2",
-      "description": "Au sein de la brigade de gendarmerie, le couple divorcé formé par la commandante Léa Soler et le capitaine Paul Marchal poursuit ses enquêtes à Montpellier et ses environs.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "5.2.0/1",
-        "onscreen": "S06E03"
-      }
-    },
-    {
-      "start": "2026-11-30T23:30:00+00:00",
-      "stop": "2026-12-01T00:20:00+00:00",
-      "channel": "France 3",
-      "title": "Les invisibles",
-      "subtitle": "",
-      "description": "À Wallis-et-Futuna, le handicap a longtemps vécu dans l'ombre. Invisibles aux yeux du monde, ceux qui en étaient touchés étaient mis à l'écart, privés d'un regard authentique et d'une place dans la société. Derrière les portes closes, honte et peur du jugement se mêlaient à la douleur de familles convaincues qu'un enfant différent était une malédiction. Aujourd'hui, ces superstitions s'effacent peu à peu. Mais les blessures du passé demeurent, et le chemin vers l'acceptation et l'inclusion reste long. Sur cet archipel, il est urgent de rattraper le retard en matière de reconnaissance, d'accompagnement et de dignité pour chaque personne en situation de handicap.",
-      "category": "SocialMatters",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Les Invisibles",
-      "episode_nums": {}
-    },
-    {
-      "start": "2026-12-01T13:30:00+00:00",
-      "stop": "2026-12-01T14:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Esprit de corps 2/2",
-      "description": "Au sein de la brigade de gendarmerie, le couple divorcé formé par la commandante Léa Soler et le capitaine Paul Marchal poursuit ses enquêtes à Montpellier et ses environs.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "5.3.0/1",
-        "onscreen": "S06E04"
-      }
-    },
-    {
-      "start": "2026-12-01T14:25:00+00:00",
-      "stop": "2026-12-01T15:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Cœur de pirate",
-      "description": "Le corps d'un homme déguisé en pirate est retrouvé sans vie sur la plage. L'homme est pieds et poings liés, visiblement mort noyé. Aurait-il subi le supplice de la planche ? Serait-il un vrai pirate ? Paul et Léa découvrent qu'il avait reçu la célèbre marque noire comme dans «L'île aux trésors»... Quelqu'un le menaçait-il ? Et sa mort est-elle liée au trésor de Gaspard Dot, que la victime prétendait avoir découvert ?",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "5.4.0/1",
-        "onscreen": "S06E05"
-      }
-    },
-    {
-      "start": "2026-12-01T15:25:00+00:00",
-      "stop": "2026-12-01T16:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Dernier vol",
-      "description": "William Martel, propriétaire d'un aérodrome, est retrouvé mort dans son bureau, assommé par l'un de ses trophées de voltige. Léa s'interroge sur l'emploi du temps de William, qui a menti à ses proches à ce propos. Que faisait-il de si mystérieux ? Paul découvre que le planneur de la victime a disparu... Est-ce la raison pour laquelle on l'a tué ?",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "5.5.0/1",
-        "onscreen": "S06E06"
-      }
-    },
-    {
-      "start": "2026-12-01T20:05:00+00:00",
-      "stop": "2026-12-01T21:44:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres en Guadeloupe",
-      "description": "La lieutenant Telumée Magloire, de retour sur sa terre natale en Guadeloupe, doit enquêter sur le meurtre mystérieux d'un puissant industriel. Sa hiérarchie l'oblige à faire équipe avec un flic réserviste, vieux loup solitaire, le piquant Jean-Baptiste Lonteau pour qui, l'île n'a pas de secrets. Alors qu'un deuxième meurtre a lieu, tout aussi étrange que le premier, ils vont devoir découvrir ensemble qui sème la terreur, entre intrigantes traditions locales comme le quimbois et la réalité sociale et culturelle du pays.Une enquête qui va également résonner douloureusement avec leur histoire intime et personnelle. Une affaire dont ils ne ressortiront pas indemnes mais qui les aidera chacun à avancer et à (se) pardonner.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "9.7.0/1",
-        "onscreen": "S10E08"
-      }
-    },
-    {
-      "start": "2026-12-01T20:10:00+00:00",
-      "stop": "2026-12-01T21:00:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "Loge rouge",
-      "description": "La Muzicale de Toulon a fait le plein pour le concert très attendu d'Anna Lombardi. Après son show, la chanteuse est retrouvée sans vie dans sa loge par une journaliste venue l'interviewer.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "2.0.0/1",
-        "onscreen": "S03E01"
-      }
-    },
-    {
-      "start": "2026-12-01T20:15:00+00:00",
-      "stop": "2026-12-01T22:13:00+00:00",
-      "channel": "TF1",
-      "title": "Jack Mimoun et les secrets de Val Verde",
-      "subtitle": "",
-      "description": "Deux ans après avoir survécu seul sur l'île hostile de Val Verde, Jack Mimoun est devenu une star de l'aventure. Le livre relatant son expérience est un best-seller et son émission télévisée bat des records d'audience. Il est alors approché par la mystérieuse Aurélie Diaz qui va ramener Jack Mimoun au Val Verde pour l'entraîner à la recherche de l'épée légendaire du pirate La Buse. Accompagnés de Bruno Quézac, l'ambitieux mais peu téméraire manager de Jack, et de Jean-Marc Bastos, un mercenaire aussi perturbé qu'imprévisible, nos aventuriers vont se lancer dans une incroyable chasse au trésor à travers la jungle de l'île aux mille dangers.",
-      "category": "Comedy",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {}
-    },
-    {
-      "start": "2026-12-01T21:00:00+00:00",
-      "stop": "2026-12-01T21:50:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "A la dérive",
-      "description": "Un matin, Alexis reçoit un message troublant sur sa console : Pablo, son meilleur ami, affirme avoir été enlevé et être enfermé dans la cabine d'un bateau quelque part en pleine mer.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "2.1.0/1",
-        "onscreen": "S03E02"
-      }
-    },
-    {
-      "start": "2026-12-01T21:07:00+00:00",
-      "stop": "2026-12-01T22:51:00+00:00",
-      "channel": "La Une",
-      "title": "Meurtres à Etretat",
-      "subtitle": "",
-      "description": "Etretat, station balnéaire huppée du Pays des Hautes Falaises, vit sereinement jusqu'au jour où Gilbert Maréchal, grand notable local, est retrouvé mort après être tombé des falaises. La police retrouve une lettre de suicide sur lui, mais tout porte à croire qu'il s'agit d'un meurtre...Karine et Victor sont en charge de l'enquête alors que des secrets familiaux planent sur le clan Maréchal... Sans compter que Gilbert, fervent religieux, a légué sa fortune à une abbaye dont l'une des nonnes a disparu le jour même de sa mort...Ces deux affaires sont-elles liées ?Qui pouvait en vouloir à Gilbert Maréchal, homme apprécié de tous, généreux et dévoué ?",
-      "category": "Drama",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {}
-    },
-    {
-      "start": "2026-12-01T21:50:00+00:00",
-      "stop": "2026-12-01T22:45:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "En apnée",
-      "description": "Amis d'enfance, Tom et Lola sont devenus policiers tous les deux. Alors que Tom est en colocation \"provisoire\" chez Lola depuis sa séparation avec sa femme, le téléphone sonne.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "0.0.0/1",
-        "onscreen": "S01E01"
-      }
-    },
-    {
-      "start": "2026-12-01T22:45:00+00:00",
-      "stop": "2026-12-01T23:35:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "Une affaire de savon",
-      "description": "Michaël, jeune apprenti dans une savonnerie artisanale, est retrouvé mort, baignant dans une marre de savon. Si tout semble indiquer qu'il a été assassiné.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "0.1.0/1",
-        "onscreen": "S01E02"
-      }
-    },
     {
       "start": "2026-12-02T13:05:00+00:00",
       "stop": "2026-12-02T14:41:00+00:00",
@@ -354,8 +91,8 @@
       "origine": "serie",
       "serie": "Capitaine Marleau",
       "episode_nums": {
-        "xmltv_ns": "4.4.0/1",
-        "onscreen": "S05E05"
+        "xmltv_ns": "4.0.0/1",
+        "onscreen": "S05E01"
       }
     },
     {
@@ -726,7 +463,7 @@
       "channel": "La Une",
       "title": "Commissaire Dupin",
       "subtitle": "Les secrets de Brocéliande",
-      "description": "Lors d'une escapade dominicale dans la forêt de Brocéliande, le commissaire Dupin manque de renverser une jeune femme qui vient de trouver le cadavre de son mari, Fabien Cadiou. Quelques instants plus tard, un deuxième corps, celui d'un dénommé Paul Picard, est retrouvé non loin de là, et Dupin apprend que les deux hommes étaient meilleurs amis. Son enquête progresse rapidement et il apparaît que Picard s'est introduit chez Cadiou pour commettre un cambriolage, avant d'être lui-même tué à son tour. Qu'est-il venu chercher chez son ami ? Les deux hommes, passionnés par la légende du Roi Arthur, s'étaient opposés à la construction d'un parc d'attractions dans la forêt de Brocéliande et étaient en conflit avec le promoteur du projet, qui devient alors un suspect idéal.",
+      "description": "Lors d'une escapade dominicale dans la forêt de Brocéliande, le commissaire Dupin manque de renverser une jeune femme qui vient de trouver le cadavre de son mari, Fabien Cadiou.",
       "category": "Crime",
       "icon": "",
       "origine": "telefilm",
@@ -750,6 +487,227 @@
       "episode_nums": {
         "xmltv_ns": "1.1.0/1",
         "onscreen": "S02E02"
+      }
+    },
+    {
+      "start": "2026-12-07T13:05:00+00:00",
+      "stop": "2026-12-07T14:40:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Les petits meurtres d'Agatha Christie",
+      "subtitle": "Le vallon",
+      "description": "Gréco et Max enquêtent dans une clinique de chirurgie esthétique où se fait opérer la jet-set du monde entier, dans le plus grand secret. Un jeune chirurgien a été assassiné, puis c'est au tour du grand patron d'être tué par balle. Que cache la luxueuse clinique du Docteur Rivière ? Rose est très embarrassée car sa propre mère, la richissime Barbara Bellecour, se retrouve sur la liste des suspects. Barbara était en effet non seulement la fidèle patiente mais une des maîtresses du Docteur Rivière.",
+      "category": "Mystery",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Les Petits Meurtres",
+      "episode_nums": {
+        "xmltv_ns": "2.2.0/1",
+        "onscreen": "S03E03"
+      }
+    },
+    {
+      "start": "2026-12-07T13:25:00+00:00",
+      "stop": "2026-12-07T14:25:00+00:00",
+      "channel": "France 3",
+      "title": "Tandem",
+      "subtitle": "Citius Altius Fortius",
+      "description": "Sarah, jeune athlète de haut niveau, est retrouvée morte dans le parc de l'école de sport de Montpellier. Qui a pu la tuer ? Son ex petit ami qu'elle harcelait nuit et jour ? Ou son entraîneur qu'elle s'apprêtait à quitter ? Léa et Paul enquêtent sur un crime calculé avec minutie. La vérité est bien plus complexe qu'il n'y paraît, et chaque suspect a son alibi.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tandem",
+      "episode_nums": {
+        "xmltv_ns": "6.3.0/1",
+        "onscreen": "S07E04"
+      }
+    },
+    {
+      "start": "2026-12-07T14:25:00+00:00",
+      "stop": "2026-12-07T15:25:00+00:00",
+      "channel": "France 3",
+      "title": "Tandem",
+      "subtitle": "L'inconnu",
+      "description": "Un homme amnésique déambule dans les rues, sa blouse d'hôpital maculée de sang, murmurant inlassablement \"Elle est morte\". Mais qui est-il? Et à qui appartient ce sang? Une victime est en danger, le temps est compté pour la retrouver avant qu'il ne soit trop tard.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tandem",
+      "episode_nums": {
+        "xmltv_ns": "6.4.0/1",
+        "onscreen": "S07E05"
+      }
+    },
+    {
+      "start": "2026-12-07T15:25:00+00:00",
+      "stop": "2026-12-07T16:25:00+00:00",
+      "channel": "France 3",
+      "title": "Tandem",
+      "subtitle": "Les sacrifiés",
+      "description": "Alors que Léa poursuit sa quête pour trouver le mystérieux tireur qui a abattu Paul et les parents de Franck, sa principale piste s'arrête net: Marc Ziani, son suspect principal, est retrouvé mort après une altercation avec Franck. La suspicion plane sur Franck, mais Léa refuse de croire qu'il puisse être le meurtrier. Le compte à rebours est enclenché et la tension monte alors que Léa et Paul cherchent désespérément à découvrir enfin la véritable identité de leur ennemi qui les menace depuis des années...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tandem",
+      "episode_nums": {
+        "xmltv_ns": "6.5.0/1",
+        "onscreen": "S07E06"
+      }
+    },
+    {
+      "start": "2026-12-08T00:31:00+00:00",
+      "stop": "2026-12-08T02:07:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres en Guadeloupe",
+      "description": "La lieutenant Telumée Magloire, de retour sur sa terre natale en Guadeloupe, doit enquêter sur le meurtre mystérieux d'un puissant industriel. Sa hiérarchie l'oblige à faire équipe avec un flic réserviste, vieux loup solitaire, le piquant Jean-Baptiste Lonteau pour qui, l'île n'a pas de secrets. Alors qu'un deuxième meurtre a lieu, tout aussi étrange que le premier, ils vont devoir découvrir ensemble qui sème la terreur, entre intrigantes traditions locales comme le quimbois et la réalité sociale et culturelle du pays.Une enquête qui va également résonner douloureusement avec leur histoire intime et personnelle. Une affaire dont ils ne ressortiront pas indemnes mais qui les aidera chacun à avancer et à (se) pardonner.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "9.7.0/1",
+        "onscreen": "S10E08"
+      }
+    },
+    {
+      "start": "2026-12-08T13:30:00+00:00",
+      "stop": "2026-12-08T14:30:00+00:00",
+      "channel": "France 3",
+      "title": "Tandem",
+      "subtitle": "Vendetta",
+      "description": "Camille est de retour à Montpellier pour réaliser son rêve de chanteuse, mais elle est loin d'imaginer le cauchemar qui l'attend. Alors qu'une musicienne du groupe est retrouvée poignardée, Camille découvre qu'elle était la cible initiale ! Les gendarmes se lancent dans une course effrénée pour trouver le meurtrier, dont la vengeance est aussi méticuleuse que celle du célèbre Monte-Cristo. Qui en veut à Camille, et pourquoi? Le temps est compté pour sauver sa vie.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tandem",
+      "episode_nums": {
+        "xmltv_ns": "6.6.0/1",
+        "onscreen": "S07E07"
+      }
+    },
+    {
+      "start": "2026-12-08T14:30:00+00:00",
+      "stop": "2026-12-08T15:35:00+00:00",
+      "channel": "France 3",
+      "title": "Tandem",
+      "subtitle": "La pêche miraculeuse",
+      "description": "Le calme en mer est brisé lorsque le corps sans vie d'un ancien pêcheur devenu inspecteur des pêches est découvert prisonnier d'un filet de chalutier. Léa et Paul se lancent dans une enquête qui les mènera au coeur d'un système opaque de quotas de pêche et de trafics en tous genres. Mais comment le corps est-il arrivé dans le filet? Était-il une victime collatérale ou la véritable cible? Les mystères se multiplient, la tension monte, et chaque indice les rapproche un peu plus de la vérité.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tandem",
+      "episode_nums": {
+        "xmltv_ns": "6.7.0/1",
+        "onscreen": "S07E08"
+      }
+    },
+    {
+      "start": "2026-12-08T15:35:00+00:00",
+      "stop": "2026-12-08T16:25:00+00:00",
+      "channel": "France 3",
+      "title": "Tandem",
+      "subtitle": "Verdict - 1ère partie",
+      "description": "Au sein de la brigade de gendarmerie, le couple divorcé formé par la commandante Léa Soler et le capitaine Paul Marchal poursuit ses enquêtes. Dans le travail comme dans la vie, les ex-conjoints doivent mettre de côté leurs différends.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tandem",
+      "episode_nums": {
+        "xmltv_ns": "6.8.0/1",
+        "onscreen": "S07E09"
+      }
+    },
+    {
+      "start": "2026-12-08T20:05:00+00:00",
+      "stop": "2026-12-08T21:44:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Meurtres à Concarneau",
+      "subtitle": "",
+      "description": "Dans la baie de Concarneau, au petit matin, un plongeur est découvert assassiné sur un rocher. Magali Morvan, de la gendarmerie locale, collabore avec Gabriel Rivière, du SRPJ de Quimper. L'enquête les emmène sur les bords de la mer d'Iroise, au coeur de l'histoire mouvementée de la Bretagne.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {}
+    },
+    {
+      "start": "2026-12-08T20:10:00+00:00",
+      "stop": "2026-12-08T21:00:00+00:00",
+      "channel": "France 3",
+      "title": "Tom et Lola",
+      "subtitle": "L'homme idéal",
+      "description": "Au Grand Hôtel de La Seyne-sur-Mer, une employée est retrouvée morte le jour où elle devait enfin rencontrer l'homme avec qui elle échangeait en ligne. Mais personne ne semble savoir qui se cachait réellement derrière cet écran. Tom et Lola vont devoir remonter la piste de cet interlocuteur insaisissable, dans une enquête où la frontière entre réalité et identité en ligne devient de plus en plus floue...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tom et Lola",
+      "episode_nums": {
+        "xmltv_ns": "2.2.0/1",
+        "onscreen": "S03E03"
+      }
+    },
+    {
+      "start": "2026-12-08T21:00:00+00:00",
+      "stop": "2026-12-08T21:50:00+00:00",
+      "channel": "France 3",
+      "title": "Tom et Lola",
+      "subtitle": "Pour le meilleur et pour le pire",
+      "description": "Au lendemain du mariage de Mehdi, la fête vire au drame lorsqu'un corps est découvert dans le jardin du domaine. Très vite, la mariée disparaît à son tour, lançant toute la brigade dans une course contre la montre pour la retrouver. Au fond, connaît-on vraiment la personne avec qui l'on partage sa vie ?",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tom et Lola",
+      "episode_nums": {
+        "xmltv_ns": "2.3.0/1",
+        "onscreen": "S03E04"
+      }
+    },
+    {
+      "start": "2026-12-08T21:08:00+00:00",
+      "stop": "2026-12-08T22:46:00+00:00",
+      "channel": "La Une",
+      "title": "Alexandra Ehle",
+      "subtitle": "La femme bleue",
+      "description": "Le corps d'une femme nue est retrouve¿ entie¿rement peint en bleu et expose¿ telle une œuvre sur le parvis du centre d'art nume¿rique de Bordeaux. La victime, Clara Navarro, e¿tait une artiste de la re¿gion. Pour de¿coder le message de cette mise en sce¿ne ironique, Alex devra plonger dans les secrets de la vie amoureuse de Clara qui, sous le vernis d'une vie heureuse, dissimulait des blessures passe¿es. Mais pour e¿tre efficace, il va lui falloir rallier a¿ elle sa nouvelle assistante Imoge¿ne, charge¿e en secret de documenter ses de¿rives pour la faire virer...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Alexandra Ehle",
+      "episode_nums": {
+        "xmltv_ns": "4.1.0/1",
+        "onscreen": "S05E02"
+      }
+    },
+    {
+      "start": "2026-12-08T21:50:00+00:00",
+      "stop": "2026-12-08T22:40:00+00:00",
+      "channel": "France 3",
+      "title": "Tom et Lola",
+      "subtitle": "Du sang dans les nuages",
+      "description": "Tom et Lola sont face à une énigme inattendue : ils découvrent, dans la nacelle d'une montgolfière, le corps inerte d'un homme poignardé dans le dos. Les policiers se mettent à la recherche du dernier passager qui est introuvable, alors que la femme de la victime n'a peut-être pas tout dit...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tom et Lola",
+      "episode_nums": {
+        "xmltv_ns": "0.2.0/1",
+        "onscreen": "S01E03"
+      }
+    },
+    {
+      "start": "2026-12-08T22:40:00+00:00",
+      "stop": "2026-12-08T23:30:00+00:00",
+      "channel": "France 3",
+      "title": "Tom et Lola",
+      "subtitle": "Jeu de piste",
+      "description": "La brigade retrouve le corps d'un homme dans un quartier touristique. L'enquête prend un tour inédit lorsque Tom et Lola reçoivent une mystérieuse boîte remplie d'énigmes qui semblent liées à leur victime. Le tueur est-il en train de jouer avec eux ? L'équipe devra agir vite pour éviter un nouveau meurtre.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tom et Lola",
+      "episode_nums": {
+        "xmltv_ns": "0.3.0/1",
+        "onscreen": "S01E04"
       }
     }
   ]
