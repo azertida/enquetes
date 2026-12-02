@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:11:01.657620+00:00",
+  "generated_at": "2026-12-02T06:12:45.298841+00:00",
   "window_start": "2026-12-02",
   "window_end": "2026-12-09",
   "source": "Pickx via iptv-org/epg",
@@ -176,8 +176,8 @@
       }
     },
     {
-      "start": "2026-12-03T19:33:00+00:00",
-      "stop": "2026-12-03T20:31:00+00:00",
+      "start": "2026-12-03T19:32:00+00:00",
+      "stop": "2026-12-03T20:29:00+00:00",
       "channel": "La Une",
       "title": "Astrid et Raphaëlle",
       "subtitle": "Sainte-Honorine",
@@ -205,8 +205,8 @@
       "episode_nums": {}
     },
     {
-      "start": "2026-12-03T20:31:00+00:00",
-      "stop": "2026-12-03T21:30:00+00:00",
+      "start": "2026-12-03T20:29:00+00:00",
+      "stop": "2026-12-03T21:29:00+00:00",
       "channel": "La Une",
       "title": "Astrid et Raphaëlle",
       "subtitle": "Les survivants",
