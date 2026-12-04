@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:14:18.775989+00:00",
+  "generated_at": "2026-12-04T17:29:08.916550+00:00",
   "window_start": "2026-12-04",
   "window_end": "2026-12-11",
   "source": "Pickx via iptv-org/epg",
@@ -113,7 +113,7 @@
     },
     {
       "start": "2026-12-04T21:55:00+00:00",
-      "stop": "2026-12-04T22:45:00+00:00",
+      "stop": "2026-12-04T22:41:00+00:00",
       "channel": "France 2",
       "title": "Astrid et Raphaëlle",
       "subtitle": "30.000 pieds",
