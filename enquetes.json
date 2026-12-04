@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T10:44:22.691934+00:00",
-  "window_start": "2026-12-03",
-  "window_end": "2026-12-10",
+  "generated_at": "2026-12-04T06:14:18.775989+00:00",
+  "window_start": "2026-12-04",
+  "window_end": "2026-12-11",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,117 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 65,
-  "count": 44,
+  "count": 41,
   "programmes": [
-    {
-      "start": "2026-12-03T13:05:00+00:00",
-      "stop": "2026-12-03T14:40:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Poulets grillés",
-      "subtitle": "Les secrets de l'hôtel",
-      "description": "Qui a tué Sofia Popova, la femme de ménage du charmant hôtel tenu par la famille Leroy ? Une nouvelle enquête pour la 4e brigade.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Poulets grillés",
-      "episode_nums": {
-        "xmltv_ns": "1.2.0/1",
-        "onscreen": "S02E03"
-      }
-    },
-    {
-      "start": "2026-12-03T13:35:00+00:00",
-      "stop": "2026-12-03T14:35:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "En eaux troubles",
-      "description": "Des coups de feu retentissent au bord de l'étang du Méjean, une agent de la défense de la nature est retrouvée morte. Le meurtrier n'est pas loin, il faut faire vite. Les gendarmes comprennent que la victime avait manigancé pour enquêter autour de l'étang. Léa est persuadée qu'elle cherchait quelque chose dans l'étang, mais quoi ? Elle envoie des plongeurs qui sortent un deuxième corps. Qui est cette deuxième victime qui n'a visiblement pas été déclarée disparue ? Quel est le lien entre les deux victimes ? Ont-elles été tuées par la même personne ?",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "5.9.0/1",
-        "onscreen": "S06E10"
-      }
-    },
-    {
-      "start": "2026-12-03T14:35:00+00:00",
-      "stop": "2026-12-03T15:30:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Corpus Mortem 1/2",
-      "description": "Au sein de la brigade de gendarmerie, le couple divorcé formé par la commandante Léa Soler et le capitaine Paul Marchal poursuit ses enquêtes à Montpellier et ses environs.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "5.10.0/1",
-        "onscreen": "S06E11"
-      }
-    },
-    {
-      "start": "2026-12-03T15:30:00+00:00",
-      "stop": "2026-12-03T16:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Corpus Mortem 2/2",
-      "description": "Au sein de la brigade de gendarmerie, le couple divorcé formé par la commandante Léa Soler et le capitaine Paul Marchal poursuit ses enquêtes à Montpellier et ses environs.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "5.11.0/1",
-        "onscreen": "S06E12"
-      }
-    },
-    {
-      "start": "2026-12-03T19:32:00+00:00",
-      "stop": "2026-12-03T20:28:00+00:00",
-      "channel": "La Une",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Sainte-Honorine",
-      "description": "Un batelier est retrouvé mort assassiné sur sa péniche, le long des quais de la Seine. L'enquête oriente progressivement les recherches sur la piste d'une terrible vengeance...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "6.4.0/1",
-        "onscreen": "S07E05"
-      }
-    },
-    {
-      "start": "2026-12-03T20:10:00+00:00",
-      "stop": "2026-12-03T21:40:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem : Retour vers le passé",
-      "subtitle": "",
-      "description": "Léa et Paul, très amoureux, partent en vacances en famille dans la nouvelle maison d'Annie et Pierre. Loin de Montpellier et de la gendarmerie, ils comptent bien profiter de ce temps en famille.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {}
-    },
-    {
-      "start": "2026-12-03T20:28:00+00:00",
-      "stop": "2026-12-03T21:28:00+00:00",
-      "channel": "La Une",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Les survivants",
-      "description": "Le corps d'un père de famille est retrouvé en pleine forêt, tué par une flèche. L'affaire se corse pour nos enquêteurs lorsqu'ils découvrent que la victime était adepte du survivalisme...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "6.5.0/1",
-        "onscreen": "S07E06"
-      }
-    },
     {
       "start": "2026-12-04T13:35:00+00:00",
       "stop": "2026-12-04T14:35:00+00:00",
@@ -174,7 +65,7 @@
     },
     {
       "start": "2026-12-04T19:58:00+00:00",
-      "stop": "2026-12-04T21:44:00+00:00",
+      "stop": "2026-12-04T21:45:00+00:00",
       "channel": "La Une",
       "title": "Le voyageur",
       "subtitle": "La femme oubliée",
@@ -237,8 +128,8 @@
       }
     },
     {
-      "start": "2026-12-05T14:02:00+00:00",
-      "stop": "2026-12-05T15:31:00+00:00",
+      "start": "2026-12-05T13:44:00+00:00",
+      "stop": "2026-12-05T15:27:00+00:00",
       "channel": "La Une",
       "title": "Meurtres au Mont Ventoux",
       "subtitle": "",
@@ -250,8 +141,8 @@
       "episode_nums": {}
     },
     {
-      "start": "2026-12-05T15:31:00+00:00",
-      "stop": "2026-12-05T16:34:00+00:00",
+      "start": "2026-12-05T15:27:00+00:00",
+      "stop": "2026-12-05T16:31:00+00:00",
       "channel": "La Une",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "La déchirure",
@@ -266,8 +157,8 @@
       }
     },
     {
-      "start": "2026-12-05T16:34:00+00:00",
-      "stop": "2026-12-05T17:34:00+00:00",
+      "start": "2026-12-05T16:31:00+00:00",
+      "stop": "2026-12-05T17:33:00+00:00",
       "channel": "La Une",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "Un homme en colère",
@@ -282,7 +173,7 @@
       }
     },
     {
-      "start": "2026-12-05T19:51:00+00:00",
+      "start": "2026-12-05T19:50:00+00:00",
       "stop": "2026-12-05T21:35:00+00:00",
       "channel": "La Une",
       "title": "Alexandra Ehle",
@@ -298,8 +189,8 @@
       }
     },
     {
-      "start": "2026-12-05T21:40:00+00:00",
-      "stop": "2026-12-05T22:34:00+00:00",
+      "start": "2026-12-05T21:39:00+00:00",
+      "stop": "2026-12-05T22:35:00+00:00",
       "channel": "La Une",
       "title": "Astrid et Raphaëlle",
       "subtitle": "Sainte-Honorine",
@@ -314,8 +205,8 @@
       }
     },
     {
-      "start": "2026-12-05T22:34:00+00:00",
-      "stop": "2026-12-05T23:30:00+00:00",
+      "start": "2026-12-05T22:35:00+00:00",
+      "stop": "2026-12-05T23:29:00+00:00",
       "channel": "La Une",
       "title": "Astrid et Raphaëlle",
       "subtitle": "Les survivants",
@@ -362,8 +253,8 @@
       }
     },
     {
-      "start": "2026-12-06T16:43:00+00:00",
-      "stop": "2026-12-06T17:42:00+00:00",
+      "start": "2026-12-06T16:44:00+00:00",
+      "stop": "2026-12-06T17:43:00+00:00",
       "channel": "La Une",
       "title": "Munch",
       "subtitle": "Destins croisés - 2",
@@ -705,6 +596,70 @@
       "episode_nums": {
         "xmltv_ns": "0.3.0/1",
         "onscreen": "S01E04"
+      }
+    },
+    {
+      "start": "2026-12-10T13:20:00+00:00",
+      "stop": "2026-12-10T14:50:00+00:00",
+      "channel": "France 3",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres dans le Morvan",
+      "description": "Une avocate parisienne, est retrouvée noyée dans la fontaine Sainte Agathe, lieu de pèlerinage historique des célèbres nourrices morvandelles. Originaire de la région, la jeune femme n'y était pas revenue depuis 25 ans. Pour les deux enquêteurs, Maud Perrin, lieutenant de gendarmerie et fille d'éleveur bio de la région et Julien Demarcy, arrivé en renfort de Dijon, le mystère s'épaissit lorsqu'ils découvrent que Charlotte Florot, la grand-mère de la victime ... est morte noyée au même endroit 80 ans plus tôt ! Malédiction familiale ou coïncidence macabre ? Pour tirer au clair cette affaire, les enquêteurs plongent au coeur d'une rivalité qui oppose deux familles locales, les Sénéchal et les Florot depuis plusieurs décennies.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "5.3.0/1",
+        "onscreen": "S06E04"
+      }
+    },
+    {
+      "start": "2026-12-10T14:50:00+00:00",
+      "stop": "2026-12-10T16:25:00+00:00",
+      "channel": "France 3",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres sur le lac Léman",
+      "description": "Le corps d'un homme d'affaires suisse est retrouvé noyé sur le Lac Léman. Son corps est attaché à un flottin représentant un être fantastique. Le Fabuleux Village des Flottins de la ville d'Évian-les-Bains doit justement ouvrir dans les prochains jours. L'enquête est confiée au gendarme français, Louis Jolly, et à la policière suisse, Sandrine Zermatten. La présence de la policière suisse n'est pas due au hasard.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "2.5.0/1",
+        "onscreen": "S03E06"
+      }
+    },
+    {
+      "start": "2026-12-10T19:32:00+00:00",
+      "stop": "2026-12-10T20:30:00+00:00",
+      "channel": "La Une",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Sati",
+      "description": "Une danseuse d'origine indienne a disparu et son appartement a été retrouvé saccagé. Kidnapping ou meurtre sanglant ? L'enquête révèle bientôt que cette femme vivait depuis peu sous une nouvelle identité...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "6.6.0/1",
+        "onscreen": "S07E07"
+      }
+    },
+    {
+      "start": "2026-12-10T20:30:00+00:00",
+      "stop": "2026-12-10T21:39:00+00:00",
+      "channel": "La Une",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Insomnies",
+      "description": "Astrid, perturbée par de sérieux troubles du sommeil, est hospitalisée dans une clinique spécialisée. Elle y découvre que ses troubles pourraient être liés à une sombre affaire de disparition de jeunes filles. Avec l'aide de Raphaëlle, Astrid se lance dans une enquête très particulière, entre rêve et réalité...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "6.7.0/1",
+        "onscreen": "S07E08"
       }
     }
   ]
