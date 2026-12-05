@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T17:29:08.916550+00:00",
-  "window_start": "2026-12-04",
-  "window_end": "2026-12-11",
+  "generated_at": "2026-12-05T14:38:18.991673+00:00",
+  "window_start": "2026-12-05",
+  "window_end": "2026-12-12",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,123 +13,11 @@
   ],
   "missing_channels": [],
   "series_count": 65,
-  "count": 41,
+  "count": 39,
   "programmes": [
     {
-      "start": "2026-12-04T13:35:00+00:00",
-      "stop": "2026-12-04T14:35:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "On ne joue pas avec le feu",
-      "description": "Plongez au cœur d'une divorce party qui tourne au cauchemar quand un strip-teaser habillé en pompier est retrouvé mort. Qui était cet homme au charme enflammé, se faisant appeler Jo Fire? Paul et Léa remontent jusqu'à sa caserne d'affectation... Mais qui pourrait en vouloir à ce héros du feu? Les conséquences d'une intervention qui a mal tourné ou un règlement de compte personnel ? Les révélations brûlantes ne font que commencer.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "6.0.0/1",
-        "onscreen": "S07E01"
-      }
-    },
-    {
-      "start": "2026-12-04T14:35:00+00:00",
-      "stop": "2026-12-04T15:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "A couteaux tirés",
-      "description": "Lorsqu'un homme affirme avoir échappé à une tentative de meurtre et accuse l'ex-mari de sa compagne, la gendarmerie ne prête pas attention à cette affirmation, car les deux ex-conjoints se déchirent pour obtenir la garde de leur fils et s'accusent mutuellement des pires horreurs. Cependant, la situation prend une tournure dramatique lorsque l'homme est retrouvé assassiné le soir-même. Les deux ex-conjoints s'accusent mutuellement, mais qui dit la vérité ? Et si la vérité était bien plus complexe qu'elle n'y paraissait ? Une enquête fascinante commence alors pour découvrir la vérité cachée derrière cette guerre acharnée pour la garde de leur enfant.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "6.1.0/1",
-        "onscreen": "S07E02"
-      }
-    },
-    {
-      "start": "2026-12-04T15:25:00+00:00",
-      "stop": "2026-12-04T16:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Terre promise",
-      "description": "Lorsqu'une main sectionnée est retrouvée sur une plage isolée, Paul est confronté à un mystère insondable : qui est le propriétaire de cette main et où est le reste du corps ? Les premières constatations de Frank révèlent que le propriétaire de la main était déjà mort avant que celle-ci ne soit sectionnée et que la main a été immergée dans de l'eau douce avant d'être jetée dans l'eau salée. Qui pourrait être assez sinistre pour mutiler un corps de cette manière ? Et pourquoi ? L'enquêteur doit trouver des réponses avant que le tueur ne frappe à nouveau.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "6.2.0/1",
-        "onscreen": "S07E03"
-      }
-    },
-    {
-      "start": "2026-12-04T19:58:00+00:00",
-      "stop": "2026-12-04T21:45:00+00:00",
-      "channel": "La Une",
-      "title": "Le voyageur",
-      "subtitle": "La femme oubliée",
-      "description": "En ce début de printemps, Élise Macéna intervient à nouveau en faveur de Kandinsky, tombé dans les griffes de l'IGPN. Le Voyageur ne sait plus comment remercier cet ange protecteur. Il s'étonne qu'une riche héritière consacre toute sa vie à une activité de commissaire. Macéna finit par lui dévoiler son secret, et la raison, pour laquelle elle est devenue policière : Anita Favreau, sa mère, a été assassinée, alors qu'elle était âgée de huit ans. Le crime n'a jamais été élucidé. Ayant la conviction, qu'Élise Macéna ne sera jamais délivrée de ce drame tant que l'affaire ne sera pas résolue, et malgré les protestations de la commissaire qui considère impossible de résoudre un crime aussi ancien, Kandinsky se rend dans le Jura, à Mérivel, un village en bordure d'un lac aux eaux émeraudes. Le policier va s'immerger dans le petit monde d'Anita, une libraire, généreuse et altruiste. Mais qui donc a bien pu assassiner une femme aussi attachante, et surtout pourquoi ?",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Le Voyageur",
-      "episode_nums": {
-        "xmltv_ns": "2.3.0/1",
-        "onscreen": "S03E04"
-      }
-    },
-    {
-      "start": "2026-12-04T20:10:00+00:00",
-      "stop": "2026-12-04T21:00:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "La bombe écarlate",
-      "description": "Un tueur au visage couvert d'un masque à gaz sème la panique en abandonnant ses victimes, le visage peint en rouge. C'est Nicolas Perran, désormais commandant, qui est chargé de l'affaire.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "6.2.0/1",
-        "onscreen": "S07E03"
-      }
-    },
-    {
-      "start": "2026-12-04T21:00:00+00:00",
-      "stop": "2026-12-04T21:55:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Le boli maudit",
-      "description": "Une statuette africaine ensanglantée est retrouvée près d'un cadavre. L'enquête met Astrid et Raphaëlle sur la piste d'une vengeance machiavélique.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "5.2.0/1",
-        "onscreen": "S06E03"
-      }
-    },
-    {
-      "start": "2026-12-04T21:55:00+00:00",
-      "stop": "2026-12-04T22:41:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "30.000 pieds",
-      "description": "Un tueur en série rapatrié en avion sous la surveillance de Raphaëlle, meurt durant le vol, victime d'un mystérieux accident de décompression. Aidée par Astrid au téléphone, Raphaëlle trouve la preuve qu'il s'agit d'un assassinat et que le coupable est parmi les passagers. Raphaëlle va devoir mener une enquête tout en finesse pour découvrir qui a tué et aussi quels sont les motifs du crime. Est-ce une vengeance ou un acte plus complexe perpétré en plein vol au vu et au su de tous.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "3.2.0/1",
-        "onscreen": "S04E03"
-      }
-    },
-    {
-      "start": "2026-12-05T13:44:00+00:00",
-      "stop": "2026-12-05T15:27:00+00:00",
+      "start": "2026-12-05T13:43:00+00:00",
+      "stop": "2026-12-05T15:26:00+00:00",
       "channel": "La Une",
       "title": "Meurtres au Mont Ventoux",
       "subtitle": "",
@@ -141,8 +29,8 @@
       "episode_nums": {}
     },
     {
-      "start": "2026-12-05T15:27:00+00:00",
-      "stop": "2026-12-05T16:31:00+00:00",
+      "start": "2026-12-05T15:26:00+00:00",
+      "stop": "2026-12-05T16:29:00+00:00",
       "channel": "La Une",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "La déchirure",
@@ -157,8 +45,8 @@
       }
     },
     {
-      "start": "2026-12-05T16:31:00+00:00",
-      "stop": "2026-12-05T17:33:00+00:00",
+      "start": "2026-12-05T16:29:00+00:00",
+      "stop": "2026-12-05T17:32:00+00:00",
       "channel": "La Une",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "Un homme en colère",
@@ -173,8 +61,8 @@
       }
     },
     {
-      "start": "2026-12-05T19:50:00+00:00",
-      "stop": "2026-12-05T21:35:00+00:00",
+      "start": "2026-12-05T19:49:00+00:00",
+      "stop": "2026-12-05T21:34:00+00:00",
       "channel": "La Une",
       "title": "Alexandra Ehle",
       "subtitle": "Message pour l'éternité",
@@ -190,7 +78,7 @@
     },
     {
       "start": "2026-12-05T21:39:00+00:00",
-      "stop": "2026-12-05T22:35:00+00:00",
+      "stop": "2026-12-05T22:34:00+00:00",
       "channel": "La Une",
       "title": "Astrid et Raphaëlle",
       "subtitle": "Sainte-Honorine",
@@ -205,7 +93,7 @@
       }
     },
     {
-      "start": "2026-12-05T22:35:00+00:00",
+      "start": "2026-12-05T22:34:00+00:00",
       "stop": "2026-12-05T23:29:00+00:00",
       "channel": "La Une",
       "title": "Astrid et Raphaëlle",
@@ -400,14 +288,17 @@
       "start": "2026-12-08T20:05:00+00:00",
       "stop": "2026-12-08T21:44:00+00:00",
       "channel": "TV5 Monde",
-      "title": "Meurtres à Concarneau",
-      "subtitle": "",
-      "description": "Dans la baie de Concarneau, au petit matin, un plongeur est découvert assassiné sur un rocher. Magali Morvan, de la gendarmerie locale, collabore avec Gabriel Rivière, du SRPJ de Quimper.",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres à Concarneau",
+      "description": "Dans la baie de Concarneau, au petit matin, un plongeur est découvert assassiné sur un rocher. Magali Morvan, de la gendarmerie locale, collabore avec Gabriel Rivière, du SRPJ de Quimper. L'enquête les emmène sur les bords de la mer d'Iroise, au coeur de l'histoire mouvementée de la Bretagne.",
       "category": "Crime",
       "icon": "",
       "origine": "telefilm",
       "serie": null,
-      "episode_nums": {}
+      "episode_nums": {
+        "xmltv_ns": "11.7.0/1",
+        "onscreen": "S12E08"
+      }
     },
     {
       "start": "2026-12-08T20:10:00+00:00",
@@ -442,8 +333,8 @@
       }
     },
     {
-      "start": "2026-12-08T21:08:00+00:00",
-      "stop": "2026-12-08T22:46:00+00:00",
+      "start": "2026-12-08T21:13:00+00:00",
+      "stop": "2026-12-08T22:55:00+00:00",
       "channel": "La Une",
       "title": "Alexandra Ehle",
       "subtitle": "La femme bleue",
@@ -493,14 +384,17 @@
       "start": "2026-12-09T13:05:00+00:00",
       "stop": "2026-12-09T14:42:00+00:00",
       "channel": "TV5 Monde",
-      "title": "Meurtres à Concarneau",
-      "subtitle": "",
-      "description": "Dans la baie de Concarneau, au petit matin, un plongeur est découvert assassiné sur un rocher. Magali Morvan, de la gendarmerie locale, collabore avec Gabriel Rivière, du SRPJ de Quimper.",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres à Concarneau",
+      "description": "Dans la baie de Concarneau, au petit matin, un plongeur est découvert assassiné sur un rocher. Magali Morvan, de la gendarmerie locale, collabore avec Gabriel Rivière, du SRPJ de Quimper. L'enquête les emmène sur les bords de la mer d'Iroise, au coeur de l'histoire mouvementée de la Bretagne.",
       "category": "Crime",
       "icon": "",
       "origine": "telefilm",
       "serie": null,
-      "episode_nums": {}
+      "episode_nums": {
+        "xmltv_ns": "11.7.0/1",
+        "onscreen": "S12E08"
+      }
     },
     {
       "start": "2026-12-09T13:30:00+00:00",
@@ -660,6 +554,86 @@
       "episode_nums": {
         "xmltv_ns": "6.7.0/1",
         "onscreen": "S07E08"
+      }
+    },
+    {
+      "start": "2026-12-11T13:00:00+00:00",
+      "stop": "2026-12-11T14:45:00+00:00",
+      "channel": "France 3",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres à la Pointe du Raz",
+      "description": "Le corps d'une vieille femme est retrouvé échoué sur la plage, au pied de la Pointe du Raz. Alors que les premiers éléments de l'enquête semble se diriger vers une noyade, la piste du meurtre est finalement envisagée. Cette affaire criminelle réveille une vielle légende Bretonne encore particulièrement répandue dans la région. Il s'agit de l'histoire d'Ankou, un ouvrier de la mort, qui vient à bord de sa charrette, recueillir les âmes des défunts pour les faire passer sur l'autre rive. Les enquêteurs cherchent à comprendre qui joue ainsi sur les peurs des habitants...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "7.6.0/1",
+        "onscreen": "S08E07"
+      }
+    },
+    {
+      "start": "2026-12-11T14:45:00+00:00",
+      "stop": "2026-12-11T16:25:00+00:00",
+      "channel": "France 3",
+      "title": "Meurtres à",
+      "subtitle": "Meurtres à Belle-Île",
+      "description": "Au milieu de la lande, le corps d'Antoine Legoff est retrouvé attaché aux pieds d'un menhir symbolisant un amant maudit d'une légende belle-Iloise. Marine Lamblin, commandante chevronnée au caractère bien trempé, enquête avec le capitaine Thomas Keller, un agaçant charmeur venu du continent. Rivalités amoureuses, mensonges, secrets et malversations immobilières vont bouleverser le calme de cette ile aux multiples facettes. Et si une jeune femme mystérieuse détenait à son insu la clé de l'énigme ? Dans le sang, les traumas enfouis du passé de Belle-Ile refont surface… jusqu'à tourmenter la commandant Lamblin elle-même.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "6.2.0/1",
+        "onscreen": "S07E03"
+      }
+    },
+    {
+      "start": "2026-12-11T19:59:00+00:00",
+      "stop": "2026-12-11T21:41:00+00:00",
+      "channel": "La Une",
+      "title": "Le voyageur",
+      "subtitle": "Le jardin du diable",
+      "description": "Dans sa traque des assassins impunis, le Voyageur tisse parfois des liens avec les enquêteurs locaux lesquels le contactent lorsqu'un évènement nouveau apparaît. C'est ce qu'il survient lorsqu'un gendarme appelle Kandinsky car un témoin se manifeste d'une façon étonnante. Ce dernier va lancer le Voyageur dans une des poursuites les plus dangereuses qu'il n'ait jamais menée depuis qu'il a pris la route.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Le Voyageur",
+      "episode_nums": {
+        "xmltv_ns": "2.4.0/1",
+        "onscreen": "S03E05"
+      }
+    },
+    {
+      "start": "2026-12-11T20:10:00+00:00",
+      "stop": "2026-12-11T21:10:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Le livre de Thot",
+      "description": "Une femme est retrouvée morte dans les sous-sols d'une église copte, embaumée comme une antique momie, vraisemblablement par un jeune homme qui réussit à s'échapper. Peu à peu, l'enquête oriente les recherches vers un mystérieux livre de l'Egypte antique qui renfermerait les secrets de l'immortalité...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "6.3.0/1",
+        "onscreen": "S07E04"
+      }
+    },
+    {
+      "start": "2026-12-11T21:10:00+00:00",
+      "stop": "2026-12-11T22:05:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "La théorie du tout",
+      "description": "Le corps d'un éminent professeur de mathématiques est retrouvé dans le coffre d'une voiture. Astrid et Raphaëlle orientent peu à peu leurs recherches sur une théorie mathématique révolutionnaire qui attise toutes les convoitises. De son côté, Tetsuo a quelque chose d'important à avouer à Astrid...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "5.3.0/1",
+        "onscreen": "S06E04"
       }
     }
   ]
