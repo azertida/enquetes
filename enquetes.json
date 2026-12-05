@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:32:39.768876+00:00",
+  "generated_at": "2026-12-05T20:22:55.935037+00:00",
   "window_start": "2026-12-05",
   "window_end": "2026-12-12",
   "source": "Pickx via iptv-org/epg",
@@ -12,8 +12,8 @@
     "Tipik"
   ],
   "missing_channels": [],
-  "series_count": 65,
-  "count": 39,
+  "series_count": 66,
+  "count": 41,
   "programmes": [
     {
       "start": "2026-12-05T13:43:00+00:00",
@@ -77,6 +77,19 @@
       }
     },
     {
+      "start": "2026-12-05T20:10:00+00:00",
+      "stop": "2026-12-05T21:40:00+00:00",
+      "channel": "France 3",
+      "title": "Brigade du fleuve - Sacrifices",
+      "subtitle": "",
+      "description": "Le corps sans vie de l'entraîneur d'un club de natation local est découvert sur les berges du Cher, provoquant une onde de choc parmi ses élèves. Cependant, son principal rival, Nicolas Chevalier, un ancien athlète aux méthodes très controversées que Katia connaît bien, ne semble pas du tout affecté par cette tragédie. Alors que la brigade commence ses investigations pour élucider ce crime mystérieux, les enquêteurs découvrent rapidement que ce meurtre sordide cache des enjeux bien plus sombres qu'une simple rivalité sportive...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Brigade du fleuve",
+      "episode_nums": {}
+    },
+    {
       "start": "2026-12-05T21:39:00+00:00",
       "stop": "2026-12-05T22:34:00+00:00",
       "channel": "La Une",
@@ -91,6 +104,19 @@
         "xmltv_ns": "6.4.0/1",
         "onscreen": "S07E05"
       }
+    },
+    {
+      "start": "2026-12-05T21:40:00+00:00",
+      "stop": "2026-12-05T23:15:00+00:00",
+      "channel": "France 3",
+      "title": "Brigade du fleuve",
+      "subtitle": "",
+      "description": "La BFG-37 est une brigade de gendarmerie pas tout à fait comme les autres. Outre ses missions habituelles de Police Judiciaire, cette brigade fluviale composée de plongeurs émérites est la seule de la région à pouvoir mener des enquêtes aussi bien sur la terre ferme que sur et sous l'eau. Une particularité qui amène les femmes et les hommes qui la composent à intervenir sur une grande partie du Val de Loire. Le surnom \"Brigade Flaubert\" n'a aucun rapport avec le célèbre auteur, mais liée à l'homme qui la dirige, le commandant Victor Flaubert. Ce matin-là, alors qu'ils découvrent le corps d'une jeune archéologue dans le coffre d'une voiture qui a sombré dans la Loire, l'enquête va les amener au château de Chambord...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Brigade du fleuve",
+      "episode_nums": {}
     },
     {
       "start": "2026-12-05T22:34:00+00:00",
