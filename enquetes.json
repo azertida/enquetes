@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T20:22:55.935037+00:00",
-  "window_start": "2026-12-05",
-  "window_end": "2026-12-12",
+  "generated_at": "2026-12-06T14:37:55.307856+00:00",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-13",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,127 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 41,
+  "count": 38,
   "programmes": [
-    {
-      "start": "2026-12-05T13:43:00+00:00",
-      "stop": "2026-12-05T15:26:00+00:00",
-      "channel": "La Une",
-      "title": "Meurtres au Mont Ventoux",
-      "subtitle": "",
-      "description": "À l'occasion des obsèques de son oncle, Alexia Méjean dite Alex, trente-huit ans, retourne dans son village natal où elle suscite visiblement la méfiance... Elle est pressée de vendre la belle propriété dont elle hérite, avec ses truffières qui ont fait la richesse de son oncle et qui sont aujourd'hui l'objet de toutes les convoitises. Vingt-cinq ans plus tôt, Alex alors adolescente s'était publiquement rebellée contre les superstitions locales liées au Drac, un dragon maléfique qui se cacherait dans les eaux d'une source voisine. Le lendemain matin, sa meilleure amie était retrouvée morte, le visage lacéré. Alex, accusée d'avoir défié le Drac, avait alors été éloignée du village par ses parents. Quand elle apprend que son oncle n'est pas mort de mort naturelle, Alex décide de rester. D'autant que d'autres décès récents sont tout aussi suspects. C'est Marc Messac, Son amour de jeunesse devenu officier de gendarmerie, qui est chargé de l'enquête...",
-      "category": "Mystery",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {}
-    },
-    {
-      "start": "2026-12-05T15:26:00+00:00",
-      "stop": "2026-12-05T16:29:00+00:00",
-      "channel": "La Une",
-      "title": "Léo Mattéï, brigade des mineurs",
-      "subtitle": "La déchirure",
-      "description": "Lucie Dervin est une mère heureuse. Mais un après-midi, alors qu'elle accompagne sa fille, Iris, au parc en bas de chez elle, celle-ci se fait kidnapper sous ses yeux. La police parvient à arrêter la voleuse qui prétend que Iris est sa fille à elle, enlevée à sa naissance dans la clinique où elle a accouché... La Brigade des Mineurs est saisie. A quelle famille appartient Iris ? Dervin ou Mosquera ? Mattéi et son équip A quelle famille appartient Iris ? Dervin ou Mosquera ? Mattéi et son équipe se retrouvent à gérer l'enquête la plus délicate de leur histoire.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Léo Mattéi",
-      "episode_nums": {
-        "xmltv_ns": "3.1.0/1",
-        "onscreen": "S04E02"
-      }
-    },
-    {
-      "start": "2026-12-05T16:29:00+00:00",
-      "stop": "2026-12-05T17:32:00+00:00",
-      "channel": "La Une",
-      "title": "Léo Mattéï, brigade des mineurs",
-      "subtitle": "Un homme en colère",
-      "description": "Au cœur d'une forêt, Guillard, flic à la BRB, exhume un sac rempli de billets de banque et découvre le cadavre d'une jeune fille... Anéanti, il réenterre le tout avec un air déterminé. Au même moment, il est appelé par la Brigade des Mineurs car le fils de son actuelle compagne vient d'agresser un copain de classe avec un couteau de combat. Furieux, Guillard fonce à la Brigade faire libérer le gamin. Sous la pression d Sous la pression de ce grand flic, Mattéi accepte de libérer le gamin, mais décide d'enquêter discrètement sur Guillard qui semble avoir des choses à cacher.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Léo Mattéi",
-      "episode_nums": {
-        "xmltv_ns": "3.0.0/1",
-        "onscreen": "S04E01"
-      }
-    },
-    {
-      "start": "2026-12-05T19:49:00+00:00",
-      "stop": "2026-12-05T21:34:00+00:00",
-      "channel": "La Une",
-      "title": "Alexandra Ehle",
-      "subtitle": "Message pour l'éternité",
-      "description": "Une momie non répertoriée est retrouvée dans les réserves du musée archéologique de Bordeaux. Il s'agit de François Von Kert, brillant archéologue et président de l'Université de Lettres de Bordeaux, qui a disparu depuis 70 jours. En l'autopsiant, Alex, aidée de Paolo, un jeune et charmant spécialiste de la momification, découvre que la technique employée par le meurtrier est clairement celle d'un expert qui connait parfaitement les rituels de la mythologie égyptienne. Dès lors, Alex s'interroge sur les motivations du meurtrier : pourquoi avoir choisi une technique aussi difficile pour faire disparaître le corps ? D'autant plus que cette technique présente un risque non négligeable de laisser des traces d'ADN... Qu'est-ce qui a poussé le tueur à un geste aussi fou ?",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Alexandra Ehle",
-      "episode_nums": {
-        "xmltv_ns": "4.0.0/1",
-        "onscreen": "S05E01"
-      }
-    },
-    {
-      "start": "2026-12-05T20:10:00+00:00",
-      "stop": "2026-12-05T21:40:00+00:00",
-      "channel": "France 3",
-      "title": "Brigade du fleuve - Sacrifices",
-      "subtitle": "",
-      "description": "Le corps sans vie de l'entraîneur d'un club de natation local est découvert sur les berges du Cher, provoquant une onde de choc parmi ses élèves. Cependant, son principal rival, Nicolas Chevalier, un ancien athlète aux méthodes très controversées que Katia connaît bien, ne semble pas du tout affecté par cette tragédie. Alors que la brigade commence ses investigations pour élucider ce crime mystérieux, les enquêteurs découvrent rapidement que ce meurtre sordide cache des enjeux bien plus sombres qu'une simple rivalité sportive...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Brigade du fleuve",
-      "episode_nums": {}
-    },
-    {
-      "start": "2026-12-05T21:39:00+00:00",
-      "stop": "2026-12-05T22:34:00+00:00",
-      "channel": "La Une",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Sainte-Honorine",
-      "description": "Un batelier est retrouvé mort assassiné sur sa péniche, le long des quais de la Seine. L'enquête oriente progressivement les recherches sur la piste d'une terrible vengeance...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "6.4.0/1",
-        "onscreen": "S07E05"
-      }
-    },
-    {
-      "start": "2026-12-05T21:40:00+00:00",
-      "stop": "2026-12-05T23:15:00+00:00",
-      "channel": "France 3",
-      "title": "Brigade du fleuve",
-      "subtitle": "",
-      "description": "La BFG-37 est une brigade de gendarmerie pas tout à fait comme les autres. Outre ses missions habituelles de Police Judiciaire, cette brigade fluviale composée de plongeurs émérites est la seule de la région à pouvoir mener des enquêtes aussi bien sur la terre ferme que sur et sous l'eau. Une particularité qui amène les femmes et les hommes qui la composent à intervenir sur une grande partie du Val de Loire. Le surnom \"Brigade Flaubert\" n'a aucun rapport avec le célèbre auteur, mais liée à l'homme qui la dirige, le commandant Victor Flaubert. Ce matin-là, alors qu'ils découvrent le corps d'une jeune archéologue dans le coffre d'une voiture qui a sombré dans la Loire, l'enquête va les amener au château de Chambord...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Brigade du fleuve",
-      "episode_nums": {}
-    },
-    {
-      "start": "2026-12-05T22:34:00+00:00",
-      "stop": "2026-12-05T23:29:00+00:00",
-      "channel": "La Une",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Les survivants",
-      "description": "Le corps d'un père de famille est retrouvé en pleine forêt, tué par une flèche. L'affaire se corse pour nos enquêteurs lorsqu'ils découvrent que la victime était adepte du survivalisme...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "6.5.0/1",
-        "onscreen": "S07E06"
-      }
-    },
     {
       "start": "2026-12-06T14:29:00+00:00",
       "stop": "2026-12-06T16:04:00+00:00",
@@ -316,7 +197,7 @@
       "channel": "TV5 Monde",
       "title": "Meurtres à...",
       "subtitle": "Meurtres à Concarneau",
-      "description": "Dans la baie de Concarneau, au petit matin, un plongeur est découvert assassiné sur un rocher. Magali Morvan, de la gendarmerie locale, collabore avec Gabriel Rivière, du SRPJ de Quimper. L'enquête les emmène sur les bords de la mer d'Iroise, au coeur de l'histoire mouvementée de la Bretagne.",
+      "description": "Dans la baie de Concarneau, au petit matin, un plongeur est découvert assassiné sur un rocher. Magali Morvan, de la gendarmerie locale, collabore avec Gabriel Rivière, du SRPJ de Quimper.",
       "category": "Crime",
       "icon": "",
       "origine": "telefilm",
@@ -412,7 +293,7 @@
       "channel": "TV5 Monde",
       "title": "Meurtres à...",
       "subtitle": "Meurtres à Concarneau",
-      "description": "Dans la baie de Concarneau, au petit matin, un plongeur est découvert assassiné sur un rocher. Magali Morvan, de la gendarmerie locale, collabore avec Gabriel Rivière, du SRPJ de Quimper. L'enquête les emmène sur les bords de la mer d'Iroise, au coeur de l'histoire mouvementée de la Bretagne.",
+      "description": "Dans la baie de Concarneau, au petit matin, un plongeur est découvert assassiné sur un rocher. Magali Morvan, de la gendarmerie locale, collabore avec Gabriel Rivière, du SRPJ de Quimper.",
       "category": "Crime",
       "icon": "",
       "origine": "telefilm",
@@ -660,6 +541,83 @@
       "episode_nums": {
         "xmltv_ns": "5.3.0/1",
         "onscreen": "S06E04"
+      }
+    },
+    {
+      "start": "2026-12-12T16:37:00+00:00",
+      "stop": "2026-12-12T17:34:00+00:00",
+      "channel": "La Une",
+      "title": "Léo Mattéï, brigade des mineurs",
+      "subtitle": "Hors de contrôle",
+      "description": "Léo Mattéi et son équipe sont en charge de retrouver les agresseurs d'un jeune adolescent violemment passé à tabac dans un parc, par une bande de jeunes. Malheureusement, aucune piste, ni aucun lien entre les différentes victimes qu'elle retrouve. La Brigade des Mineurs se demande si les agresseurs ne seraient pas des adolescents qui s'adonnent aux Happy Slapping, un phénomène nouveau qui consiste à frapper des passa La Brigade des Mineurs se demande si les agresseurs ne seraient pas des adolescents qui s'adonnent aux Happy Slapping, un phénomène nouveau qui consiste à frapper des passants en pleine rue tout en les filmant pour internet.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Léo Mattéi",
+      "episode_nums": {
+        "xmltv_ns": "3.2.0/1",
+        "onscreen": "S04E03"
+      }
+    },
+    {
+      "start": "2026-12-12T20:10:00+00:00",
+      "stop": "2026-12-12T21:40:00+00:00",
+      "channel": "France 3",
+      "title": "Brigade du fleuve - Le prix à payer",
+      "subtitle": "",
+      "description": "Un critique d'art et une galériste sont retrouvés dans la cabine d'un bateau dérivant sur la Loire, morts après avoir été forcés d'ingurgiter de la peinture. Si les premiers éléments de l'enquête tendent vers la thèse du crime passionnel, les membres de la brigade fluviale prennent vite conscience que l'affaire est plus complexe qu'il n'y parait. Creusant le passé des deux victimes, ils découvrent que, loin de partager une relation intime, elles vivaient dans un rapport de domination/soumission, le chantage du premier forçant la seconde à organiser à son corps défendant des soirées au cours desquelles il pouvait laisser libre cours à ses pulsions les plus malsaines...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Brigade du fleuve",
+      "episode_nums": {}
+    },
+    {
+      "start": "2026-12-12T21:40:00+00:00",
+      "stop": "2026-12-12T23:10:00+00:00",
+      "channel": "France 3",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres sur le lac Léman",
+      "description": "Le corps d'un homme d'affaires suisse est retrouvé noyé sur le Lac Léman. Son corps est attaché à un flottin représentant un être fantastique. Le Fabuleux Village des Flottins de la ville d'Évian-les-Bains doit justement ouvrir dans les prochains jours. L'enquête est confiée au gendarme français, Louis Jolly, et à la policière suisse, Sandrine Zermatten. La présence de la policière suisse n'est pas due au hasard.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "2.5.0/1",
+        "onscreen": "S03E06"
+      }
+    },
+    {
+      "start": "2026-12-12T21:53:00+00:00",
+      "stop": "2026-12-12T22:48:00+00:00",
+      "channel": "La Une",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Sati",
+      "description": "Une danseuse d'origine indienne a disparu et son appartement a été retrouvé saccagé. Kidnapping ou meurtre sanglant ? L'enquête révèle bientôt que cette femme vivait depuis peu sous une nouvelle identité...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "6.6.0/1",
+        "onscreen": "S07E07"
+      }
+    },
+    {
+      "start": "2026-12-12T22:48:00+00:00",
+      "stop": "2026-12-12T23:49:00+00:00",
+      "channel": "La Une",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Insomnies",
+      "description": "Astrid, perturbée par de sérieux troubles du sommeil, est hospitalisée dans une clinique spécialisée. Elle y découvre que ses troubles pourraient être liés à une sombre affaire de disparition de jeunes filles. Avec l'aide de Raphaëlle, Astrid se lance dans une enquête très particulière, entre rêve et réalité...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "6.7.0/1",
+        "onscreen": "S07E08"
       }
     }
   ]
