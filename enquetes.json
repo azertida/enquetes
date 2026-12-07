@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T17:30:16.398727+00:00",
-  "window_start": "2026-12-06",
-  "window_end": "2026-12-13",
+  "generated_at": "2026-12-07T17:26:20.307858+00:00",
+  "window_start": "2026-12-07",
+  "window_end": "2026-12-14",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,56 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 38,
+  "count": 39,
   "programmes": [
-    {
-      "start": "2026-12-06T14:29:00+00:00",
-      "stop": "2026-12-06T16:04:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres en Guadeloupe",
-      "description": "La lieutenant Telumée Magloire, de retour sur sa terre natale en Guadeloupe, doit enquêter sur le meurtre mystérieux d'un puissant industriel. Sa hiérarchie l'oblige à faire équipe avec un flic réserviste, vieux loup solitaire, le piquant Jean-Baptiste Lonteau pour qui, l'île n'a pas de secrets. Alors qu'un deuxième meurtre a lieu, tout aussi étrange que le premier, ils vont devoir découvrir ensemble qui sème la terreur, entre intrigantes traditions locales comme le quimbois et la réalité sociale et culturelle du pays.Une enquête qui va également résonner douloureusement avec leur histoire intime et personnelle. Une affaire dont ils ne ressortiront pas indemnes mais qui les aidera chacun à avancer et à (se) pardonner.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "9.7.0/1",
-        "onscreen": "S10E08"
-      }
-    },
-    {
-      "start": "2026-12-06T14:40:00+00:00",
-      "stop": "2026-12-06T16:20:00+00:00",
-      "channel": "France 3",
-      "title": "Alex Hugo",
-      "subtitle": "Mémoire morte",
-      "description": "Suite à un accident de voiture, Alex a perdu la mémoire et ne se souvient plus des six derniers mois de sa vie. Un pistolet qui a visiblement servi est découvert à l'intérieur de son véhicule. Et dans la cuisine de son chalet, plusieurs bouteilles d'alcool vides sont retrouvées...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Alex Hugo",
-      "episode_nums": {
-        "xmltv_ns": "4.1.0/1",
-        "onscreen": "S05E02"
-      }
-    },
-    {
-      "start": "2026-12-06T16:44:00+00:00",
-      "stop": "2026-12-06T17:43:00+00:00",
-      "channel": "La Une",
-      "title": "Munch",
-      "subtitle": "Destins croisés - 2",
-      "description": "Accusé du meurtre d'une jeune nageuse, un homme crie son innocence. Il part en cavale avec son fils de 7 ans, orphelin de mère. Munch va prendre le dossier à bras le corps et accepter de garder le petit garçon en fugue au cabinet.",
-      "category": "Drama",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Munch",
-      "episode_nums": {
-        "xmltv_ns": "1.1.0/1",
-        "onscreen": "S02E02"
-      }
-    },
     {
       "start": "2026-12-07T13:05:00+00:00",
       "stop": "2026-12-07T14:40:00+00:00",
@@ -517,7 +469,7 @@
       "channel": "France 2",
       "title": "Astrid et Raphaëlle",
       "subtitle": "Le livre de Thot",
-      "description": "Une femme est retrouvée morte dans les sous-sols d'une église copte, embaumée comme une antique momie, vraisemblablement par un jeune homme qui réussit à s'échapper. Peu à peu, l'enquête oriente les recherches vers un mystérieux livre de l'Egypte antique qui renfermerait les secrets de l'immortalité...",
+      "description": "Une femme est retrouvée morte dans les sous-sols d'une église copte, embaumée comme une antique momie, vraisemblablement par un jeune homme qui réussit à s'échapper.",
       "category": "Crime",
       "icon": "",
       "origine": "serie",
@@ -533,7 +485,7 @@
       "channel": "France 2",
       "title": "Astrid et Raphaëlle",
       "subtitle": "La théorie du tout",
-      "description": "Le corps d'un éminent professeur de mathématiques est retrouvé dans le coffre d'une voiture. Astrid et Raphaëlle orientent peu à peu leurs recherches sur une théorie mathématique révolutionnaire qui attise toutes les convoitises. De son côté, Tetsuo a quelque chose d'important à avouer à Astrid...",
+      "description": "Le corps d'un éminent professeur de mathématiques est retrouvé dans le coffre d'une voiture.",
       "category": "Crime",
       "icon": "",
       "origine": "serie",
@@ -619,6 +571,67 @@
         "xmltv_ns": "6.7.0/1",
         "onscreen": "S07E08"
       }
+    },
+    {
+      "start": "2026-12-13T14:23:00+00:00",
+      "stop": "2026-12-13T16:00:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres à Concarneau",
+      "description": "Dans la baie de Concarneau, au petit matin, un plongeur est découvert assassiné sur un rocher. Magali Morvan, de la gendarmerie locale, collabore avec Gabriel Rivière, du SRPJ de Quimper.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "11.7.0/1",
+        "onscreen": "S12E08"
+      }
+    },
+    {
+      "start": "2026-12-13T14:59:00+00:00",
+      "stop": "2026-12-13T16:38:00+00:00",
+      "channel": "La Une",
+      "title": "Commissaire Dupin",
+      "subtitle": "Les secrets de Brocéliande",
+      "description": "Lors d'une escapade dominicale dans la forêt de Brocéliande, le commissaire Dupin manque de renverser une jeune femme qui vient de trouver le cadavre de son mari, Fabien Cadiou.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "0.6.0/1",
+        "onscreen": "S01E07"
+      }
+    },
+    {
+      "start": "2026-12-13T16:38:00+00:00",
+      "stop": "2026-12-13T17:41:00+00:00",
+      "channel": "La Une",
+      "title": "Munch",
+      "subtitle": "Secret défense",
+      "description": "Munch est appelée dans un camp militaire pour gérer une situation de crise : Meriem, femme militaire, menace de faire exploser un dépôt de munitions. La jeune femme assure être en danger de mort sur la base et veut déserter. Elle demande à Munch de la défendre. Mais le corps d'un soldat retrouvé calciné dans un champ à proximité de la base risque de faire plonger Meriem pour de bon. Pour faire parler La grande muette, Munch va devoir porter le kaki et affronter le colonel Letelier, le propre père du jeune soldat décédé.",
+      "category": "Drama",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Munch",
+      "episode_nums": {
+        "xmltv_ns": "1.2.0/1",
+        "onscreen": "S02E03"
+      }
+    },
+    {
+      "start": "2026-12-13T19:51:00+00:00",
+      "stop": "2026-12-13T21:28:00+00:00",
+      "channel": "La Une",
+      "title": "Meurtres à Bouillon",
+      "subtitle": "",
+      "description": "Deux enquêtrices, l'une française, l'autre belge, sont contraintes d'enquêter ensemble dans l'univers des châteaux pendant la fête médiévale de Bouillon. Or tout les oppose, l'âge, l'origine sociale, le tempérament, les méthodes d'investigation, jusqu'à la vie amoureuse : l'ex-mari de la première n'est autre que le nouveau petit ami de la seconde. Arriveront-elles dans de telles circonstances à collaborer afin d'élucider le meurtre d'un aristocrate, tué à la frontière francobelge dans une mise en scène qui rappelle les origines légendaires de la figure tutélaire du pays, Godefroy de Bouillon ?",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {}
     }
   ]
 }
