@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T22:09:58.663560+00:00",
-  "window_start": "2026-12-07",
-  "window_end": "2026-12-14",
+  "generated_at": "2026-12-08T17:01:22.293687+00:00",
+  "window_start": "2026-12-08",
+  "window_end": "2026-12-15",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,72 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 39,
+  "count": 40,
   "programmes": [
-    {
-      "start": "2026-12-07T13:05:00+00:00",
-      "stop": "2026-12-07T14:40:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Les petits meurtres d'Agatha Christie",
-      "subtitle": "Le vallon",
-      "description": "Gréco et Max enquêtent dans une clinique de chirurgie esthétique où se fait opérer la jet-set du monde entier, dans le plus grand secret. Un jeune chirurgien a été assassiné, puis c'est au tour du grand patron d'être tué par balle. Que cache la luxueuse clinique du Docteur Rivière ? Rose est très embarrassée car sa propre mère, la richissime Barbara Bellecour, se retrouve sur la liste des suspects. Barbara était en effet non seulement la fidèle patiente mais une des maîtresses du Docteur Rivière.",
-      "category": "Mystery",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Les Petits Meurtres",
-      "episode_nums": {
-        "xmltv_ns": "2.2.0/1",
-        "onscreen": "S03E03"
-      }
-    },
-    {
-      "start": "2026-12-07T13:25:00+00:00",
-      "stop": "2026-12-07T14:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Citius Altius Fortius",
-      "description": "Sarah, jeune athlète de haut niveau, est retrouvée morte dans le parc de l'école de sport de Montpellier. Qui a pu la tuer ? Son ex petit ami qu'elle harcelait nuit et jour ? Ou son entraîneur qu'elle s'apprêtait à quitter ? Léa et Paul enquêtent sur un crime calculé avec minutie. La vérité est bien plus complexe qu'il n'y paraît, et chaque suspect a son alibi.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "6.3.0/1",
-        "onscreen": "S07E04"
-      }
-    },
-    {
-      "start": "2026-12-07T14:25:00+00:00",
-      "stop": "2026-12-07T15:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "L'inconnu",
-      "description": "Un homme amnésique déambule dans les rues, sa blouse d'hôpital maculée de sang, murmurant inlassablement \"Elle est morte\". Mais qui est-il? Et à qui appartient ce sang? Une victime est en danger, le temps est compté pour la retrouver avant qu'il ne soit trop tard.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "6.4.0/1",
-        "onscreen": "S07E05"
-      }
-    },
-    {
-      "start": "2026-12-07T15:25:00+00:00",
-      "stop": "2026-12-07T16:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Les sacrifiés",
-      "description": "Alors que Léa poursuit sa quête pour trouver le mystérieux tireur qui a abattu Paul et les parents de Franck, sa principale piste s'arrête net: Marc Ziani, son suspect principal, est retrouvé mort après une altercation avec Franck. La suspicion plane sur Franck, mais Léa refuse de croire qu'il puisse être le meurtrier. Le compte à rebours est enclenché et la tension monte alors que Léa et Paul cherchent désespérément à découvrir enfin la véritable identité de leur ennemi qui les menace depuis des années...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "6.5.0/1",
-        "onscreen": "S07E06"
-      }
-    },
     {
       "start": "2026-12-08T00:31:00+00:00",
       "stop": "2026-12-08T02:07:00+00:00",
@@ -192,8 +128,8 @@
       }
     },
     {
-      "start": "2026-12-08T21:13:00+00:00",
-      "stop": "2026-12-08T22:55:00+00:00",
+      "start": "2026-12-08T21:15:00+00:00",
+      "stop": "2026-12-08T22:57:00+00:00",
       "channel": "La Une",
       "title": "Alexandra Ehle",
       "subtitle": "La femme bleue",
@@ -237,6 +173,22 @@
       "episode_nums": {
         "xmltv_ns": "0.3.0/1",
         "onscreen": "S01E04"
+      }
+    },
+    {
+      "start": "2026-12-08T23:52:00+00:00",
+      "stop": "2026-12-09T00:04:00+00:00",
+      "channel": "La Une",
+      "title": "J'ai les clés",
+      "subtitle": "Beloeil et ses princes: Les secrets de notre petit Versailles",
+      "description": "C'est une histoire qui remonte à huit siècles ! Ils sont nombreux à l'avoir surnommé notre Versailles belge. Il fut notamment le refuge d'un prince aventurier, ami de Casanova, de Marie-Antoinette ou de l'impératrice Catherine II de Russie. Mais le château de Beloeil est loin d'avoir livré tous ses secrets.",
+      "category": "Tourism",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "0.1.0/1",
+        "onscreen": "S01E02"
       }
     },
     {
@@ -416,6 +368,38 @@
       }
     },
     {
+      "start": "2026-12-11T02:12:00+00:00",
+      "stop": "2026-12-11T02:58:00+00:00",
+      "channel": "TF1",
+      "title": "Léo Mattéï, brigade des mineurs",
+      "subtitle": "La vocation de Margot - 1ère partie",
+      "description": "Après un home-jacking dans la chocolaterie Valentin, Livia, la fille des propriétaires, est enlevée. Alors que Léo Mattéï et son équipe mettent tout en oeuvre pour la retrouver Livia et ses ravisseurs, nos enquêteurs vont découvrir que derrière la façade féérique de la chocolaterie, se cachent des secrets familles bien gardés...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Léo Mattéi",
+      "episode_nums": {
+        "xmltv_ns": "12.0.0/1",
+        "onscreen": "S13E01"
+      }
+    },
+    {
+      "start": "2026-12-11T02:58:00+00:00",
+      "stop": "2026-12-11T03:46:00+00:00",
+      "channel": "TF1",
+      "title": "Léo Mattéï, brigade des mineurs",
+      "subtitle": "La vocation de Margot - 2ème partie",
+      "description": "Léo Mattéï et sa brigade de protection des mineurs sont de retour à Marseille avec trois nouvelles enquêtes. Sur le plan personnel, le commandant solitaire n'est pas au bout de ses surprises...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Léo Mattéi",
+      "episode_nums": {
+        "xmltv_ns": "12.1.0/1",
+        "onscreen": "S13E02"
+      }
+    },
+    {
       "start": "2026-12-11T13:00:00+00:00",
       "stop": "2026-12-11T14:45:00+00:00",
       "channel": "France 3",
@@ -541,8 +525,8 @@
       }
     },
     {
-      "start": "2026-12-12T21:53:00+00:00",
-      "stop": "2026-12-12T22:48:00+00:00",
+      "start": "2026-12-12T21:55:00+00:00",
+      "stop": "2026-12-12T22:50:00+00:00",
       "channel": "La Une",
       "title": "Astrid et Raphaëlle",
       "subtitle": "Sati",
@@ -557,8 +541,8 @@
       }
     },
     {
-      "start": "2026-12-12T22:48:00+00:00",
-      "stop": "2026-12-12T23:49:00+00:00",
+      "start": "2026-12-12T22:50:00+00:00",
+      "stop": "2026-12-12T23:51:00+00:00",
       "channel": "La Une",
       "title": "Astrid et Raphaëlle",
       "subtitle": "Insomnies",
@@ -632,6 +616,38 @@
       "origine": "telefilm",
       "serie": null,
       "episode_nums": {}
+    },
+    {
+      "start": "2026-12-14T13:05:00+00:00",
+      "stop": "2026-12-14T14:40:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Les petits meurtres d'Agatha Christie",
+      "subtitle": "Quand les souris dansent",
+      "description": "Max tente de recoller les morceaux avec son ex-femme en lui proposant un voyage à Venise, mais sans succès, car celle-ci a définitivement tourné la page et lui fait comprendre que c'est terminé. Les parents de Rose, considérant que son métier de psychologue ne mènera à rien, veulent qu'elle prenne un travail de secrétaire dans l'entreprise de son père, sinon ils lui coupent les vivres et adieu belle voiture et train de vie luxueux.C'est suite à cette discussion que le père de Rose se rend dans un club privé, tenue par la bien connue Madame Maude, dans lequel de hauts responsables peuvent profiter des services de jeunes filles fournies par Madame Maude.C'est dans ce cercle, mêlant hauts dirigeants de l'État et riches homme d'affaire, que la commissaire Gréco devra résoudre un meurtre. Mais c'est sans compter les dissimulations de la DST et les pressions des plus hautes instances qui donneront du fil à retordre à Gréco, au grand dam du commissaire divisionnaire Legoff.",
+      "category": "Mystery",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Les Petits Meurtres",
+      "episode_nums": {
+        "xmltv_ns": "2.4.0/1",
+        "onscreen": "S03E05"
+      }
+    },
+    {
+      "start": "2026-12-14T21:40:00+00:00",
+      "stop": "2026-12-14T23:15:00+00:00",
+      "channel": "France 2",
+      "title": "Candice Renoir",
+      "subtitle": "Chacun dirige l'eau vers son moulin",
+      "description": "Suite à leur non-demande en mariage, Candice et Antoine partent en voyage de non-noces en Corse. Ils ont cassé leurs tirelires pour s'offrir un séjour de rêve dans un sublime hôtel. L'endroit respire le luxe et le raffinement. Lors du dîner, Candice se fait remarquer. Antoine s'embrouille avec un homme qu'il prend pour un dragueur. Un peu trop peut-être ? Lors du dîner, Candice se fait remarquer avec sa jolie robe à fleurs et son rire éclatant, un peu trop peut-être ? Antoine s'embrouille avec un homme qu'il prend pour un dragueur. S'en suit une bagarre, une nuit séparée et une décision prise de rentrer. Mais le lendemain, le pseudo dragueur est retrouvé mort dans le coffre de la voiture.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Candice Renoir",
+      "episode_nums": {
+        "xmltv_ns": "10.0.0/1",
+        "onscreen": "S11E01"
+      }
     }
   ]
 }
