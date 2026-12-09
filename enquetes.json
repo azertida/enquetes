@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T20:57:29.484126+00:00",
-  "window_start": "2026-12-08",
-  "window_end": "2026-12-15",
+  "generated_at": "2026-12-09T19:16:32.506750+00:00",
+  "window_start": "2026-12-09",
+  "window_end": "2026-12-16",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,184 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 40,
+  "count": 37,
   "programmes": [
-    {
-      "start": "2026-12-08T00:31:00+00:00",
-      "stop": "2026-12-08T02:07:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres en Guadeloupe",
-      "description": "La lieutenant Telumée Magloire, de retour sur sa terre natale en Guadeloupe, doit enquêter sur le meurtre mystérieux d'un puissant industriel. Sa hiérarchie l'oblige à faire équipe avec un flic réserviste, vieux loup solitaire, le piquant Jean-Baptiste Lonteau pour qui, l'île n'a pas de secrets. Alors qu'un deuxième meurtre a lieu, tout aussi étrange que le premier, ils vont devoir découvrir ensemble qui sème la terreur, entre intrigantes traditions locales comme le quimbois et la réalité sociale et culturelle du pays.Une enquête qui va également résonner douloureusement avec leur histoire intime et personnelle. Une affaire dont ils ne ressortiront pas indemnes mais qui les aidera chacun à avancer et à (se) pardonner.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "9.7.0/1",
-        "onscreen": "S10E08"
-      }
-    },
-    {
-      "start": "2026-12-08T13:30:00+00:00",
-      "stop": "2026-12-08T14:30:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Vendetta",
-      "description": "Camille est de retour à Montpellier pour réaliser son rêve de chanteuse, mais elle est loin d'imaginer le cauchemar qui l'attend. Alors qu'une musicienne du groupe est retrouvée poignardée, Camille découvre qu'elle était la cible initiale ! Les gendarmes se lancent dans une course effrénée pour trouver le meurtrier, dont la vengeance est aussi méticuleuse que celle du célèbre Monte-Cristo. Qui en veut à Camille, et pourquoi? Le temps est compté pour sauver sa vie.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "6.6.0/1",
-        "onscreen": "S07E07"
-      }
-    },
-    {
-      "start": "2026-12-08T14:30:00+00:00",
-      "stop": "2026-12-08T15:35:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "La pêche miraculeuse",
-      "description": "Le calme en mer est brisé lorsque le corps sans vie d'un ancien pêcheur devenu inspecteur des pêches est découvert prisonnier d'un filet de chalutier. Léa et Paul se lancent dans une enquête qui les mènera au coeur d'un système opaque de quotas de pêche et de trafics en tous genres. Mais comment le corps est-il arrivé dans le filet? Était-il une victime collatérale ou la véritable cible? Les mystères se multiplient, la tension monte, et chaque indice les rapproche un peu plus de la vérité.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "6.7.0/1",
-        "onscreen": "S07E08"
-      }
-    },
-    {
-      "start": "2026-12-08T15:35:00+00:00",
-      "stop": "2026-12-08T16:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Verdict - 1ère partie",
-      "description": "Au sein de la brigade de gendarmerie, le couple divorcé formé par la commandante Léa Soler et le capitaine Paul Marchal poursuit ses enquêtes. Dans le travail comme dans la vie, les ex-conjoints doivent mettre de côté leurs différends.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "6.8.0/1",
-        "onscreen": "S07E09"
-      }
-    },
-    {
-      "start": "2026-12-08T20:05:00+00:00",
-      "stop": "2026-12-08T21:44:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres à Concarneau",
-      "description": "Dans la baie de Concarneau, au petit matin, un plongeur est découvert assassiné sur un rocher. Magali Morvan, de la gendarmerie locale, collabore avec Gabriel Rivière, du SRPJ de Quimper.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "11.7.0/1",
-        "onscreen": "S12E08"
-      }
-    },
-    {
-      "start": "2026-12-08T20:10:00+00:00",
-      "stop": "2026-12-08T21:00:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "L'homme idéal",
-      "description": "Au Grand Hôtel de La Seyne-sur-Mer, une employée est retrouvée morte le jour où elle devait enfin rencontrer l'homme avec qui elle échangeait en ligne.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "2.2.0/1",
-        "onscreen": "S03E03"
-      }
-    },
-    {
-      "start": "2026-12-08T21:00:00+00:00",
-      "stop": "2026-12-08T21:50:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "Pour le meilleur et pour le pire",
-      "description": "Au lendemain du mariage de Mehdi, la fête vire au drame lorsqu'un corps est découvert dans le jardin du domaine. Très vite, la mariée disparaît à son tour.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "2.3.0/1",
-        "onscreen": "S03E04"
-      }
-    },
-    {
-      "start": "2026-12-08T21:15:00+00:00",
-      "stop": "2026-12-08T22:57:00+00:00",
-      "channel": "La Une",
-      "title": "Alexandra Ehle",
-      "subtitle": "La femme bleue",
-      "description": "Le corps d'une femme nue est retrouve¿ entie¿rement peint en bleu et expose¿ telle une œuvre sur le parvis du centre d'art nume¿rique de Bordeaux. La victime, Clara Navarro, e¿tait une artiste de la re¿gion. Pour de¿coder le message de cette mise en sce¿ne ironique, Alex devra plonger dans les secrets de la vie amoureuse de Clara qui, sous le vernis d'une vie heureuse, dissimulait des blessures passe¿es. Mais pour e¿tre efficace, il va lui falloir rallier a¿ elle sa nouvelle assistante Imoge¿ne, charge¿e en secret de documenter ses de¿rives pour la faire virer...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Alexandra Ehle",
-      "episode_nums": {
-        "xmltv_ns": "4.1.0/1",
-        "onscreen": "S05E02"
-      }
-    },
-    {
-      "start": "2026-12-08T21:50:00+00:00",
-      "stop": "2026-12-08T22:40:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "Du sang dans les nuages",
-      "description": "Tom et Lola sont face à une énigme inattendue : ils découvrent, dans la nacelle d'une montgolfière, le corps inerte d'un homme poignardé dans le dos.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "0.2.0/1",
-        "onscreen": "S01E03"
-      }
-    },
-    {
-      "start": "2026-12-08T22:40:00+00:00",
-      "stop": "2026-12-08T23:30:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "Jeu de piste",
-      "description": "La brigade retrouve le corps d'un homme dans un quartier touristique.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "0.3.0/1",
-        "onscreen": "S01E04"
-      }
-    },
-    {
-      "start": "2026-12-08T23:52:00+00:00",
-      "stop": "2026-12-09T00:04:00+00:00",
-      "channel": "La Une",
-      "title": "J'ai les clés",
-      "subtitle": "Beloeil et ses princes: Les secrets de notre petit Versailles",
-      "description": "C'est une histoire qui remonte à huit siècles ! Ils sont nombreux à l'avoir surnommé notre Versailles belge. Il fut notamment le refuge d'un prince aventurier, ami de Casanova, de Marie-Antoinette ou de l'impératrice Catherine II de Russie. Mais le château de Beloeil est loin d'avoir livré tous ses secrets.",
-      "category": "Tourism",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "0.1.0/1",
-        "onscreen": "S01E02"
-      }
-    },
     {
       "start": "2026-12-09T13:05:00+00:00",
       "stop": "2026-12-09T14:42:00+00:00",
@@ -336,7 +160,7 @@
       }
     },
     {
-      "start": "2026-12-10T19:32:00+00:00",
+      "start": "2026-12-10T19:33:00+00:00",
       "stop": "2026-12-10T20:30:00+00:00",
       "channel": "La Une",
       "title": "Astrid et Raphaëlle",
@@ -353,7 +177,7 @@
     },
     {
       "start": "2026-12-10T20:30:00+00:00",
-      "stop": "2026-12-10T21:39:00+00:00",
+      "stop": "2026-12-10T21:41:00+00:00",
       "channel": "La Une",
       "title": "Astrid et Raphaëlle",
       "subtitle": "Insomnies",
@@ -368,8 +192,8 @@
       }
     },
     {
-      "start": "2026-12-11T02:12:00+00:00",
-      "stop": "2026-12-11T02:58:00+00:00",
+      "start": "2026-12-11T02:13:00+00:00",
+      "stop": "2026-12-11T02:59:00+00:00",
       "channel": "TF1",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "La vocation de Margot - 1ère partie",
@@ -384,8 +208,8 @@
       }
     },
     {
-      "start": "2026-12-11T02:58:00+00:00",
-      "stop": "2026-12-11T03:46:00+00:00",
+      "start": "2026-12-11T02:59:00+00:00",
+      "stop": "2026-12-11T03:48:00+00:00",
       "channel": "TF1",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "La vocation de Margot - 2ème partie",
@@ -432,7 +256,7 @@
       }
     },
     {
-      "start": "2026-12-11T19:59:00+00:00",
+      "start": "2026-12-11T19:58:00+00:00",
       "stop": "2026-12-11T21:41:00+00:00",
       "channel": "La Une",
       "title": "Le voyageur",
@@ -647,6 +471,134 @@
       "episode_nums": {
         "xmltv_ns": "10.0.0/1",
         "onscreen": "S11E01"
+      }
+    },
+    {
+      "start": "2026-12-15T00:51:00+00:00",
+      "stop": "2026-12-15T02:30:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres à Concarneau",
+      "description": "Dans la baie de Concarneau, au petit matin, un plongeur est découvert assassiné sur un rocher. Magali Morvan, de la gendarmerie locale, collabore avec Gabriel Rivière, du SRPJ de Quimper.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "11.7.0/1",
+        "onscreen": "S12E08"
+      }
+    },
+    {
+      "start": "2026-12-15T05:13:00+00:00",
+      "stop": "2026-12-15T05:25:00+00:00",
+      "channel": "TF1",
+      "title": "Les Chapardeurs",
+      "subtitle": "Les Aventurières de la dent perdue",
+      "description": "Dépitée de n'avoir jamais rien accroché au mur des chapardages, Yuna part avec Arrietty à la recherche d'une... dent de lait de Zumain! Sauf que, chez les Zumains, quand on perd une dent on reçoit une surprise à la place. Et si Gurnard avait la solution dans sa besace?",
+      "category": "Cartoon",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Les Aventurières",
+      "episode_nums": {
+        "xmltv_ns": "0.29.0/1",
+        "onscreen": "S01E30"
+      }
+    },
+    {
+      "start": "2026-12-15T13:20:00+00:00",
+      "stop": "2026-12-15T14:50:00+00:00",
+      "channel": "France 3",
+      "title": "Commissaire Dupin",
+      "subtitle": "Triple meurtre aux Glénan",
+      "description": "Un touriste découvre trois cadavres : celui de Lucas Lefort, directeur d'une école de voile sur l'île de Saint-Nicolas ; de Yannick Connan, chef d'entreprise dans l'immobilier, ainsi que celui de Pageot, proche de l'extrême droite, propriétaire de deux chevaux et de plusieurs voitures de collection. Les trois victimes ont absorbé une dose d'un puissant sédatif après un repas bien arrosé au restaurant de Solenn Nuz. Le commissaire Georges Dupin est informé que les trois victimes avaient le projet de construire un complexe hôtelier sur cette île de l'archipel des Glénan, malgré le fait que toute la zone soit protégée par la législation. De dessous de table en irrégularités, en passant par l'élimination des gêneurs, l'enquête de Dupin va révéler les recoins peu reluisants d'une petite société avide de gains et sans scrupules. Parallèlement, Claire Chauffin, la petite amie de Georges Dupin, arrive à Concarneau dans l'espoir de passer des vacances en amoureux...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "0.1.0/1",
+        "onscreen": "S01E02"
+      }
+    },
+    {
+      "start": "2026-12-15T20:05:00+00:00",
+      "stop": "2026-12-15T21:46:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres dans le Cantal",
+      "description": "Le corps de Yann Privat, restaurateur réputé, est retrouvé empoisonné et flottant dans un lac du Cézallier. L'homme était magouilleur en affaire, les suspects ne manquent pas ; mais ici les locaux préfèrent dire que c'est un méfait du Drac, un lutin malfaisant qui empoisonne la vie des gens. Quand un deuxième chef est lui aussi victime d'un empoisonnement fatal, nos deux gendarmes, les capitaines Frédéric Dussaut et Sarah Waro, s'interrogent : la mort d'une restauratrice, quelques mois plus tôt, ne serait-elle pas, également, liée à cette affaire ? Ensemble, ils vont devoir résoudre l'enquête avant qu'un nouvel assassinat n'ait lieu, tout en se confrontant au deuil impossible de leur fils, survenu un an plus tôt, par accident à la Réunion.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "9.6.0/1",
+        "onscreen": "S10E07"
+      }
+    },
+    {
+      "start": "2026-12-15T20:10:00+00:00",
+      "stop": "2026-12-15T20:55:00+00:00",
+      "channel": "France 3",
+      "title": "Tom et Lola",
+      "subtitle": "L'ultra des Damnés",
+      "description": "Pendant un ultra-trail de 130 kilomètres, un coureur est retrouvé mort en pleine forêt par une autre participante. Sans réseau ni repères, les traileurs, épuisés après des heures de course extrême.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tom et Lola",
+      "episode_nums": {
+        "xmltv_ns": "2.4.0/1",
+        "onscreen": "S03E05"
+      }
+    },
+    {
+      "start": "2026-12-15T20:55:00+00:00",
+      "stop": "2026-12-15T21:45:00+00:00",
+      "channel": "France 3",
+      "title": "Tom et Lola",
+      "subtitle": "Le dernier voyage",
+      "description": "Un couple monte dans le téléphérique du mont Faron. A l'arrivée, au pied de la montagne, l'homme est retrouvé mort dans la cabine et sa femme a disparu, comme volatilisée en plein trajet.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tom et Lola",
+      "episode_nums": {
+        "xmltv_ns": "2.5.0/1",
+        "onscreen": "S03E06"
+      }
+    },
+    {
+      "start": "2026-12-15T21:45:00+00:00",
+      "stop": "2026-12-15T22:35:00+00:00",
+      "channel": "France 3",
+      "title": "Tom et Lola",
+      "subtitle": "Cap ou pas cap",
+      "description": "Depuis le sommet d'une falaise impressionnante surplombant la mer, Roméo plonge d'un seul élan. Contre toute attente, il ne refait pas surface. Ses amis, pétrifiés par l'appréhension.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tom et Lola",
+      "episode_nums": {
+        "xmltv_ns": "0.4.0/1",
+        "onscreen": "S01E05"
+      }
+    },
+    {
+      "start": "2026-12-15T22:35:00+00:00",
+      "stop": "2026-12-15T23:25:00+00:00",
+      "channel": "France 3",
+      "title": "Tom et Lola",
+      "subtitle": "Une mort d'avance",
+      "description": "Une septuagénaire se présente un matin au commissariat. Elle clame devant tout le monde qu'elle est en train d'être assassinée par son mari. Problème : ce dernier est mort sept mois plus tôt. Mais.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tom et Lola",
+      "episode_nums": {
+        "xmltv_ns": "0.5.0/1",
+        "onscreen": "S01E06"
       }
     }
   ]
