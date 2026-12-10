@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T23:43:45.479655+00:00",
-  "window_start": "2026-12-09",
-  "window_end": "2026-12-16",
+  "generated_at": "2026-12-10T21:12:38.567374+00:00",
+  "window_start": "2026-12-10",
+  "window_end": "2026-12-17",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,120 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 37,
+  "count": 38,
   "programmes": [
-    {
-      "start": "2026-12-09T13:05:00+00:00",
-      "stop": "2026-12-09T14:42:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres à Concarneau",
-      "description": "Dans la baie de Concarneau, au petit matin, un plongeur est découvert assassiné sur un rocher. Magali Morvan, de la gendarmerie locale, collabore avec Gabriel Rivière, du SRPJ de Quimper.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "11.7.0/1",
-        "onscreen": "S12E08"
-      }
-    },
-    {
-      "start": "2026-12-09T13:30:00+00:00",
-      "stop": "2026-12-09T14:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Verdict - 2ème partie",
-      "description": "Au sein de la brigade de gendarmerie, le couple divorcé formé par la commandante Léa Soler et le capitaine Paul Marchal poursuit ses enquêtes. Dans le travail comme dans la vie, les ex-conjoints doivent mettre de côté leurs différends.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "6.9.0/1",
-        "onscreen": "S07E10"
-      }
-    },
-    {
-      "start": "2026-12-09T14:25:00+00:00",
-      "stop": "2026-12-09T15:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Tous les chemins mènent à Jacques",
-      "description": "Grabels, village étape du chemin de Compostelle, voit surgir un miracle : du sang coule dans la source ! C'est celui de Jacques, le maire du village retrouvé mort dans une crevasse, un peu plus haut. Alors que nos héros enquêtent parmi les pèlerins encore sous le choc, ils apprennent que Jacques avait fait une incroyable découverte dans son jardin : un mystérieux haut-relief datant du Moyen-Âge... A-t-il été tué à cause de cette découverte ? Ou est-ce une histoire plus personnelle, même... romantique ? Et Paul et Léa le savent bien : on n'oublie pas si facilement son premier amour.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "6.10.0/1",
-        "onscreen": "S07E11"
-      }
-    },
-    {
-      "start": "2026-12-09T15:25:00+00:00",
-      "stop": "2026-12-09T16:25:00+00:00",
-      "channel": "France 3",
-      "title": "Tandem",
-      "subtitle": "Inkil Chumpi",
-      "description": "Alors qu'un mariage approche à grands pas, une archéologue est retrouvée morte au pied d'une momie Inca dans un musée. Paul pense que la mort est liée à une malédiction, tandis que Léa soupçonne un stratagème. Ensemble, ils se lancent dans une enquête palpitante pour dévoiler la vérité sur cette mystérieuse affaire Inca. Le temps presse car le mariage tant attendu approche à grands pas. Sauront-ils résoudre le mystère à temps pour enfin célébrer cette union ?",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tandem",
-      "episode_nums": {
-        "xmltv_ns": "6.11.0/1",
-        "onscreen": "S07E12"
-      }
-    },
-    {
-      "start": "2026-12-09T20:10:00+00:00",
-      "stop": "2026-12-09T21:55:00+00:00",
-      "channel": "France 2",
-      "title": "Capitaine Marleau",
-      "subtitle": "La septième danse",
-      "description": "Marleau déboule en urgence au Festival de danse qu'organisent chaque année Véronique et Alexandre Rémonville sur leur domaine. Leur fille a disparu dans des circonstances inquiétantes, puis c'est le frère d'Alexandre qui est assassiné. Pendant que les festivaliers dansent, Marleau essaie de comprendre ce que cachent les silences de Véronique sur son passé. Quels secrets partageait-elle avec la victime et qui est Zoé, cette jeune inconnue qui semble catalyser les passions ?...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Capitaine Marleau",
-      "episode_nums": {
-        "xmltv_ns": "4.1.0/1",
-        "onscreen": "S05E02"
-      }
-    },
-    {
-      "start": "2026-12-09T21:55:00+00:00",
-      "stop": "2026-12-09T23:30:00+00:00",
-      "channel": "France 2",
-      "title": "Capitaine Marleau",
-      "subtitle": "Marleau à Saint-Tropez",
-      "description": "Avec l'aide d'un prêtre, la capitaine Marleau tente d'élucider le suicide d'une jeune Espagnole, qui semblait liée à une charismatique abbesse.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Capitaine Marleau",
-      "episode_nums": {
-        "xmltv_ns": "4.0.0/1",
-        "onscreen": "S05E01"
-      }
-    },
-    {
-      "start": "2026-12-09T23:30:00+00:00",
-      "stop": "2026-12-10T01:00:00+00:00",
-      "channel": "France 2",
-      "title": "Capitaine Marleau",
-      "subtitle": "Brouillard en thalasso",
-      "description": "Dans la thalasso d'un hôtel de luxe, le corps d'un sexagénaire est retrouvé mort, immergé dans un bain de boue. Dépêchée sur les lieux, Marleau procède à l'arrestation d'un jeune SDF que tout semble accuser.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Capitaine Marleau",
-      "episode_nums": {
-        "xmltv_ns": "0.3.0/1",
-        "onscreen": "S01E04"
-      }
-    },
     {
       "start": "2026-12-10T13:20:00+00:00",
       "stop": "2026-12-10T14:50:00+00:00",
@@ -192,8 +80,8 @@
       }
     },
     {
-      "start": "2026-12-11T02:13:00+00:00",
-      "stop": "2026-12-11T02:59:00+00:00",
+      "start": "2026-12-11T02:14:00+00:00",
+      "stop": "2026-12-11T03:00:00+00:00",
       "channel": "TF1",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "La vocation de Margot - 1ère partie",
@@ -208,7 +96,7 @@
       }
     },
     {
-      "start": "2026-12-11T02:59:00+00:00",
+      "start": "2026-12-11T03:00:00+00:00",
       "stop": "2026-12-11T03:48:00+00:00",
       "channel": "TF1",
       "title": "Léo Mattéï, brigade des mineurs",
@@ -256,8 +144,8 @@
       }
     },
     {
-      "start": "2026-12-11T19:58:00+00:00",
-      "stop": "2026-12-11T21:41:00+00:00",
+      "start": "2026-12-11T19:57:00+00:00",
+      "stop": "2026-12-11T21:40:00+00:00",
       "channel": "La Une",
       "title": "Le voyageur",
       "subtitle": "Le jardin du diable",
@@ -599,6 +487,131 @@
       "episode_nums": {
         "xmltv_ns": "0.5.0/1",
         "onscreen": "S01E06"
+      }
+    },
+    {
+      "start": "2026-12-16T00:30:00+00:00",
+      "stop": "2026-12-16T01:29:00+00:00",
+      "channel": "TF1",
+      "title": "Léo Mattéï, brigade des mineurs",
+      "subtitle": "Les Disparus - 1ère partie",
+      "description": "Léo Mattéï et sa brigade de protection des mineurs sont de retour à Marseille avec trois nouvelles enquêtes. Sur le plan personnel, le commandant solitaire n'est pas au bout de ses surprises...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Léo Mattéi",
+      "episode_nums": {
+        "xmltv_ns": "12.2.0/1",
+        "onscreen": "S13E03"
+      }
+    },
+    {
+      "start": "2026-12-16T01:29:00+00:00",
+      "stop": "2026-12-16T02:20:00+00:00",
+      "channel": "TF1",
+      "title": "Léo Mattéï, brigade des mineurs",
+      "subtitle": "Les Disparus - 2ème partie",
+      "description": "Léo Mattéï et sa brigade de protection des mineurs sont de retour à Marseille avec trois nouvelles enquêtes. Sur le plan personnel, le commandant solitaire n'est pas au bout de ses surprises...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Léo Mattéi",
+      "episode_nums": {
+        "xmltv_ns": "12.3.0/1",
+        "onscreen": "S13E04"
+      }
+    },
+    {
+      "start": "2026-12-16T02:20:00+00:00",
+      "stop": "2026-12-16T03:05:00+00:00",
+      "channel": "TF1",
+      "title": "Léo Mattéï, brigade des mineurs",
+      "subtitle": "Destins brisés - 1ère partie",
+      "description": "Alors que la fête bat son plein au FC Sainte Victoire club de foot marseillais, Nathan, est violemment agressé. Très vite Léo Mattéï et sa brigade comprennent que Nathan fait l'objet de convoitises : brillant joueur prometteur, il est la cible de nombreuses menaces. Mattéï va tout faire pour comprendre qui s'en prend à Nathan, et découvrir que les apparences sont toujours trompeuses...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Léo Mattéi",
+      "episode_nums": {
+        "xmltv_ns": "12.4.0/1",
+        "onscreen": "S13E05"
+      }
+    },
+    {
+      "start": "2026-12-16T03:05:00+00:00",
+      "stop": "2026-12-16T03:55:00+00:00",
+      "channel": "TF1",
+      "title": "Léo Mattéï, brigade des mineurs",
+      "subtitle": "Destins brisés - 2ème partie",
+      "description": "Alors que la fête bat son plein au FC Sainte Victoire club de foot marseillais, Nathan, est violemment agressé. Très vite Léo Mattéï et sa brigade comprennent que Nathan fait l'objet de convoitises : brillant joueur prometteur, il est la cible de nombreuses menaces. Mattéï va tout faire pour comprendre qui s'en prend à Nathan, et découvrir que les apparences sont toujours trompeuses...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Léo Mattéi",
+      "episode_nums": {
+        "xmltv_ns": "12.5.0/1",
+        "onscreen": "S13E06"
+      }
+    },
+    {
+      "start": "2026-12-16T13:05:00+00:00",
+      "stop": "2026-12-16T14:44:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres dans le Cantal",
+      "description": "Le corps de Yann Privat, restaurateur réputé, est retrouvé empoisonné et flottant dans un lac du Cézallier. L'homme était magouilleur en affaire, les suspects ne manquent pas ; mais ici les locaux préfèrent dire que c'est un méfait du Drac, un lutin malfaisant qui empoisonne la vie des gens. Quand un deuxième chef est lui aussi victime d'un empoisonnement fatal, nos deux gendarmes, les capitaines Frédéric Dussaut et Sarah Waro, s'interrogent : la mort d'une restauratrice, quelques mois plus tôt, ne serait-elle pas, également, liée à cette affaire ? Ensemble, ils vont devoir résoudre l'enquête avant qu'un nouvel assassinat n'ait lieu, tout en se confrontant au deuil impossible de leur fils, survenu un an plus tôt, par accident à la Réunion.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "9.6.0/1",
+        "onscreen": "S10E07"
+      }
+    },
+    {
+      "start": "2026-12-16T14:50:00+00:00",
+      "stop": "2026-12-16T16:25:00+00:00",
+      "channel": "France 3",
+      "title": "Commissaire Dupin",
+      "subtitle": "Les secrets de Brocéliande",
+      "description": "Lors d'une escapade dominicale dans la forêt de Brocéliande, le commissaire Dupin manque de renverser une jeune femme qui vient de trouver le cadavre de son mari, Fabien Cadiou.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "0.6.0/1",
+        "onscreen": "S01E07"
+      }
+    },
+    {
+      "start": "2026-12-16T20:13:00+00:00",
+      "stop": "2026-12-16T22:09:00+00:00",
+      "channel": "TF1",
+      "title": "Mystère à Venise",
+      "subtitle": "",
+      "description": "Alors à la retraite dans une Venise d'après guerre, Poirot assiste à contre-cœur à une séance de spiritisme dans un palazzo hanté en ruines. Quand une invitée est assassinée, le détective est propulsé dans un univers sinistre d'obscurité et de secrets dont il va devoir en percer le mystère. Lorsqu'un des invités est assassiné, le célèbre détective se retrouve propulsé dans un sinistre monde empli d'ombres et de secrets.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {}
+    },
+    {
+      "start": "2026-12-16T21:40:00+00:00",
+      "stop": "2026-12-16T23:20:00+00:00",
+      "channel": "France 2",
+      "title": "Capitaine Marleau",
+      "subtitle": "La septième danse",
+      "description": "Marleau déboule en urgence au Festival de danse qu'organisent chaque année Véronique et Alexandre Rémonville sur leur domaine. Leur fille a disparu dans des circonstances inquiétantes, puis c'est le frère d'Alexandre qui est assassiné. Pendant que les festivaliers dansent, Marleau essaie de comprendre ce que cachent les silences de Véronique sur son passé. Quels secrets partageait-elle avec la victime et qui est Zoé, cette jeune inconnue qui semble catalyser les passions ?...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Capitaine Marleau",
+      "episode_nums": {
+        "xmltv_ns": "4.1.0/1",
+        "onscreen": "S05E02"
       }
     }
   ]
