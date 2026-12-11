@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T21:12:38.567374+00:00",
-  "window_start": "2026-12-10",
-  "window_end": "2026-12-17",
+  "generated_at": "2026-12-11T02:03:56.376975+00:00",
+  "window_start": "2026-12-11",
+  "window_end": "2026-12-18",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,72 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 38,
+  "count": 34,
   "programmes": [
-    {
-      "start": "2026-12-10T13:20:00+00:00",
-      "stop": "2026-12-10T14:50:00+00:00",
-      "channel": "France 3",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres dans le Morvan",
-      "description": "Une avocate parisienne, est retrouvée noyée dans la fontaine Sainte Agathe, lieu de pèlerinage historique des célèbres nourrices morvandelles. Originaire de la région, la jeune femme n'y était pas revenue depuis 25 ans. Pour les deux enquêteurs, Maud Perrin, lieutenant de gendarmerie et fille d'éleveur bio de la région et Julien Demarcy, arrivé en renfort de Dijon, le mystère s'épaissit lorsqu'ils découvrent que Charlotte Florot, la grand-mère de la victime ... est morte noyée au même endroit 80 ans plus tôt ! Malédiction familiale ou coïncidence macabre ? Pour tirer au clair cette affaire, les enquêteurs plongent au coeur d'une rivalité qui oppose deux familles locales, les Sénéchal et les Florot depuis plusieurs décennies.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "5.3.0/1",
-        "onscreen": "S06E04"
-      }
-    },
-    {
-      "start": "2026-12-10T14:50:00+00:00",
-      "stop": "2026-12-10T16:25:00+00:00",
-      "channel": "France 3",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres sur le lac Léman",
-      "description": "Le corps d'un homme d'affaires suisse est retrouvé noyé sur le Lac Léman. Son corps est attaché à un flottin représentant un être fantastique. Le Fabuleux Village des Flottins de la ville d'Évian-les-Bains doit justement ouvrir dans les prochains jours. L'enquête est confiée au gendarme français, Louis Jolly, et à la policière suisse, Sandrine Zermatten. La présence de la policière suisse n'est pas due au hasard.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "2.5.0/1",
-        "onscreen": "S03E06"
-      }
-    },
-    {
-      "start": "2026-12-10T19:33:00+00:00",
-      "stop": "2026-12-10T20:30:00+00:00",
-      "channel": "La Une",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Sati",
-      "description": "Une danseuse d'origine indienne a disparu et son appartement a été retrouvé saccagé. Kidnapping ou meurtre sanglant ? L'enquête révèle bientôt que cette femme vivait depuis peu sous une nouvelle identité...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "6.6.0/1",
-        "onscreen": "S07E07"
-      }
-    },
-    {
-      "start": "2026-12-10T20:30:00+00:00",
-      "stop": "2026-12-10T21:41:00+00:00",
-      "channel": "La Une",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Insomnies",
-      "description": "Astrid, perturbée par de sérieux troubles du sommeil, est hospitalisée dans une clinique spécialisée. Elle y découvre que ses troubles pourraient être liés à une sombre affaire de disparition de jeunes filles. Avec l'aide de Raphaëlle, Astrid se lance dans une enquête très particulière, entre rêve et réalité...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "6.7.0/1",
-        "onscreen": "S07E08"
-      }
-    },
     {
       "start": "2026-12-11T02:14:00+00:00",
       "stop": "2026-12-11T03:00:00+00:00",
