@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T22:16:12.344831+00:00",
-  "window_start": "2026-12-11",
-  "window_end": "2026-12-18",
+  "generated_at": "2026-12-12T01:57:04.608444+00:00",
+  "window_start": "2026-12-12",
+  "window_end": "2026-12-19",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,120 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 34,
+  "count": 29,
   "programmes": [
-    {
-      "start": "2026-12-11T02:14:00+00:00",
-      "stop": "2026-12-11T03:00:00+00:00",
-      "channel": "TF1",
-      "title": "Léo Mattéï, brigade des mineurs",
-      "subtitle": "La vocation de Margot - 1ère partie",
-      "description": "Après un home-jacking dans la chocolaterie Valentin, Livia, la fille des propriétaires, est enlevée. Alors que Léo Mattéï et son équipe mettent tout en oeuvre pour la retrouver Livia et ses ravisseurs, nos enquêteurs vont découvrir que derrière la façade féérique de la chocolaterie, se cachent des secrets familles bien gardés...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Léo Mattéi",
-      "episode_nums": {
-        "xmltv_ns": "12.0.0/1",
-        "onscreen": "S13E01"
-      }
-    },
-    {
-      "start": "2026-12-11T03:00:00+00:00",
-      "stop": "2026-12-11T03:48:00+00:00",
-      "channel": "TF1",
-      "title": "Léo Mattéï, brigade des mineurs",
-      "subtitle": "La vocation de Margot - 2ème partie",
-      "description": "Léo Mattéï et sa brigade de protection des mineurs sont de retour à Marseille avec trois nouvelles enquêtes. Sur le plan personnel, le commandant solitaire n'est pas au bout de ses surprises...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Léo Mattéi",
-      "episode_nums": {
-        "xmltv_ns": "12.1.0/1",
-        "onscreen": "S13E02"
-      }
-    },
-    {
-      "start": "2026-12-11T13:00:00+00:00",
-      "stop": "2026-12-11T14:45:00+00:00",
-      "channel": "France 3",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres à la Pointe du Raz",
-      "description": "Le corps d'une vieille femme est retrouvé échoué sur la plage, au pied de la Pointe du Raz. Alors que les premiers éléments de l'enquête semble se diriger vers une noyade, la piste du meurtre est finalement envisagée. Cette affaire criminelle réveille une vielle légende Bretonne encore particulièrement répandue dans la région. Il s'agit de l'histoire d'Ankou, un ouvrier de la mort, qui vient à bord de sa charrette, recueillir les âmes des défunts pour les faire passer sur l'autre rive. Les enquêteurs cherchent à comprendre qui joue ainsi sur les peurs des habitants...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "7.6.0/1",
-        "onscreen": "S08E07"
-      }
-    },
-    {
-      "start": "2026-12-11T14:45:00+00:00",
-      "stop": "2026-12-11T16:25:00+00:00",
-      "channel": "France 3",
-      "title": "Meurtres à",
-      "subtitle": "Meurtres à Belle-Île",
-      "description": "Au milieu de la lande, le corps d'Antoine Legoff est retrouvé attaché aux pieds d'un menhir symbolisant un amant maudit d'une légende belle-Iloise. Marine Lamblin, commandante chevronnée au caractère bien trempé, enquête avec le capitaine Thomas Keller, un agaçant charmeur venu du continent. Rivalités amoureuses, mensonges, secrets et malversations immobilières vont bouleverser le calme de cette ile aux multiples facettes. Et si une jeune femme mystérieuse détenait à son insu la clé de l'énigme ? Dans le sang, les traumas enfouis du passé de Belle-Ile refont surface… jusqu'à tourmenter la commandant Lamblin elle-même.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "6.2.0/1",
-        "onscreen": "S07E03"
-      }
-    },
-    {
-      "start": "2026-12-11T19:58:00+00:00",
-      "stop": "2026-12-11T21:41:00+00:00",
-      "channel": "La Une",
-      "title": "Le voyageur",
-      "subtitle": "Le jardin du diable",
-      "description": "Dans sa traque des assassins impunis, le Voyageur tisse parfois des liens avec les enquêteurs locaux lesquels le contactent lorsqu'un évènement nouveau apparaît. C'est ce qu'il survient lorsqu'un gendarme appelle Kandinsky car un témoin se manifeste d'une façon étonnante. Ce dernier va lancer le Voyageur dans une des poursuites les plus dangereuses qu'il n'ait jamais menée depuis qu'il a pris la route.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Le Voyageur",
-      "episode_nums": {
-        "xmltv_ns": "2.4.0/1",
-        "onscreen": "S03E05"
-      }
-    },
-    {
-      "start": "2026-12-11T20:10:00+00:00",
-      "stop": "2026-12-11T21:10:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Le livre de Thot",
-      "description": "Une femme est retrouvée morte dans les sous-sols d'une église copte, embaumée comme une antique momie, vraisemblablement par un jeune homme qui réussit à s'échapper.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "6.3.0/1",
-        "onscreen": "S07E04"
-      }
-    },
-    {
-      "start": "2026-12-11T21:10:00+00:00",
-      "stop": "2026-12-11T22:05:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "La théorie du tout",
-      "description": "Le corps d'un éminent professeur de mathématiques est retrouvé dans le coffre d'une voiture.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "5.3.0/1",
-        "onscreen": "S06E04"
-      }
-    },
     {
       "start": "2026-12-12T16:31:00+00:00",
       "stop": "2026-12-12T17:33:00+00:00",
@@ -548,6 +436,38 @@
       "episode_nums": {
         "xmltv_ns": "4.1.0/1",
         "onscreen": "S05E02"
+      }
+    },
+    {
+      "start": "2026-12-18T20:10:00+00:00",
+      "stop": "2026-12-18T21:00:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Sainte-Honorine",
+      "description": "Un batelier est retrouvé assassiné sur sa péniche, amarrée le long des quais de la Seine. Chargée de l'enquête avec l'équipe, Astrid remonte la piste d'indices qui la conduit vers une affaire de vengeance longtemps enfouie. Tandis que la vérité se dessine autour du meurtre, l'enquêtrices doit aussi faire face à des bouleversements personnels susceptibles de remettre en cause son équilibre et son avenir. Raphaëlle, de son côté tente, sans grand enthousiasme, de se réorienter professionnellement...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "6.4.0/1",
+        "onscreen": "S07E05"
+      }
+    },
+    {
+      "start": "2026-12-18T21:00:00+00:00",
+      "stop": "2026-12-18T21:50:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Coup de théâtre",
+      "description": "Astrid et Raphaëlle assistent au procès d'un homme accusé d'avoir tué sa femme, dont le corps n'a jamais été retrouvé. Lorsque de nouveaux éléments de l'enquête viennent rebattre les cartes, le procès prend une tournure inattendue, nécessitant une réouverture de l'affaire.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "5.4.0/1",
+        "onscreen": "S06E05"
       }
     }
   ]
