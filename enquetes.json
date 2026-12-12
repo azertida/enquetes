@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:57:04.608444+00:00",
+  "generated_at": "2026-12-12T20:58:14.552403+00:00",
   "window_start": "2026-12-12",
   "window_end": "2026-12-19",
   "source": "Pickx via iptv-org/epg",
@@ -16,8 +16,8 @@
   "count": 29,
   "programmes": [
     {
-      "start": "2026-12-12T16:31:00+00:00",
-      "stop": "2026-12-12T17:33:00+00:00",
+      "start": "2026-12-12T16:32:00+00:00",
+      "stop": "2026-12-12T17:34:00+00:00",
       "channel": "La Une",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "Hors de contrôle",
@@ -78,7 +78,7 @@
     },
     {
       "start": "2026-12-12T22:49:00+00:00",
-      "stop": "2026-12-12T23:54:00+00:00",
+      "stop": "2026-12-12T23:53:00+00:00",
       "channel": "La Une",
       "title": "Astrid et Raphaëlle",
       "subtitle": "Insomnies",
@@ -141,8 +141,8 @@
       }
     },
     {
-      "start": "2026-12-13T19:53:00+00:00",
-      "stop": "2026-12-13T21:31:00+00:00",
+      "start": "2026-12-13T19:54:00+00:00",
+      "stop": "2026-12-13T21:32:00+00:00",
       "channel": "La Une",
       "title": "Meurtres à Bouillon",
       "subtitle": "",
@@ -410,8 +410,8 @@
       }
     },
     {
-      "start": "2026-12-16T20:13:00+00:00",
-      "stop": "2026-12-16T22:09:00+00:00",
+      "start": "2026-12-16T20:14:00+00:00",
+      "stop": "2026-12-16T22:11:00+00:00",
       "channel": "TF1",
       "title": "Mystère à Venise",
       "subtitle": "",
