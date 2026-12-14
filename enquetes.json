@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T20:13:27.528872+00:00",
-  "window_start": "2026-12-13",
-  "window_end": "2026-12-20",
+  "generated_at": "2026-12-14T00:13:25.973710+00:00",
+  "window_start": "2026-12-14",
+  "window_end": "2026-12-21",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -15,67 +15,6 @@
   "series_count": 66,
   "count": 28,
   "programmes": [
-    {
-      "start": "2026-12-13T14:23:00+00:00",
-      "stop": "2026-12-13T16:00:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres à Concarneau",
-      "description": "Dans la baie de Concarneau, au petit matin, un plongeur est découvert assassiné sur un rocher. Magali Morvan, de la gendarmerie locale, collabore avec Gabriel Rivière, du SRPJ de Quimper.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "11.7.0/1",
-        "onscreen": "S12E08"
-      }
-    },
-    {
-      "start": "2026-12-13T14:58:00+00:00",
-      "stop": "2026-12-13T16:37:00+00:00",
-      "channel": "La Une",
-      "title": "Commissaire Dupin",
-      "subtitle": "Les secrets de Brocéliande",
-      "description": "Lors d'une escapade dominicale dans la forêt de Brocéliande, le commissaire Dupin manque de renverser une jeune femme qui vient de trouver le cadavre de son mari, Fabien Cadiou.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "0.6.0/1",
-        "onscreen": "S01E07"
-      }
-    },
-    {
-      "start": "2026-12-13T16:37:00+00:00",
-      "stop": "2026-12-13T17:40:00+00:00",
-      "channel": "La Une",
-      "title": "Munch",
-      "subtitle": "Secret défense",
-      "description": "Munch est appelée dans un camp militaire pour gérer une situation de crise : Meriem, femme militaire, menace de faire exploser un dépôt de munitions. La jeune femme assure être en danger de mort sur la base et veut déserter. Elle demande à Munch de la défendre. Mais le corps d'un soldat retrouvé calciné dans un champ à proximité de la base risque de faire plonger Meriem pour de bon. Pour faire parler La grande muette, Munch va devoir porter le kaki et affronter le colonel Letelier, le propre père du jeune soldat décédé.",
-      "category": "Drama",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Munch",
-      "episode_nums": {
-        "xmltv_ns": "1.2.0/1",
-        "onscreen": "S02E03"
-      }
-    },
-    {
-      "start": "2026-12-13T19:54:00+00:00",
-      "stop": "2026-12-13T21:32:00+00:00",
-      "channel": "La Une",
-      "title": "Meurtres à Bouillon",
-      "subtitle": "",
-      "description": "Deux enquêtrices, l'une française, l'autre belge, sont contraintes d'enquêter ensemble dans l'univers des châteaux pendant la fête médiévale de Bouillon. Or tout les oppose, l'âge, l'origine sociale, le tempérament, les méthodes d'investigation, jusqu'à la vie amoureuse : l'ex-mari de la première n'est autre que le nouveau petit ami de la seconde. Arriveront-elles dans de telles circonstances à collaborer afin d'élucider le meurtre d'un aristocrate, tué à la frontière francobelge dans une mise en scène qui rappelle les origines légendaires de la figure tutélaire du pays, Godefroy de Bouillon ?",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {}
-    },
     {
       "start": "2026-12-14T13:05:00+00:00",
       "stop": "2026-12-14T14:40:00+00:00",
@@ -453,6 +392,67 @@
         "xmltv_ns": "0.3.0/1",
         "onscreen": "S01E04"
       }
+    },
+    {
+      "start": "2026-12-20T06:18:00+00:00",
+      "stop": "2026-12-20T06:44:00+00:00",
+      "channel": "TF1",
+      "title": "Les Enquêtes sauvages",
+      "subtitle": "Le Mystère du Monsoon Express",
+      "description": "Sam et Kit, deux animaux détectives, rassemblent tous les indices pour identifier le reptile qui a mordu la conductrice d'un train.",
+      "category": "Cartoon",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "0.0.0/1",
+        "onscreen": "S01E01"
+      }
+    },
+    {
+      "start": "2026-12-20T09:25:00+00:00",
+      "stop": "2026-12-20T11:01:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres en Périgord vert",
+      "description": "Dans le Périgord, Isabelle Maurin, récemment couronnée reine d'Araucanie, est retrouvée décapitée dans le jardin du château dont elle vient d'hériter. Ce n'est pas le premier meurtre lié à cette famille. Emma Lambert, jeune lieutenante de police de Bordeaux, mène l'enquête avec Sacha Besson, lieutenant de la gendarmerie locale.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "11.4.0/1",
+        "onscreen": "S12E05"
+      }
+    },
+    {
+      "start": "2026-12-20T14:21:00+00:00",
+      "stop": "2026-12-20T16:00:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres dans le Cantal",
+      "description": "Le corps de Yann Privat, restaurateur réputé, est retrouvé empoisonné et flottant dans un lac du Cézallier. L'homme était magouilleur en affaire, les suspects ne manquent pas ; mais ici les locaux préfèrent dire que c'est un méfait du Drac, un lutin malfaisant qui empoisonne la vie des gens. Quand un deuxième chef est lui aussi victime d'un empoisonnement fatal, nos deux gendarmes, les capitaines Frédéric Dussaut et Sarah Waro, s'interrogent : la mort d'une restauratrice, quelques mois plus tôt, ne serait-elle pas, également, liée à cette affaire ? Ensemble, ils vont devoir résoudre l'enquête avant qu'un nouvel assassinat n'ait lieu, tout en se confrontant au deuil impossible de leur fils, survenu un an plus tôt, par accident à la Réunion.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "9.6.0/1",
+        "onscreen": "S10E07"
+      }
+    },
+    {
+      "start": "2026-12-20T21:30:00+00:00",
+      "stop": "2026-12-20T23:10:00+00:00",
+      "channel": "La Une",
+      "title": "Bêtes de flic - épisode pilote",
+      "subtitle": "",
+      "description": "Jean-François Ricci, alias \"Jeff\", capitaine de police chevronné à la BAC, a tout donné à son métier, au détriment de sa famille. Sa femme a demandé le divorce, et sa fille adolescente refuse de lui parler après des années d'absences et de moments gâchés. Au moment de l'anniversaire de sa fille, Jeff choisit une nouvelle fois le travail. Une intervention contre des trafiquants tourne mal. Lors d'une course-poursuite, il se retrouve dans un zoo, où il est grièvement blessé par balle dans l'enclos des gorilles. Laissé pour mort, il a l'impression d'entendre les animaux l'encourager à tenir bon, avant de sombrer dans le coma. À son réveil, Jeff découvre un don extraordinaire : il peut vraiment comprendre et échanger avec les animaux. Ce pouvoir, qu'il garde secret de peur d'être pris pour un fou, bouleverse sa vie. Désormais, Jeff n'est plus un simple policier : il devient l'oreille de la nature. Grâce à ses nouveaux alliés à plumes, poils et écailles, il résout des enquêtes complexes et se réinvente...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Bêtes de flic",
+      "episode_nums": {}
     }
   ]
 }
