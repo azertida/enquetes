@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:13:25.973710+00:00",
+  "generated_at": "2026-12-14T23:10:03.409495+00:00",
   "window_start": "2026-12-14",
   "window_end": "2026-12-21",
   "source": "Pickx via iptv-org/epg",
@@ -306,7 +306,7 @@
       "channel": "France 2",
       "title": "Astrid et Raphaëlle",
       "subtitle": "Sainte-Honorine",
-      "description": "Un batelier est retrouvé assassiné sur sa péniche, amarrée le long des quais de la Seine. Chargée de l'enquête avec l'équipe, Astrid remonte la piste d'indices qui la conduit vers une affaire de vengeance longtemps enfouie. Tandis que la vérité se dessine autour du meurtre, l'enquêtrices doit aussi faire face à des bouleversements personnels susceptibles de remettre en cause son équilibre et son avenir. Raphaëlle, de son côté tente, sans grand enthousiasme, de se réorienter professionnellement...",
+      "description": "Un batelier est retrouvé assassiné sur sa péniche, amarrée le long des quais de la Seine. Chargée de l'enquête avec l'équipe.",
       "category": "Crime",
       "icon": "",
       "origine": "serie",
@@ -354,7 +354,7 @@
       "channel": "France 3",
       "title": "Meurtres à...",
       "subtitle": "Meurtres à Douai",
-      "description": "Dans une église à Douai, un corps est retrouvé dans une mise en scène qui rappelle le grand procès d'Inquisition de la région au XVe siècle. La commandante Clara Baudran est alors contrainte de faire équipe avec le lieutenant Jérôme Santerre, son amour de jeunesse. Elle le croyait devenu prêtre, elle le retrouve vingt ans plus tard, flic et père d'un ado. Passé le choc, elle n'aura d'autre choix que de s'en remettre à lui pour l'aider à élucider ce mystérieux meurtre, alors même que les enquêteurs font face à une nouvelle victime...",
+      "description": "Dans les gorges du Verdon, enquête sur le meurtre d'un homme de 78 ans, retrouvé mort sur le barrage de Castillon dans une position étrange.",
       "category": "Crime",
       "icon": "",
       "origine": "telefilm",
@@ -394,7 +394,7 @@
       }
     },
     {
-      "start": "2026-12-20T06:18:00+00:00",
+      "start": "2026-12-20T06:19:00+00:00",
       "stop": "2026-12-20T06:44:00+00:00",
       "channel": "TF1",
       "title": "Les Enquêtes sauvages",
