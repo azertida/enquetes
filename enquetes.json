@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T23:10:03.409495+00:00",
-  "window_start": "2026-12-14",
-  "window_end": "2026-12-21",
+  "generated_at": "2026-12-15T05:45:10.779661+00:00",
+  "window_start": "2026-12-15",
+  "window_end": "2026-12-22",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,40 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 28,
+  "count": 29,
   "programmes": [
-    {
-      "start": "2026-12-14T13:05:00+00:00",
-      "stop": "2026-12-14T14:40:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Les petits meurtres d'Agatha Christie",
-      "subtitle": "Quand les souris dansent",
-      "description": "Max tente de recoller les morceaux avec son ex-femme en lui proposant un voyage à Venise, mais sans succès, car celle-ci a définitivement tourné la page et lui fait comprendre que c'est terminé. Les parents de Rose, considérant que son métier de psychologue ne mènera à rien, veulent qu'elle prenne un travail de secrétaire dans l'entreprise de son père, sinon ils lui coupent les vivres et adieu belle voiture et train de vie luxueux.C'est suite à cette discussion que le père de Rose se rend dans un club privé, tenue par la bien connue Madame Maude, dans lequel de hauts responsables peuvent profiter des services de jeunes filles fournies par Madame Maude.C'est dans ce cercle, mêlant hauts dirigeants de l'État et riches homme d'affaire, que la commissaire Gréco devra résoudre un meurtre. Mais c'est sans compter les dissimulations de la DST et les pressions des plus hautes instances qui donneront du fil à retordre à Gréco, au grand dam du commissaire divisionnaire Legoff.",
-      "category": "Mystery",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Les Petits Meurtres",
-      "episode_nums": {
-        "xmltv_ns": "2.4.0/1",
-        "onscreen": "S03E05"
-      }
-    },
-    {
-      "start": "2026-12-14T21:40:00+00:00",
-      "stop": "2026-12-14T23:15:00+00:00",
-      "channel": "France 2",
-      "title": "Candice Renoir",
-      "subtitle": "Chacun dirige l'eau vers son moulin",
-      "description": "Suite à leur non-demande en mariage, Candice et Antoine partent en voyage de non-noces en Corse. Ils ont cassé leurs tirelires pour s'offrir un séjour de rêve dans un sublime hôtel. L'endroit respire le luxe et le raffinement. Lors du dîner, Candice se fait remarquer. Antoine s'embrouille avec un homme qu'il prend pour un dragueur. Un peu trop peut-être ? Lors du dîner, Candice se fait remarquer avec sa jolie robe à fleurs et son rire éclatant, un peu trop peut-être ? Antoine s'embrouille avec un homme qu'il prend pour un dragueur. S'en suit une bagarre, une nuit séparée et une décision prise de rentrer. Mais le lendemain, le pseudo dragueur est retrouvé mort dans le coffre de la voiture.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Candice Renoir",
-      "episode_nums": {
-        "xmltv_ns": "10.0.0/1",
-        "onscreen": "S11E01"
-      }
-    },
     {
       "start": "2026-12-15T00:51:00+00:00",
       "stop": "2026-12-15T02:30:00+00:00",
@@ -64,8 +32,8 @@
       }
     },
     {
-      "start": "2026-12-15T05:13:00+00:00",
-      "stop": "2026-12-15T05:25:00+00:00",
+      "start": "2026-12-15T05:11:00+00:00",
+      "stop": "2026-12-15T05:23:00+00:00",
       "channel": "TF1",
       "title": "Les Chapardeurs",
       "subtitle": "Les Aventurières de la dent perdue",
@@ -176,8 +144,8 @@
       }
     },
     {
-      "start": "2026-12-16T00:30:00+00:00",
-      "stop": "2026-12-16T01:29:00+00:00",
+      "start": "2026-12-16T00:35:00+00:00",
+      "stop": "2026-12-16T01:33:00+00:00",
       "channel": "TF1",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "Les Disparus - 1ère partie",
@@ -192,8 +160,8 @@
       }
     },
     {
-      "start": "2026-12-16T01:29:00+00:00",
-      "stop": "2026-12-16T02:20:00+00:00",
+      "start": "2026-12-16T01:33:00+00:00",
+      "stop": "2026-12-16T02:24:00+00:00",
       "channel": "TF1",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "Les Disparus - 2ème partie",
@@ -208,8 +176,8 @@
       }
     },
     {
-      "start": "2026-12-16T02:20:00+00:00",
-      "stop": "2026-12-16T03:05:00+00:00",
+      "start": "2026-12-16T02:24:00+00:00",
+      "stop": "2026-12-16T03:10:00+00:00",
       "channel": "TF1",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "Destins brisés - 1ère partie",
@@ -224,8 +192,8 @@
       }
     },
     {
-      "start": "2026-12-16T03:05:00+00:00",
-      "stop": "2026-12-16T03:55:00+00:00",
+      "start": "2026-12-16T03:10:00+00:00",
+      "stop": "2026-12-16T04:01:00+00:00",
       "channel": "TF1",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "Destins brisés - 2ème partie",
@@ -272,7 +240,7 @@
       }
     },
     {
-      "start": "2026-12-16T20:14:00+00:00",
+      "start": "2026-12-16T20:15:00+00:00",
       "stop": "2026-12-16T22:11:00+00:00",
       "channel": "TF1",
       "title": "Mystère à Venise",
@@ -415,7 +383,7 @@
       "channel": "TV5 Monde",
       "title": "Meurtres à...",
       "subtitle": "Meurtres en Périgord vert",
-      "description": "Dans le Périgord, Isabelle Maurin, récemment couronnée reine d'Araucanie, est retrouvée décapitée dans le jardin du château dont elle vient d'hériter. Ce n'est pas le premier meurtre lié à cette famille. Emma Lambert, jeune lieutenante de police de Bordeaux, mène l'enquête avec Sacha Besson, lieutenant de la gendarmerie locale.",
+      "description": "Dans le Périgord, Isabelle Maurin, récemment couronnée reine d'Araucanie, est retrouvée décapitée dans le jardin du château dont elle vient d'hériter.",
       "category": "Crime",
       "icon": "",
       "origine": "telefilm",
@@ -453,6 +421,54 @@
       "origine": "serie",
       "serie": "Bêtes de flic",
       "episode_nums": {}
+    },
+    {
+      "start": "2026-12-21T13:05:00+00:00",
+      "stop": "2026-12-21T14:40:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Les petits meurtres d'Agatha Christie",
+      "subtitle": "Jusqu'à ce que la mort nous sépare",
+      "description": "Deux jeunes femmes célibataires sont assassinées à quelques semaines d'intervalle. Leur point commun : elles fréquentaient la même agence matrimoniale « Pour la vie », dans l'espoir de rencontrer l'âme soeur. Gréco décide de piéger le meurtrier en s'inscrivant elle-même à l'agence. Elle accepte les invitations à dîner des célibataires suspects. Et plus si affinités... Tout le service est sur les dents car à jouer ainsi avec le feu, Gréco pourrait bien se brûler... Rose découvre que Max Beretta est lui aussi un habitué de l'agence « Pour la vie », afin d'oublier définitivement son ex-femme.",
+      "category": "Mystery",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Les Petits Meurtres",
+      "episode_nums": {
+        "xmltv_ns": "2.5.0/1",
+        "onscreen": "S03E06"
+      }
+    },
+    {
+      "start": "2026-12-21T20:10:00+00:00",
+      "stop": "2026-12-21T21:40:00+00:00",
+      "channel": "France 2",
+      "title": "Meurtres au paradis",
+      "subtitle": "L'étrange Noël de Debbie",
+      "description": "Debbie Clumson travaille pour une entreprise familiale dont le propriétaire est Gerry Stableforth. Lorsqu'elle est invitée à passer Noël aux Caraïbes, où réside la famille, elle est ravie de s'y rendre, même si son plaisir est un peu gâché par le fait que Dave, son fiancé, refuse de l'accompagner. Le soir de son arrivée, elle est surprise par un hurlement qui provient des jardins de la propriété. Accompagnée de Benjamin, le fils de Gerry, et de Riley, sa nièce, elle se rend sur les lieux et découvre avec effroi que Gerry est tombé dans un ravin. Ce dernier a le temps de prononcer quelques mots mystérieux avant de mourir. Le mystère s'épaissit davantage, lorsqu'arrivés sur les lieux, l'Inspecteur Parker et son équipe constatent que Debbie a disparu...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Meurtres au paradis",
+      "episode_nums": {
+        "xmltv_ns": ".13100.0/1",
+        "onscreen": "E13101"
+      }
+    },
+    {
+      "start": "2026-12-21T21:40:00+00:00",
+      "stop": "2026-12-21T23:15:00+00:00",
+      "channel": "France 2",
+      "title": "Meurtres au paradis",
+      "subtitle": "Noël aux Caraïbes",
+      "description": "Philip Carlton, un riche homme d'affaires, se suicide lors d'une fête organisée dans sa somptueuse villa de Sainte-Marie. Sur lui, les policiers retrouvent son portable, contenant un message d'adieu qui ne laisse planer aucun doute. L'affaire semble donc résolue, et chacun retourne à ses préparatifs de Noël. Mais le lendemain, à Londres, un jeune chauffeur de taxi reçoit une mystérieuse carte de vœux avec le message suivant : \"Philip Carlton a été assassiné\".",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Meurtres au paradis",
+      "episode_nums": {
+        "xmltv_ns": ".80.0/1",
+        "onscreen": "E81"
+      }
     }
   ]
 }
