@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:58:24.007983+00:00",
+  "generated_at": "2026-12-16T16:14:49.164897+00:00",
   "window_start": "2026-12-16",
   "window_end": "2026-12-23",
   "source": "Pickx via iptv-org/epg",
@@ -113,7 +113,7 @@
     },
     {
       "start": "2026-12-16T20:15:00+00:00",
-      "stop": "2026-12-16T22:11:00+00:00",
+      "stop": "2026-12-16T22:12:00+00:00",
       "channel": "TF1",
       "title": "Mystère à Venise",
       "subtitle": "",
@@ -380,7 +380,7 @@
       "channel": "France 3",
       "title": "Tom et Lola",
       "subtitle": "Virus",
-      "description": "Dans un laboratoire ultra-sécurisé, une chercheuse est retrouvée morte, tandis qu'un virus inconnu, potentiellement dévastateur, semble avoir disparu. Face cette menace invisible, toute la brigade se mobilise en urgence pour éviter le pire.",
+      "description": "Dans un laboratoire ultra-sécurisé, une chercheuse est retrouvée morte, tandis qu'un virus inconnu, potentiellement dévastateur, semble avoir disparu. Face cette menace invisible.",
       "category": "Crime",
       "icon": "",
       "origine": "serie",
@@ -396,7 +396,7 @@
       "channel": "France 3",
       "title": "Tom et Lola",
       "subtitle": "Des nouvelles de Gabriel",
-      "description": "À l'aube, un homme sort de la route et extrait, paniqué, le corps d'une femme de son coffre. C'est alors que Lola reçoit un appel inattendu : son père, qui l'a abandonnée quinze ans plus tôt, lui demande de l'aide, affirmant avoir tué quelqu'un. Dans cette affaire profondément personnelle, Lola va devoir dépasser ses rancœurs passées pour faire émerger la vérité.",
+      "description": "À l'aube, un homme sort de la route et extrait, paniqué, le corps d'une femme de son coffre. C'est alors que Lola reçoit un appel inattendu : son père, qui l'a abandonnée quinze ans plus tôt.",
       "category": "Crime",
       "icon": "",
       "origine": "serie",
