@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:27:35.310614+00:00",
+  "generated_at": "2026-12-16T03:58:24.007983+00:00",
   "window_start": "2026-12-16",
   "window_end": "2026-12-23",
   "source": "Pickx via iptv-org/epg",
@@ -282,8 +282,8 @@
       }
     },
     {
-      "start": "2026-12-20T21:30:00+00:00",
-      "stop": "2026-12-20T23:10:00+00:00",
+      "start": "2026-12-20T21:29:00+00:00",
+      "stop": "2026-12-20T23:09:00+00:00",
       "channel": "La Une",
       "title": "Bêtes de flic - épisode pilote",
       "subtitle": "",
