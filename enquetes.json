@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T19:10:17.580943+00:00",
-  "window_start": "2026-12-16",
-  "window_end": "2026-12-23",
+  "generated_at": "2026-12-17T11:51:09.433120+00:00",
+  "window_start": "2026-12-17",
+  "window_end": "2026-12-24",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,133 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 27,
+  "count": 20,
   "programmes": [
-    {
-      "start": "2026-12-16T00:37:00+00:00",
-      "stop": "2026-12-16T01:30:00+00:00",
-      "channel": "TF1",
-      "title": "Léo Mattéï, brigade des mineurs",
-      "subtitle": "Les Disparus - 1ère partie",
-      "description": "Léo Mattéï et sa brigade de protection des mineurs sont de retour à Marseille avec trois nouvelles enquêtes. Sur le plan personnel, le commandant solitaire n'est pas au bout de ses surprises...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Léo Mattéi",
-      "episode_nums": {
-        "xmltv_ns": "12.2.0/1",
-        "onscreen": "S13E03"
-      }
-    },
-    {
-      "start": "2026-12-16T01:30:00+00:00",
-      "stop": "2026-12-16T02:27:00+00:00",
-      "channel": "TF1",
-      "title": "Léo Mattéï, brigade des mineurs",
-      "subtitle": "Les Disparus - 2ème partie",
-      "description": "Léo Mattéï et sa brigade de protection des mineurs sont de retour à Marseille avec trois nouvelles enquêtes. Sur le plan personnel, le commandant solitaire n'est pas au bout de ses surprises...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Léo Mattéi",
-      "episode_nums": {
-        "xmltv_ns": "12.3.0/1",
-        "onscreen": "S13E04"
-      }
-    },
-    {
-      "start": "2026-12-16T02:27:00+00:00",
-      "stop": "2026-12-16T03:13:00+00:00",
-      "channel": "TF1",
-      "title": "Léo Mattéï, brigade des mineurs",
-      "subtitle": "Destins brisés - 1ère partie",
-      "description": "Alors que la fête bat son plein au FC Sainte Victoire club de foot marseillais, Nathan, est violemment agressé. Très vite Léo Mattéï et sa brigade comprennent que Nathan fait l'objet de convoitises : brillant joueur prometteur, il est la cible de nombreuses menaces. Mattéï va tout faire pour comprendre qui s'en prend à Nathan, et découvrir que les apparences sont toujours trompeuses...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Léo Mattéi",
-      "episode_nums": {
-        "xmltv_ns": "12.4.0/1",
-        "onscreen": "S13E05"
-      }
-    },
-    {
-      "start": "2026-12-16T03:13:00+00:00",
-      "stop": "2026-12-16T04:03:00+00:00",
-      "channel": "TF1",
-      "title": "Léo Mattéï, brigade des mineurs",
-      "subtitle": "Destins brisés - 2ème partie",
-      "description": "Alors que la fête bat son plein au FC Sainte Victoire club de foot marseillais, Nathan, est violemment agressé. Très vite Léo Mattéï et sa brigade comprennent que Nathan fait l'objet de convoitises : brillant joueur prometteur, il est la cible de nombreuses menaces. Mattéï va tout faire pour comprendre qui s'en prend à Nathan, et découvrir que les apparences sont toujours trompeuses...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Léo Mattéi",
-      "episode_nums": {
-        "xmltv_ns": "12.5.0/1",
-        "onscreen": "S13E06"
-      }
-    },
-    {
-      "start": "2026-12-16T13:05:00+00:00",
-      "stop": "2026-12-16T14:44:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres dans le Cantal",
-      "description": "Le corps de Yann Privat, restaurateur réputé, est retrouvé empoisonné et flottant dans un lac du Cézallier. L'homme était magouilleur en affaire, les suspects ne manquent pas ; mais ici les locaux préfèrent dire que c'est un méfait du Drac, un lutin malfaisant qui empoisonne la vie des gens. Quand un deuxième chef est lui aussi victime d'un empoisonnement fatal, nos deux gendarmes, les capitaines Frédéric Dussaut et Sarah Waro, s'interrogent : la mort d'une restauratrice, quelques mois plus tôt, ne serait-elle pas, également, liée à cette affaire ? Ensemble, ils vont devoir résoudre l'enquête avant qu'un nouvel assassinat n'ait lieu, tout en se confrontant au deuil impossible de leur fils, survenu un an plus tôt, par accident à la Réunion.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "9.6.0/1",
-        "onscreen": "S10E07"
-      }
-    },
-    {
-      "start": "2026-12-16T14:50:00+00:00",
-      "stop": "2026-12-16T16:25:00+00:00",
-      "channel": "France 3",
-      "title": "Commissaire Dupin",
-      "subtitle": "Les secrets de Brocéliande",
-      "description": "Lors d'une escapade dominicale dans la forêt de Brocéliande, le commissaire Dupin manque de renverser une jeune femme qui vient de trouver le cadavre de son mari, Fabien Cadiou.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "0.6.0/1",
-        "onscreen": "S01E07"
-      }
-    },
-    {
-      "start": "2026-12-16T20:15:00+00:00",
-      "stop": "2026-12-16T22:12:00+00:00",
-      "channel": "TF1",
-      "title": "Mystère à Venise",
-      "subtitle": "",
-      "description": "Alors à la retraite dans une Venise d'après guerre, Poirot assiste à contre-cœur à une séance de spiritisme dans un palazzo hanté en ruines. Quand une invitée est assassinée, le détective est propulsé dans un univers sinistre d'obscurité et de secrets dont il va devoir en percer le mystère. Lorsqu'un des invités est assassiné, le célèbre détective se retrouve propulsé dans un sinistre monde empli d'ombres et de secrets.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {}
-    },
-    {
-      "start": "2026-12-16T21:40:00+00:00",
-      "stop": "2026-12-16T23:20:00+00:00",
-      "channel": "France 2",
-      "title": "Capitaine Marleau",
-      "subtitle": "La septième danse",
-      "description": "Marleau déboule en urgence au Festival de danse qu'organisent chaque année Véronique et Alexandre Rémonville sur leur domaine. Leur fille a disparu dans des circonstances inquiétantes, puis c'est le frère d'Alexandre qui est assassiné. Pendant que les festivaliers dansent, Marleau essaie de comprendre ce que cachent les silences de Véronique sur son passé. Quels secrets partageait-elle avec la victime et qui est Zoé, cette jeune inconnue qui semble catalyser les passions ?...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Capitaine Marleau",
-      "episode_nums": {
-        "xmltv_ns": "4.1.0/1",
-        "onscreen": "S05E02"
-      }
-    },
     {
       "start": "2026-12-18T20:10:00+00:00",
       "stop": "2026-12-18T21:00:00+00:00",
@@ -364,7 +239,7 @@
       "channel": "TV5 Monde",
       "title": "Meurtres à...",
       "subtitle": "Meurtres à Saint-Martin",
-      "description": "Un homme est retrouvé assassiné sur la petite île déserte de Tintamarre, au large de Saint-Martin. Les enquêteurs Tom Firmain et Merlene Van de Voort, de la police hollandaise, doivent mettre leur mésentente de côté pour travailler ensemble. Très vite, l'affaire les emmène vers l'univers légendaire des pirates.",
+      "description": "Un homme est retrouvé assassiné sur la petite île déserte de Tintamarre, au large de Saint-Martin. Les enquêteurs Tom Firmain et Merlene Van de Voort, de la police hollandaise.",
       "category": "Crime",
       "icon": "",
       "origine": "telefilm",
@@ -437,6 +312,19 @@
         "xmltv_ns": "0.7.0/1",
         "onscreen": "S01E08"
       }
+    },
+    {
+      "start": "2026-12-23T21:58:00+00:00",
+      "stop": "2026-12-23T23:47:00+00:00",
+      "channel": "TF1",
+      "title": "Mystère à Venise",
+      "subtitle": "",
+      "description": "Alors à la retraite dans une Venise d'après guerre, Poirot assiste à contre-cœur à une séance de spiritisme dans un palazzo hanté en ruines. Quand une invitée est assassinée, le détective est propulsé dans un univers sinistre d'obscurité et de secrets dont il va devoir en percer le mystère. Lorsqu'un des invités est assassiné, le célèbre détective se retrouve propulsé dans un sinistre monde empli d'ombres et de secrets.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {}
     }
   ]
 }
