@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T15:26:37.514785+00:00",
-  "window_start": "2026-12-18",
-  "window_end": "2026-12-25",
+  "generated_at": "2026-12-19T10:56:28.542710+00:00",
+  "window_start": "2026-12-19",
+  "window_end": "2026-12-26",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,43 +13,11 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 23,
+  "count": 24,
   "programmes": [
     {
-      "start": "2026-12-18T20:10:00+00:00",
-      "stop": "2026-12-18T21:00:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Sainte-Honorine",
-      "description": "Un batelier est retrouvé assassiné sur sa péniche, amarrée le long des quais de la Seine. Chargée de l'enquête avec l'équipe.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "6.4.0/1",
-        "onscreen": "S07E05"
-      }
-    },
-    {
-      "start": "2026-12-18T21:00:00+00:00",
-      "stop": "2026-12-18T21:50:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Coup de théâtre",
-      "description": "Astrid et Raphaëlle assistent au procès d'un homme accusé d'avoir tué sa femme, dont le corps n'a jamais été retrouvé. Lorsque de nouveaux éléments de l'enquête viennent rebattre les cartes, le procès prend une tournure inattendue, nécessitant une réouverture de l'affaire.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "5.4.0/1",
-        "onscreen": "S06E05"
-      }
-    },
-    {
       "start": "2026-12-19T15:38:00+00:00",
-      "stop": "2026-12-19T16:37:00+00:00",
+      "stop": "2026-12-19T16:38:00+00:00",
       "channel": "La Une",
       "title": "Léo Mattéï, brigade des mineurs",
       "subtitle": "Délit de naissance",
@@ -369,6 +337,54 @@
       "episode_nums": {
         "xmltv_ns": "2.0.0/1",
         "onscreen": "S03E01"
+      }
+    },
+    {
+      "start": "2026-12-25T21:40:00+00:00",
+      "stop": "2026-12-25T22:30:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "L'oeil du dragon",
+      "description": "Un diamant exceptionnel est exposé à Paris mais le jour de l'ouverture au public, le responsable de la sécurité est retrouvé mort, le crâne fracassé. Quant au diamant, il a mystérieusement disparu...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "3.0.0/1",
+        "onscreen": "S04E01"
+      }
+    },
+    {
+      "start": "2026-12-25T22:30:00+00:00",
+      "stop": "2026-12-25T23:25:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Les 1001 Nuits",
+      "description": "Le corps d'un homme d'origine iranienne est retrouvé chez lui carbonisé. Combustion spontanée ou crime diabolique ? Astrid et Raphaëlle découvrent rapidement qu'il vivait sous une fausse identité....",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "3.1.0/1",
+        "onscreen": "S04E02"
+      }
+    },
+    {
+      "start": "2026-12-25T23:25:00+00:00",
+      "stop": "2026-12-26T00:20:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "30.000 pieds",
+      "description": "Un tueur en série rapatrié en avion sous la surveillance de Raphaëlle, meurt durant le vol, victime d'un mystérieux accident de décompression. Aidée par Astrid au téléphone, Raphaëlle trouve la preuve qu'il s'agit d'un assassinat et que le coupable est parmi les passagers. Raphaëlle va devoir mener une enquête tout en finesse pour découvrir qui a tué et aussi quels sont les motifs du crime. Est-ce une vengeance ou un acte plus complexe perpétré en plein vol au vu et au su de tous.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "3.2.0/1",
+        "onscreen": "S04E03"
       }
     }
   ]
