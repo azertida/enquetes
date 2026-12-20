@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T14:45:23.359185+00:00",
-  "window_start": "2026-12-19",
-  "window_end": "2026-12-26",
+  "generated_at": "2026-12-20T11:01:34.593170+00:00",
+  "window_start": "2026-12-20",
+  "window_end": "2026-12-27",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,69 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 24,
+  "count": 22,
   "programmes": [
-    {
-      "start": "2026-12-19T15:38:00+00:00",
-      "stop": "2026-12-19T16:38:00+00:00",
-      "channel": "La Une",
-      "title": "Léo Mattéï, brigade des mineurs",
-      "subtitle": "Délit de naissance",
-      "description": "Cyril Aubin, adolescent sans histoire, se fait violemment agresser chez lui lors d'une tentative de cambriolage. Seul problème, Leo Mattéi et son équipe se demandent rapidement si un cambrioleur est vraiment rentré chez Cyril. Mattei soupçonne rapidement le père de Cyril de s'en prendre à son fils, mais Jeanne doute, elle, de la santé mentale de l'adolescent et se demande s'ils n'ont pas affaire à un schizophrène, da Mattei soupçonne rapidement le père de Cyril de s'en prendre à son fils, mais Jeanne doute, elle, de la santé mentale de l'adolescent et se demande s'ils n'ont pas affaire à un schizophrène, dangereux pour lui-même et pour les autres. Mattei n'a que peu de temps pour résoudre cette affaire, avant que Cyril ne se fasse interner par la Justice...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Léo Mattéi",
-      "episode_nums": {
-        "xmltv_ns": "3.3.0/1",
-        "onscreen": "S04E04"
-      }
-    },
-    {
-      "start": "2026-12-19T20:10:00+00:00",
-      "stop": "2026-12-19T21:35:00+00:00",
-      "channel": "France 3",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres à Douai",
-      "description": "Dans les gorges du Verdon, enquête sur le meurtre d'un homme de 78 ans, retrouvé mort sur le barrage de Castillon dans une position étrange.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "12.0.0/1",
-        "onscreen": "S13E01"
-      }
-    },
-    {
-      "start": "2026-12-19T21:34:00+00:00",
-      "stop": "2026-12-19T23:06:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Bêtes de flic",
-      "subtitle": "",
-      "description": "Jeff, capitaine de police chevronné, est gravement blessé lors d'une opération qui a mal tourné. Laissé pour mort dans un zoo, il a l'impression d'entendre les animaux lui parler.",
-      "category": "Drama",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Bêtes de flic",
-      "episode_nums": {}
-    },
-    {
-      "start": "2026-12-19T21:35:00+00:00",
-      "stop": "2026-12-19T23:15:00+00:00",
-      "channel": "France 3",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres à l'abbaye de Rouen",
-      "description": "Un mort a été découvert au pied de l'abbaye de Rouen. S'agit-t-il d'un accident, d'un suicide ou bien d'un meurtre ? Le capitaine de police Didier Mège, de retour dans sa ville natale, mène l'enquête et est aidé par une journaliste. Il découvre que le meurtre a un lien avec un sombre secret de sa propre famille.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "0.3.0/1",
-        "onscreen": "S01E04"
-      }
-    },
     {
       "start": "2026-12-20T06:19:00+00:00",
       "stop": "2026-12-20T06:44:00+00:00",
@@ -385,6 +324,38 @@
       "episode_nums": {
         "xmltv_ns": "3.2.0/1",
         "onscreen": "S04E03"
+      }
+    },
+    {
+      "start": "2026-12-26T20:10:00+00:00",
+      "stop": "2026-12-26T21:40:00+00:00",
+      "channel": "France 3",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres à Chartres",
+      "description": "Le corps sans vie d'un témoin est retrouvé, le jour du mariage de son meilleur ami, dans la crypte de la Cathédrale de Chartres. L'enquête est confiée à Victoire et Pierre Templard, mariés dans la vie. Ils découvrent que ce meurtre est lié à la légende de la Vierge Enceinte et à la disparition d'une fille depuis vingt ans. Une affaire d'autant plus sensible que ce couple d'enquêteurs se disputent la place de commissaire. Et force est de constater que, malgré l'amour et le respect qu'ils se portent, tous les coups sont permis...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "11.0.0/1",
+        "onscreen": "S12E01"
+      }
+    },
+    {
+      "start": "2026-12-26T21:40:00+00:00",
+      "stop": "2026-12-26T23:20:00+00:00",
+      "channel": "France 3",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres à Colmar",
+      "description": "Un chirurgien arrive à Colmar pour enquêter sur la mort de son fils policier. Il découvre un meurtre étrange et tente de prouver l'innocence de son fils accusé de drogue.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "6.0.0/1",
+        "onscreen": "S07E01"
       }
     }
   ]
