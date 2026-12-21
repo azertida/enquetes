@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T14:54:59.607264+00:00",
-  "window_start": "2026-12-20",
-  "window_end": "2026-12-27",
+  "generated_at": "2026-12-21T13:26:15.526963+00:00",
+  "window_start": "2026-12-21",
+  "window_end": "2026-12-28",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,69 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 22,
+  "count": 18,
   "programmes": [
-    {
-      "start": "2026-12-20T06:19:00+00:00",
-      "stop": "2026-12-20T06:44:00+00:00",
-      "channel": "TF1",
-      "title": "Les Enquêtes sauvages",
-      "subtitle": "Le Mystère du Monsoon Express",
-      "description": "Sam et Kit, deux animaux détectives, rassemblent tous les indices pour identifier le reptile qui a mordu la conductrice d'un train.",
-      "category": "Cartoon",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "0.0.0/1",
-        "onscreen": "S01E01"
-      }
-    },
-    {
-      "start": "2026-12-20T09:25:00+00:00",
-      "stop": "2026-12-20T11:01:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres en Périgord vert",
-      "description": "Dans le Périgord, Isabelle Maurin, récemment couronnée reine d'Araucanie, est retrouvée décapitée dans le jardin du château dont elle vient d'hériter.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "11.4.0/1",
-        "onscreen": "S12E05"
-      }
-    },
-    {
-      "start": "2026-12-20T14:21:00+00:00",
-      "stop": "2026-12-20T16:00:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres dans le Cantal",
-      "description": "Le corps de Yann Privat, restaurateur réputé, est retrouvé empoisonné et flottant dans un lac du Cézallier. L'homme était magouilleur en affaire, les suspects ne manquent pas ; mais ici les locaux préfèrent dire que c'est un méfait du Drac, un lutin malfaisant qui empoisonne la vie des gens. Quand un deuxième chef est lui aussi victime d'un empoisonnement fatal, nos deux gendarmes, les capitaines Frédéric Dussaut et Sarah Waro, s'interrogent : la mort d'une restauratrice, quelques mois plus tôt, ne serait-elle pas, également, liée à cette affaire ? Ensemble, ils vont devoir résoudre l'enquête avant qu'un nouvel assassinat n'ait lieu, tout en se confrontant au deuil impossible de leur fils, survenu un an plus tôt, par accident à la Réunion.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "9.6.0/1",
-        "onscreen": "S10E07"
-      }
-    },
-    {
-      "start": "2026-12-20T21:31:00+00:00",
-      "stop": "2026-12-20T23:12:00+00:00",
-      "channel": "La Une",
-      "title": "Bêtes de flic - épisode pilote",
-      "subtitle": "",
-      "description": "Jean-François Ricci, alias \"Jeff\", capitaine de police chevronné à la BAC, a tout donné à son métier, au détriment de sa famille. Sa femme a demandé le divorce, et sa fille adolescente refuse de lui parler après des années d'absences et de moments gâchés. Au moment de l'anniversaire de sa fille, Jeff choisit une nouvelle fois le travail. Une intervention contre des trafiquants tourne mal. Lors d'une course-poursuite, il se retrouve dans un zoo, où il est grièvement blessé par balle dans l'enclos des gorilles. Laissé pour mort, il a l'impression d'entendre les animaux l'encourager à tenir bon, avant de sombrer dans le coma. À son réveil, Jeff découvre un don extraordinaire : il peut vraiment comprendre et échanger avec les animaux. Ce pouvoir, qu'il garde secret de peur d'être pris pour un fou, bouleverse sa vie. Désormais, Jeff n'est plus un simple policier : il devient l'oreille de la nature. Grâce à ses nouveaux alliés à plumes, poils et écailles, il résout des enquêtes complexes et se réinvente...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Bêtes de flic",
-      "episode_nums": {}
-    },
     {
       "start": "2026-12-21T13:05:00+00:00",
       "stop": "2026-12-21T14:40:00+00:00",
