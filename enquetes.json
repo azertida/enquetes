@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T18:16:51.717571+00:00",
-  "window_start": "2026-12-21",
-  "window_end": "2026-12-28",
+  "generated_at": "2026-12-22T12:54:50.666132+00:00",
+  "window_start": "2026-12-22",
+  "window_end": "2026-12-29",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,56 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 18,
+  "count": 23,
   "programmes": [
-    {
-      "start": "2026-12-21T13:05:00+00:00",
-      "stop": "2026-12-21T14:40:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Les petits meurtres d'Agatha Christie",
-      "subtitle": "Jusqu'à ce que la mort nous sépare",
-      "description": "Deux jeunes femmes célibataires sont assassinées à quelques semaines d'intervalle. Leur point commun : elles fréquentaient la même agence matrimoniale « Pour la vie », dans l'espoir de rencontrer l'âme soeur. Gréco décide de piéger le meurtrier en s'inscrivant elle-même à l'agence. Elle accepte les invitations à dîner des célibataires suspects. Et plus si affinités... Tout le service est sur les dents car à jouer ainsi avec le feu, Gréco pourrait bien se brûler... Rose découvre que Max Beretta est lui aussi un habitué de l'agence « Pour la vie », afin d'oublier définitivement son ex-femme.",
-      "category": "Mystery",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Les Petits Meurtres",
-      "episode_nums": {
-        "xmltv_ns": "2.5.0/1",
-        "onscreen": "S03E06"
-      }
-    },
-    {
-      "start": "2026-12-21T20:10:00+00:00",
-      "stop": "2026-12-21T21:40:00+00:00",
-      "channel": "France 2",
-      "title": "Meurtres au paradis",
-      "subtitle": "L'étrange Noël de Debbie",
-      "description": "Debbie Clumson travaille pour une entreprise familiale dont le propriétaire est Gerry Stableforth. Lorsqu'elle est invitée à passer Noël aux Caraïbes, où réside la famille, elle est ravie de s'y rendre, même si son plaisir est un peu gâché par le fait que Dave, son fiancé, refuse de l'accompagner. Le soir de son arrivée, elle est surprise par un hurlement qui provient des jardins de la propriété. Accompagnée de Benjamin, le fils de Gerry, et de Riley, sa nièce, elle se rend sur les lieux et découvre avec effroi que Gerry est tombé dans un ravin. Ce dernier a le temps de prononcer quelques mots mystérieux avant de mourir. Le mystère s'épaissit davantage, lorsqu'arrivés sur les lieux, l'Inspecteur Parker et son équipe constatent que Debbie a disparu...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Meurtres au paradis",
-      "episode_nums": {
-        "xmltv_ns": ".13100.0/1",
-        "onscreen": "E13101"
-      }
-    },
-    {
-      "start": "2026-12-21T21:40:00+00:00",
-      "stop": "2026-12-21T23:15:00+00:00",
-      "channel": "France 2",
-      "title": "Meurtres au paradis",
-      "subtitle": "Noël aux Caraïbes",
-      "description": "Philip Carlton, un riche homme d'affaires, se suicide lors d'une fête organisée dans sa somptueuse villa de Sainte-Marie. Sur lui, les policiers retrouvent son portable, contenant un message d'adieu qui ne laisse planer aucun doute. L'affaire semble donc résolue, et chacun retourne à ses préparatifs de Noël. Mais le lendemain, à Londres, un jeune chauffeur de taxi reçoit une mystérieuse carte de vœux avec le message suivant : \"Philip Carlton a été assassiné\".",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Meurtres au paradis",
-      "episode_nums": {
-        "xmltv_ns": ".80.0/1",
-        "onscreen": "E81"
-      }
-    },
     {
       "start": "2026-12-22T00:18:00+00:00",
       "stop": "2026-12-22T02:00:00+00:00",
@@ -161,7 +113,7 @@
     },
     {
       "start": "2026-12-23T22:01:00+00:00",
-      "stop": "2026-12-23T23:53:00+00:00",
+      "stop": "2026-12-23T23:57:00+00:00",
       "channel": "TF1",
       "title": "Mystère à Venise",
       "subtitle": "",
@@ -295,6 +247,131 @@
       "episode_nums": {
         "xmltv_ns": "6.0.0/1",
         "onscreen": "S07E01"
+      }
+    },
+    {
+      "start": "2026-12-28T00:18:00+00:00",
+      "stop": "2026-12-28T01:28:00+00:00",
+      "channel": "TF1",
+      "title": "Le mystère de la chambre jaune",
+      "subtitle": "Episode 1",
+      "description": "Joséphine apprend avec stupeur que Mathilde, sa proche amie d'enfance, a été victime d'une tentative de meurtre. Les circonstances du drame sont mystérieuses : lorsque les villageois parviennent à entrer dans sa chambre, elle est seule. Où a bien pu passer l'agresseur ?",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Le Mystère de la chambre jaune",
+      "episode_nums": {
+        "xmltv_ns": "0.0.0/1",
+        "onscreen": "S01E01"
+      }
+    },
+    {
+      "start": "2026-12-28T01:28:00+00:00",
+      "stop": "2026-12-28T02:17:00+00:00",
+      "channel": "TF1",
+      "title": "Le mystère de la chambre jaune",
+      "subtitle": "Episode 2",
+      "description": "Mathilde se réveille à l'hôpital sans pouvoir identifier son agresseur. Joséphine et Sinclair enquêtent parallèlement à Larsan, interrogeant les villageois. Leurs soupçons convergent vers un habitant jusque-là insoupçonné.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Le Mystère de la chambre jaune",
+      "episode_nums": {
+        "xmltv_ns": "0.1.0/1",
+        "onscreen": "S01E02"
+      }
+    },
+    {
+      "start": "2026-12-28T02:17:00+00:00",
+      "stop": "2026-12-28T03:12:00+00:00",
+      "channel": "TF1",
+      "title": "Le mystère de la chambre jaune",
+      "subtitle": "Episode 3",
+      "description": "Mathilde disparaît mystérieusement de l'hôpital. Joséphine et Sinclair mènent leur enquête parallèle tandis que la traque de Max Bret, suspect numéro un dans le kidnapping, s'organise. Larsan décide d'organiser une reconstitution nocturne au Pin Noir.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Le Mystère de la chambre jaune",
+      "episode_nums": {
+        "xmltv_ns": "0.2.0/1",
+        "onscreen": "S01E03"
+      }
+    },
+    {
+      "start": "2026-12-28T08:16:00+00:00",
+      "stop": "2026-12-28T09:49:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres à Chantilly",
+      "description": "Sous le dôme du théâtre équestre du château de Chantilly, le corps d'une jeune écuyère de 20 ans est retrouvé. Elle a été assassinée et son meurtre réveille une ancienne légende du château, celle de l'anneau magique de Louise de Budos qui avait le pouvoir maléfique de rendre amoureux n'importe qui... Alors en plein divorce, les deux capitaines de gendarmerie Antoine Mercier et Juliette Delambre se voient contraints de faire équipe pour résoudre au plus vite cette enquête. Si Antoine entend profiter de cette promiscuité inattendue pour reconquérir Juliette, ce n'est pas du tout le projet de cette dernière, qui a rencontré quelqu'un",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "9.3.0/1",
+        "onscreen": "S10E04"
+      }
+    },
+    {
+      "start": "2026-12-28T13:05:00+00:00",
+      "stop": "2026-12-28T14:40:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Les petits meurtres d'Agatha Christie",
+      "subtitle": "En un claquement de doigt",
+      "description": "Frédéric Light est un célèbre médium qui fait communiquer son public avec les morts. Un soir, Nicole, une jeune spectatrice, commet un meurtre sanglant après avoir été hypnotisée. L'homme poignardé est un ennemi juré du médium. Max Beretta n'hésite pas à parler de meurtre par procuration, grâce à l'hypnose. Mais Frédéric Light fascine Annie Gréco. Il la met en contact avec l'esprit de sa mère décédée, ce qui la bouleverse. Pour lui ouvrir les yeux, Rose fait appel à un psychiatre spécialiste de l'hypnose, le docteur Hans Keredine. Pour lui, il ne fait aucun doute que Frédéric Light n'est qu'un vulgaire charlatan...",
+      "category": "Mystery",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Les Petits Meurtres",
+      "episode_nums": {
+        "xmltv_ns": "2.7.0/1",
+        "onscreen": "S03E08"
+      }
+    },
+    {
+      "start": "2026-12-28T20:10:00+00:00",
+      "stop": "2026-12-28T21:45:00+00:00",
+      "channel": "France 2",
+      "title": "Meurtres au paradis",
+      "subtitle": "Le meurtre de Noël",
+      "description": "Alors que Noël approche, le PDG Gabriel Pendleford est retrouvé mort dans sa villa sur une île privée. Mervin ne croit pas à la thèse du cambriolage qui a mal tourné. Ses doutes se confirment en apprenant la libération d'Elijah, l'homme condamné pour le meurtre du frère de Gabriel 20 ans auparavant...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Meurtres au paradis",
+      "episode_nums": {}
+    },
+    {
+      "start": "2026-12-28T21:45:00+00:00",
+      "stop": "2026-12-28T23:15:00+00:00",
+      "channel": "France 2",
+      "title": "Meurtres au paradis",
+      "subtitle": "Le fantôme de Noël",
+      "description": "Neville tente toujours de se remettre de l'échec de sa tentative de conquête de Florence. Mais il semble maintenant désireux d'aller de l'avant. Des événements inattendus l'obligent à sortir de sa coquille. Une ancienne affaire de Selwyn revient en effet le hanter après le meurtre d'un podcaster spécialisé dans les crimes, qui était à la recherche d'un enfant disparu. Marlon est obligé de passer la nuit dans une maison hantée et Darlene fait le point sur ses choix de vie. Après une rencontre fortuite sur le parking d'un aéroport, l'amour serait-il enfin dans l'air pour Neville ?...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Meurtres au paradis",
+      "episode_nums": {
+        "xmltv_ns": ".89.0/1",
+        "onscreen": "E90"
+      }
+    },
+    {
+      "start": "2026-12-28T23:15:00+00:00",
+      "stop": "2026-12-29T00:45:00+00:00",
+      "channel": "France 2",
+      "title": "Meurtres au paradis",
+      "subtitle": "L'étrange Noël de Debbie",
+      "description": "Debbie Clumson travaille pour une entreprise familiale dont le propriétaire est Gerry Stableforth. Lorsqu'elle est invitée à passer Noël aux Caraïbes, où réside la famille, elle est ravie de s'y rendre, même si son plaisir est un peu gâché par le fait que Dave, son fiancé, refuse de l'accompagner. Le soir de son arrivée, elle est surprise par un hurlement qui provient des jardins de la propriété. Accompagnée de Benjamin, le fils de Gerry, et de Riley, sa nièce, elle se rend sur les lieux et découvre avec effroi que Gerry est tombé dans un ravin. Ce dernier a le temps de prononcer quelques mots mystérieux avant de mourir. Le mystère s'épaissit davantage, lorsqu'arrivés sur les lieux, l'Inspecteur Parker et son équipe constatent que Debbie a disparu...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Meurtres au paradis",
+      "episode_nums": {
+        "xmltv_ns": ".13100.0/1",
+        "onscreen": "E13101"
       }
     }
   ]
