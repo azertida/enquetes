@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T16:15:03.792230+00:00",
-  "window_start": "2026-12-22",
-  "window_end": "2026-12-29",
+  "generated_at": "2026-12-23T12:35:57.613547+00:00",
+  "window_start": "2026-12-23",
+  "window_end": "2026-12-30",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,104 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 23,
+  "count": 25,
   "programmes": [
-    {
-      "start": "2026-12-22T00:18:00+00:00",
-      "stop": "2026-12-22T02:00:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres dans le Cantal",
-      "description": "Le corps de Yann Privat, restaurateur réputé, est retrouvé empoisonné et flottant dans un lac du Cézallier. L'homme était magouilleur en affaire, les suspects ne manquent pas ; mais ici les locaux préfèrent dire que c'est un méfait du Drac, un lutin malfaisant qui empoisonne la vie des gens. Quand un deuxième chef est lui aussi victime d'un empoisonnement fatal, nos deux gendarmes, les capitaines Frédéric Dussaut et Sarah Waro, s'interrogent : la mort d'une restauratrice, quelques mois plus tôt, ne serait-elle pas, également, liée à cette affaire ? Ensemble, ils vont devoir résoudre l'enquête avant qu'un nouvel assassinat n'ait lieu, tout en se confrontant au deuil impossible de leur fils, survenu un an plus tôt, par accident à la Réunion.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "9.6.0/1",
-        "onscreen": "S10E07"
-      }
-    },
-    {
-      "start": "2026-12-22T08:15:00+00:00",
-      "stop": "2026-12-22T09:52:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres à Saint-Martin",
-      "description": "Un homme est retrouvé assassiné sur la petite île déserte de Tintamarre, au large de Saint-Martin. Les enquêteurs Tom Firmain et Merlene Van de Voort, de la police hollandaise.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "10.8.0/1",
-        "onscreen": "S11E09"
-      }
-    },
-    {
-      "start": "2026-12-22T20:10:00+00:00",
-      "stop": "2026-12-22T21:00:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "Virus",
-      "description": "Dans un laboratoire ultra-sécurisé, une chercheuse est retrouvée morte, tandis qu'un virus inconnu, potentiellement dévastateur, semble avoir disparu. Face cette menace invisible.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "2.6.0/1",
-        "onscreen": "S03E07"
-      }
-    },
-    {
-      "start": "2026-12-22T21:00:00+00:00",
-      "stop": "2026-12-22T21:50:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "Des nouvelles de Gabriel",
-      "description": "À l'aube, un homme sort de la route et extrait, paniqué, le corps d'une femme de son coffre. C'est alors que Lola reçoit un appel inattendu : son père, qui l'a abandonnée quinze ans plus tôt.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "2.7.0/1",
-        "onscreen": "S03E08"
-      }
-    },
-    {
-      "start": "2026-12-22T21:50:00+00:00",
-      "stop": "2026-12-22T22:40:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "Le trésor des templiers",
-      "description": "Une jeune archéologue a disparu dans le massif du Sioux Blanc. En enquêtant, Tom et Lola se retrouvent projetés dans l'univers des Templiers et d'une quête millénaire pour retrouver une épée mystérieuse aux propriétés miraculeuses.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "0.6.0/1",
-        "onscreen": "S01E07"
-      }
-    },
-    {
-      "start": "2026-12-22T22:40:00+00:00",
-      "stop": "2026-12-22T23:35:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "Sur la piste de Monte Cristo",
-      "description": "Tom et Lola découvrent le corps d'un homme qui s'est évadé de prison. Il s'agirait d'un détenu condamné pour meurtre qui clamait son innocence. L'autopsie révèle qu'il n'en est rien et que le détenu, toujours en fuite, chercherait à se faire justice.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "0.7.0/1",
-        "onscreen": "S01E08"
-      }
-    },
     {
       "start": "2026-12-23T22:01:00+00:00",
       "stop": "2026-12-23T23:57:00+00:00",
@@ -372,6 +276,134 @@
       "episode_nums": {
         "xmltv_ns": ".13100.0/1",
         "onscreen": "E13101"
+      }
+    },
+    {
+      "start": "2026-12-29T01:22:00+00:00",
+      "stop": "2026-12-29T02:13:00+00:00",
+      "channel": "TF1",
+      "title": "Le mystère de la chambre jaune",
+      "subtitle": "Episode 4",
+      "description": "Le principal suspect est retrouvé mort et les soupçons se portent sur Darzac. Trahie par Sinclair, Joséphine s'allie à Larsan pour élucider l'affaire. De son côté, Mathilde semble déterminée à se faire justice elle-même, au péril de sa vie.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Le Mystère de la chambre jaune",
+      "episode_nums": {
+        "xmltv_ns": "0.3.0/1",
+        "onscreen": "S01E04"
+      }
+    },
+    {
+      "start": "2026-12-29T02:13:00+00:00",
+      "stop": "2026-12-29T03:03:00+00:00",
+      "channel": "TF1",
+      "title": "Le mystère de la chambre jaune",
+      "subtitle": "Episode 5",
+      "description": "Après une nouvelle agression visant Mathilde, les soupçons se portent sur Darzac. Joséphine refuse de croire à sa culpabilité et suit une piste inattendue : un chrysanthème découvert dans la crypte la mène vers Roussel, un tueur en série pourtant décédé depuis des années.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Le Mystère de la chambre jaune",
+      "episode_nums": {
+        "xmltv_ns": "0.4.0/1",
+        "onscreen": "S01E05"
+      }
+    },
+    {
+      "start": "2026-12-29T03:03:00+00:00",
+      "stop": "2026-12-29T03:55:00+00:00",
+      "channel": "TF1",
+      "title": "Le mystère de la chambre jaune",
+      "subtitle": "Episode 6",
+      "description": "Joséphine découvre qui menace Mathilde, mais Sinclair est pris en otage avant qu'elle ne puisse alerter quiconque. Sans autre choix, elle se lance seule à sa rencontre, risquant sa propre vie pour le sauver.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Le Mystère de la chambre jaune",
+      "episode_nums": {
+        "xmltv_ns": "0.5.0/1",
+        "onscreen": "S01E06"
+      }
+    },
+    {
+      "start": "2026-12-29T20:05:00+00:00",
+      "stop": "2026-12-29T21:41:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "L'art du crime",
+      "subtitle": "Mourir avec Cézanne",
+      "description": "Mourir avec Cézanne Une professeure de dessin, grande admiratrice de Cézanne, est assassinée dans son atelier parisien. Le capitaine Antoine Verlay et l'historienne Florence Chassagne ne tardent pas à faire le rapprochement entre ce meurtre insolite et l'oeuvre du célèbre artiste provençal. Ils filent à Aix-en-Provence, persuadés d'y trouver la clef du mystère.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "8.0.0/1",
+        "onscreen": "S09E01"
+      }
+    },
+    {
+      "start": "2026-12-29T20:10:00+00:00",
+      "stop": "2026-12-29T21:00:00+00:00",
+      "channel": "France 3",
+      "title": "Tom et Lola",
+      "subtitle": "A contre courant",
+      "description": "Le propriétaire d'une luxueuse villa est assassiné lors d'un cambriolage qui a mal tourné. Une série de homejackings frappe le littoral et conduit la brigade jusqu'à un club de kitesurf. Pour stopper l'escalade et éviter un nouveau drame, Lola n'a plus le choix : elle doit s'infiltrer",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tom et Lola",
+      "episode_nums": {
+        "xmltv_ns": "2.8.0/1",
+        "onscreen": "S03E09"
+      }
+    },
+    {
+      "start": "2026-12-29T21:00:00+00:00",
+      "stop": "2026-12-29T21:50:00+00:00",
+      "channel": "France 3",
+      "title": "Tom et Lola",
+      "subtitle": "Hors la loi",
+      "description": "Au parc O.K. Corral, une saisonnière est retrouvée morte dans une attraction, sous une fausse identité. Elle avait laissé une vie bien rangée derrière elle et avait étrangement trouvé refuge ici. En creusant, les enquêteurs découvrent qu'elle n'est pas la seule employée du parc à cacher un passé trouble...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tom et Lola",
+      "episode_nums": {
+        "xmltv_ns": "2.9.0/1",
+        "onscreen": "S03E10"
+      }
+    },
+    {
+      "start": "2026-12-29T21:50:00+00:00",
+      "stop": "2026-12-29T22:40:00+00:00",
+      "channel": "France 3",
+      "title": "Tom et Lola",
+      "subtitle": "Chaud, froid",
+      "description": "Une femme se réveille comme droguée et découvre son amant assassiné. Tout l'accuse. Alors que les éléments à charge continuent de tomber, Lola fera tout pour l'innocenter. Elle aura seulement le temps de sa garde à vue pour trouver le vrai coupable.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tom et Lola",
+      "episode_nums": {
+        "xmltv_ns": "0.8.0/1",
+        "onscreen": "S01E09"
+      }
+    },
+    {
+      "start": "2026-12-29T22:40:00+00:00",
+      "stop": "2026-12-29T23:35:00+00:00",
+      "channel": "France 3",
+      "title": "Tom et Lola",
+      "subtitle": "Astronomie et plus",
+      "description": "Un groupe d'astrologues de tous âges observe les étoiles à travers un télescope. Soudain, un éclair les aveugle tous et un cri fend l'air. Alors qu'ils recouvrent difficilement la vue, ils constatent avec effroi la disparition d'un des leurs.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tom et Lola",
+      "episode_nums": {
+        "xmltv_ns": "0.9.0/1",
+        "onscreen": "S01E10"
       }
     }
   ]
