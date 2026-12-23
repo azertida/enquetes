@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:35:57.613547+00:00",
+  "generated_at": "2026-12-23T16:02:52.672785+00:00",
   "window_start": "2026-12-23",
   "window_end": "2026-12-30",
   "source": "Pickx via iptv-org/epg",
@@ -16,8 +16,8 @@
   "count": 25,
   "programmes": [
     {
-      "start": "2026-12-23T22:01:00+00:00",
-      "stop": "2026-12-23T23:57:00+00:00",
+      "start": "2026-12-23T22:02:00+00:00",
+      "stop": "2026-12-23T23:58:00+00:00",
       "channel": "TF1",
       "title": "Mystère à Venise",
       "subtitle": "",
@@ -154,8 +154,8 @@
       }
     },
     {
-      "start": "2026-12-28T00:22:00+00:00",
-      "stop": "2026-12-28T01:27:00+00:00",
+      "start": "2026-12-28T00:20:00+00:00",
+      "stop": "2026-12-28T01:25:00+00:00",
       "channel": "TF1",
       "title": "Le mystère de la chambre jaune",
       "subtitle": "Episode 1",
@@ -170,8 +170,8 @@
       }
     },
     {
-      "start": "2026-12-28T01:27:00+00:00",
-      "stop": "2026-12-28T02:21:00+00:00",
+      "start": "2026-12-28T01:25:00+00:00",
+      "stop": "2026-12-28T02:20:00+00:00",
       "channel": "TF1",
       "title": "Le mystère de la chambre jaune",
       "subtitle": "Episode 2",
@@ -186,8 +186,8 @@
       }
     },
     {
-      "start": "2026-12-28T02:21:00+00:00",
-      "stop": "2026-12-28T03:16:00+00:00",
+      "start": "2026-12-28T02:20:00+00:00",
+      "stop": "2026-12-28T03:14:00+00:00",
       "channel": "TF1",
       "title": "Le mystère de la chambre jaune",
       "subtitle": "Episode 3",
@@ -268,7 +268,7 @@
       "channel": "France 2",
       "title": "Meurtres au paradis",
       "subtitle": "L'étrange Noël de Debbie",
-      "description": "Debbie Clumson travaille pour une entreprise familiale dont le propriétaire est Gerry Stableforth. Lorsqu'elle est invitée à passer Noël aux Caraïbes, où réside la famille, elle est ravie de s'y rendre, même si son plaisir est un peu gâché par le fait que Dave, son fiancé, refuse de l'accompagner. Le soir de son arrivée, elle est surprise par un hurlement qui provient des jardins de la propriété. Accompagnée de Benjamin, le fils de Gerry, et de Riley, sa nièce, elle se rend sur les lieux et découvre avec effroi que Gerry est tombé dans un ravin. Ce dernier a le temps de prononcer quelques mots mystérieux avant de mourir. Le mystère s'épaissit davantage, lorsqu'arrivés sur les lieux, l'Inspecteur Parker et son équipe constatent que Debbie a disparu...",
+      "description": "Debbie Clumson travaille pour une entreprise familiale dont le propriétaire est Gerry Stableforth. Lorsqu'elle est invitée à passer Noël aux Caraïbes, où réside la famille.",
       "category": "Crime",
       "icon": "",
       "origine": "serie",
@@ -296,7 +296,7 @@
     },
     {
       "start": "2026-12-29T02:13:00+00:00",
-      "stop": "2026-12-29T03:03:00+00:00",
+      "stop": "2026-12-29T03:02:00+00:00",
       "channel": "TF1",
       "title": "Le mystère de la chambre jaune",
       "subtitle": "Episode 5",
@@ -311,8 +311,8 @@
       }
     },
     {
-      "start": "2026-12-29T03:03:00+00:00",
-      "stop": "2026-12-29T03:55:00+00:00",
+      "start": "2026-12-29T03:02:00+00:00",
+      "stop": "2026-12-29T03:54:00+00:00",
       "channel": "TF1",
       "title": "Le mystère de la chambre jaune",
       "subtitle": "Episode 6",
@@ -348,7 +348,7 @@
       "channel": "France 3",
       "title": "Tom et Lola",
       "subtitle": "A contre courant",
-      "description": "Le propriétaire d'une luxueuse villa est assassiné lors d'un cambriolage qui a mal tourné. Une série de homejackings frappe le littoral et conduit la brigade jusqu'à un club de kitesurf. Pour stopper l'escalade et éviter un nouveau drame, Lola n'a plus le choix : elle doit s'infiltrer",
+      "description": "Un matin, à l'IML, Gaëlle se réveille comme droguée, et découvre son amant assassiné. Tout l'accuse. Lola et la brigade feront tout pour l'innocenter.",
       "category": "Crime",
       "icon": "",
       "origine": "serie",
@@ -364,7 +364,7 @@
       "channel": "France 3",
       "title": "Tom et Lola",
       "subtitle": "Hors la loi",
-      "description": "Au parc O.K. Corral, une saisonnière est retrouvée morte dans une attraction, sous une fausse identité. Elle avait laissé une vie bien rangée derrière elle et avait étrangement trouvé refuge ici. En creusant, les enquêteurs découvrent qu'elle n'est pas la seule employée du parc à cacher un passé trouble...",
+      "description": "Au parc O.K. Corral, une saisonnière est retrouvée morte dans une attraction, sous une fausse identité. Elle avait laissé une vie bien rangée derrière elle et avait étrangement trouvé refuge ici.",
       "category": "Crime",
       "icon": "",
       "origine": "serie",
