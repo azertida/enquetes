@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T16:01:32.255716+00:00",
-  "window_start": "2026-12-25",
-  "window_end": "2027-01-01",
+  "generated_at": "2026-12-26T11:52:06.195749+00:00",
+  "window_start": "2026-12-26",
+  "window_end": "2027-01-02",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,56 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 28,
+  "count": 31,
   "programmes": [
-    {
-      "start": "2026-12-25T21:40:00+00:00",
-      "stop": "2026-12-25T22:30:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "L'oeil du dragon",
-      "description": "Un diamant exceptionnel est exposé à Paris mais le jour de l'ouverture au public, le responsable de la sécurité est retrouvé mort, le crâne fracassé. Quant au diamant, il a mystérieusement disparu...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "3.0.0/1",
-        "onscreen": "S04E01"
-      }
-    },
-    {
-      "start": "2026-12-25T22:30:00+00:00",
-      "stop": "2026-12-25T23:25:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Les 1001 Nuits",
-      "description": "Le corps d'un homme d'origine iranienne est retrouvé chez lui carbonisé. Combustion spontanée ou crime diabolique ? Astrid et Raphaëlle découvrent rapidement qu'il vivait sous une fausse identité....",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "3.1.0/1",
-        "onscreen": "S04E02"
-      }
-    },
-    {
-      "start": "2026-12-25T23:25:00+00:00",
-      "stop": "2026-12-26T00:20:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "30.000 pieds",
-      "description": "Un tueur en série rapatrié en avion sous la surveillance de Raphaëlle, meurt durant le vol, victime d'un mystérieux accident de décompression. Aidée par Astrid au téléphone, Raphaëlle trouve la preuve qu'il s'agit d'un assassinat et que le coupable est parmi les passagers. Raphaëlle va devoir mener une enquête tout en finesse pour découvrir qui a tué et aussi quels sont les motifs du crime. Est-ce une vengeance ou un acte plus complexe perpétré en plein vol au vu et au su de tous.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "3.2.0/1",
-        "onscreen": "S04E03"
-      }
-    },
     {
       "start": "2026-12-26T20:10:00+00:00",
       "stop": "2026-12-26T21:40:00+00:00",
@@ -456,6 +408,96 @@
       "origine": "serie",
       "serie": "Brigade du fleuve",
       "episode_nums": {}
+    },
+    {
+      "start": "2027-01-01T00:50:00+00:00",
+      "stop": "2027-01-01T02:20:00+00:00",
+      "channel": "France 3",
+      "title": "Brigade du fleuve - Le prix à payer",
+      "subtitle": "",
+      "description": "Un critique d'art et une galériste sont retrouvés dans la cabine d'un bateau dérivant sur la Loire, morts après avoir été forcés d'ingurgiter de la peinture. Si les premiers éléments de l'enquête tendent vers la thèse du crime passionnel, les membres de la brigade fluviale prennent vite conscience que l'affaire est plus complexe qu'il n'y parait. Creusant le passé des deux victimes, ils découvrent que, loin de partager une relation intime, elles vivaient dans un rapport de domination/soumission, le chantage du premier forçant la seconde à organiser à son corps défendant des soirées au cours desquelles il pouvait laisser libre cours à ses pulsions les plus malsaines...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Brigade du fleuve",
+      "episode_nums": {}
+    },
+    {
+      "start": "2027-01-01T02:20:00+00:00",
+      "stop": "2027-01-01T03:50:00+00:00",
+      "channel": "France 3",
+      "title": "Brigade du fleuve - Sacrifices",
+      "subtitle": "",
+      "description": "Le corps sans vie de l'entraîneur d'un club de natation local est découvert sur les berges du Cher, provoquant une onde de choc parmi ses élèves. Cependant, son principal rival, Nicolas Chevalier, un ancien athlète aux méthodes très controversées que Katia connaît bien, ne semble pas du tout affecté par cette tragédie. Alors que la brigade commence ses investigations pour élucider ce crime mystérieux, les enquêteurs découvrent rapidement que ce meurtre sordide cache des enjeux bien plus sombres qu'une simple rivalité sportive...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Brigade du fleuve",
+      "episode_nums": {}
+    },
+    {
+      "start": "2027-01-01T20:10:00+00:00",
+      "stop": "2027-01-01T21:00:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Les survivants",
+      "description": "Le corps d'un père de famille est retrouvé en pleine forêt, tué par une flèche. L'affaire se corse pour nos enquêteurs lorsqu'ils découvrent que la victime était adepte du survivalisme.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "6.5.0/1",
+        "onscreen": "S07E06"
+      }
+    },
+    {
+      "start": "2027-01-01T21:00:00+00:00",
+      "stop": "2027-01-01T21:55:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "La part du diable",
+      "description": "Le cadavre d'un homme étrangement mutilé est retrouvé dans un centre de données. L'enquête met progressivement Astrid et Raphaëlle sur la piste d'un mystérieux pacte faustien...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "5.5.0/1",
+        "onscreen": "S06E06"
+      }
+    },
+    {
+      "start": "2027-01-01T21:55:00+00:00",
+      "stop": "2027-01-01T22:50:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Immortel",
+      "description": "Un homme est découvert mort dans un parc, apparemment suicidé malgré des blessures étranges. Deux enquêtrices doivent élucider un mystère défiant science et morale.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "3.3.0/1",
+        "onscreen": "S04E04"
+      }
+    },
+    {
+      "start": "2027-01-01T22:50:00+00:00",
+      "stop": "2027-01-01T23:40:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Sacrifice du fou",
+      "description": "Au cours d'un prestigieux tournoi d'échecs, l'un des joueurs favoris s'effondre en plein match, foudroyé par un poison ! Astrid et Raphaëlle prennent alors conscience qu'elles sont au cœur d'une sanglante partie d'échecs grandeur nature...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "3.4.0/1",
+        "onscreen": "S04E05"
+      }
     }
   ]
 }
