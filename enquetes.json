@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T15:22:33.835699+00:00",
-  "window_start": "2026-12-26",
-  "window_end": "2027-01-02",
+  "generated_at": "2026-12-27T11:58:03.666934+00:00",
+  "window_start": "2026-12-27",
+  "window_end": "2027-01-03",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,40 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 31,
+  "count": 32,
   "programmes": [
-    {
-      "start": "2026-12-26T20:10:00+00:00",
-      "stop": "2026-12-26T21:40:00+00:00",
-      "channel": "France 3",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres à Chartres",
-      "description": "Dans les gorges du Verdon, enquête sur le meurtre d'un homme de 78 ans, retrouvé mort sur le barrage de Castillon dans une position étrange.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "11.0.0/1",
-        "onscreen": "S12E01"
-      }
-    },
-    {
-      "start": "2026-12-26T21:40:00+00:00",
-      "stop": "2026-12-26T23:20:00+00:00",
-      "channel": "France 3",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres à Colmar",
-      "description": "Un chirurgien arrive à Colmar pour enquêter sur la mort de son fils policier. Il découvre un meurtre étrange et tente de prouver l'innocence de son fils accusé de drogue.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "6.0.0/1",
-        "onscreen": "S07E01"
-      }
-    },
     {
       "start": "2026-12-28T00:25:00+00:00",
       "stop": "2026-12-28T01:31:00+00:00",
@@ -133,7 +101,7 @@
       "channel": "France 2",
       "title": "Meurtres au paradis",
       "subtitle": "Le meurtre de Noël",
-      "description": "Alors que Noël approche, le PDG Gabriel Pendleford est retrouvé mort dans sa villa sur une île privée. Mervin ne croit pas à la thèse du cambriolage qui a mal tourné. Ses doutes se confirment en apprenant la libération d'Elijah, l'homme condamné pour le meurtre du frère de Gabriel 20 ans auparavant...",
+      "description": "Alors que Noël approche, le PDG Gabriel Pendleford est retrouvé mort dans sa villa sur une île privée. Mervin ne croit pas à la thèse du cambriolage qui a mal tourné.",
       "category": "Crime",
       "icon": "",
       "origine": "serie",
@@ -497,6 +465,54 @@
       "episode_nums": {
         "xmltv_ns": "3.4.0/1",
         "onscreen": "S04E05"
+      }
+    },
+    {
+      "start": "2027-01-02T20:10:00+00:00",
+      "stop": "2027-01-02T21:40:00+00:00",
+      "channel": "France 3",
+      "title": "Meurtres à...",
+      "subtitle": "Petits meurtres en Corrèze",
+      "description": "En Corrèze, à Aubazine, Jeanne de Beaumont, une sexagénaire fantasque, met la dernière main au son et lumière qu'elle organise en hommage à Gabrielle Chanel, qui a passé son enfance dans l'orphelinat de l'abbaye. Mais le matin du spectacle, un homme est retrouvé assassiné dans la fontaine du cloître. Pour Jeanne, le meurtre a forcément un lien avec Chanel. Elle s'arrange donc pour imposer son fils policier, Sébastien de Beaumont, sur l'enquête. Celui-ci va devoir composer avec sa mère, qui se mêle un peu trop de l'enquête, et Clémentine Chassaing, sa coéquipière qui n'apprécie guère de travailler avec ce \"fils à maman\"...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "12.3.0/1",
+        "onscreen": "S13E04"
+      }
+    },
+    {
+      "start": "2027-01-02T21:40:00+00:00",
+      "stop": "2027-01-02T23:15:00+00:00",
+      "channel": "France 3",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres à Sarlat",
+      "description": "Sarlat. Cette commune du sud ouest de la France fut le théâtre de violentes révoltes paysannes au 17ème siècle, les Jacqueries de Croquants. Le fils du plus grand producteur de confit de la région est assassiné selon un rituel qui rappelle ces événements du passé. Pour enquêter, le capitaine Claire Dalmas de la section de recherche de Bordeaux, femme autoritaire et indépendante, est obligée de revenir dans sa ville d'enfance qu'elle fuit depuis 15 ans. Sur place, elle va devoir collaborer avec le capitaine de gendarmerie Eric Pavin. Voilà qui ne l'arrange pas : elle a passé une nuit torride avec lui, il y a un an... et fuit tous ses appels. L'enquête va plonger Claire au coeur d'un scandale agroalimentaire, l'obliger à se confronter à sa famille et peut-être même à se réconcilier avec l'amour.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "4.2.0/1",
+        "onscreen": "S05E03"
+      }
+    },
+    {
+      "start": "2027-01-02T23:15:00+00:00",
+      "stop": "2027-01-03T00:45:00+00:00",
+      "channel": "France 3",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres à Douai",
+      "description": "Dans les gorges du Verdon, enquête sur le meurtre d'un homme de 78 ans, retrouvé mort sur le barrage de Castillon dans une position étrange.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "12.0.0/1",
+        "onscreen": "S13E01"
       }
     }
   ]
