@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:51:01.736748+00:00",
+  "generated_at": "2026-12-29T16:50:05.127521+00:00",
   "window_start": "2026-12-29",
   "window_end": "2027-01-05",
   "source": "Pickx via iptv-org/epg",
@@ -16,8 +16,8 @@
   "count": 38,
   "programmes": [
     {
-      "start": "2026-12-29T01:29:00+00:00",
-      "stop": "2026-12-29T02:20:00+00:00",
+      "start": "2026-12-29T01:32:00+00:00",
+      "stop": "2026-12-29T02:23:00+00:00",
       "channel": "TF1",
       "title": "Le mystère de la chambre jaune",
       "subtitle": "Episode 4",
@@ -32,8 +32,8 @@
       }
     },
     {
-      "start": "2026-12-29T02:20:00+00:00",
-      "stop": "2026-12-29T03:10:00+00:00",
+      "start": "2026-12-29T02:23:00+00:00",
+      "stop": "2026-12-29T03:12:00+00:00",
       "channel": "TF1",
       "title": "Le mystère de la chambre jaune",
       "subtitle": "Episode 5",
@@ -48,8 +48,8 @@
       }
     },
     {
-      "start": "2026-12-29T03:10:00+00:00",
-      "stop": "2026-12-29T04:02:00+00:00",
+      "start": "2026-12-29T03:12:00+00:00",
+      "stop": "2026-12-29T04:06:00+00:00",
       "channel": "TF1",
       "title": "Le mystère de la chambre jaune",
       "subtitle": "Episode 6",
@@ -532,8 +532,8 @@
       }
     },
     {
-      "start": "2027-01-04T14:23:00+00:00",
-      "stop": "2027-01-04T15:19:00+00:00",
+      "start": "2027-01-04T14:26:00+00:00",
+      "stop": "2027-01-04T15:22:00+00:00",
       "channel": "La Une",
       "title": "L'art du crime",
       "subtitle": "Une beauté faite au naturel - 1",
@@ -564,8 +564,8 @@
       }
     },
     {
-      "start": "2027-01-04T15:19:00+00:00",
-      "stop": "2027-01-04T16:15:00+00:00",
+      "start": "2027-01-04T15:22:00+00:00",
+      "stop": "2027-01-04T16:19:00+00:00",
       "channel": "La Une",
       "title": "L'art du crime",
       "subtitle": "Une beauté faite au naturel - 2",
