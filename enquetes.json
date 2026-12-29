@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T19:29:40.255478+00:00",
-  "window_start": "2026-12-28",
-  "window_end": "2027-01-04",
+  "generated_at": "2026-12-29T13:51:01.736748+00:00",
+  "window_start": "2026-12-29",
+  "window_end": "2027-01-05",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,133 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 37,
+  "count": 38,
   "programmes": [
-    {
-      "start": "2026-12-28T00:27:00+00:00",
-      "stop": "2026-12-28T01:33:00+00:00",
-      "channel": "TF1",
-      "title": "Le mystère de la chambre jaune",
-      "subtitle": "Episode 1",
-      "description": "Joséphine apprend avec stupeur que Mathilde, sa proche amie d'enfance, a été victime d'une tentative de meurtre. Les circonstances du drame sont mystérieuses : lorsque les villageois parviennent à entrer dans sa chambre, elle est seule. Où a bien pu passer l'agresseur ?",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Le Mystère de la chambre jaune",
-      "episode_nums": {
-        "xmltv_ns": "0.0.0/1",
-        "onscreen": "S01E01"
-      }
-    },
-    {
-      "start": "2026-12-28T01:33:00+00:00",
-      "stop": "2026-12-28T02:28:00+00:00",
-      "channel": "TF1",
-      "title": "Le mystère de la chambre jaune",
-      "subtitle": "Episode 2",
-      "description": "Mathilde se réveille à l'hôpital sans pouvoir identifier son agresseur. Joséphine et Sinclair enquêtent parallèlement à Larsan, interrogeant les villageois. Leurs soupçons convergent vers un habitant jusque-là insoupçonné.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Le Mystère de la chambre jaune",
-      "episode_nums": {
-        "xmltv_ns": "0.1.0/1",
-        "onscreen": "S01E02"
-      }
-    },
-    {
-      "start": "2026-12-28T02:28:00+00:00",
-      "stop": "2026-12-28T03:22:00+00:00",
-      "channel": "TF1",
-      "title": "Le mystère de la chambre jaune",
-      "subtitle": "Episode 3",
-      "description": "Mathilde disparaît mystérieusement de l'hôpital. Joséphine et Sinclair mènent leur enquête parallèle tandis que la traque de Max Bret, suspect numéro un dans le kidnapping, s'organise. Larsan décide d'organiser une reconstitution nocturne au Pin Noir.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Le Mystère de la chambre jaune",
-      "episode_nums": {
-        "xmltv_ns": "0.2.0/1",
-        "onscreen": "S01E03"
-      }
-    },
-    {
-      "start": "2026-12-28T08:16:00+00:00",
-      "stop": "2026-12-28T09:49:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Meurtres à...",
-      "subtitle": "Meurtres à Chantilly",
-      "description": "Sous le dôme du théâtre équestre du château de Chantilly, le corps d'une jeune écuyère de 20 ans est retrouvé. Elle a été assassinée et son meurtre réveille une ancienne légende du château, celle de l'anneau magique de Louise de Budos qui avait le pouvoir maléfique de rendre amoureux n'importe qui... Alors en plein divorce, les deux capitaines de gendarmerie Antoine Mercier et Juliette Delambre se voient contraints de faire équipe pour résoudre au plus vite cette enquête. Si Antoine entend profiter de cette promiscuité inattendue pour reconquérir Juliette, ce n'est pas du tout le projet de cette dernière, qui a rencontré quelqu'un",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "9.3.0/1",
-        "onscreen": "S10E04"
-      }
-    },
-    {
-      "start": "2026-12-28T13:05:00+00:00",
-      "stop": "2026-12-28T14:40:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Les petits meurtres d'Agatha Christie",
-      "subtitle": "En un claquement de doigt",
-      "description": "Frédéric Light est un célèbre médium qui fait communiquer son public avec les morts. Un soir, Nicole, une jeune spectatrice, commet un meurtre sanglant après avoir été hypnotisée. L'homme poignardé est un ennemi juré du médium. Max Beretta n'hésite pas à parler de meurtre par procuration, grâce à l'hypnose. Mais Frédéric Light fascine Annie Gréco. Il la met en contact avec l'esprit de sa mère décédée, ce qui la bouleverse. Pour lui ouvrir les yeux, Rose fait appel à un psychiatre spécialiste de l'hypnose, le docteur Hans Keredine. Pour lui, il ne fait aucun doute que Frédéric Light n'est qu'un vulgaire charlatan...",
-      "category": "Mystery",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Les Petits Meurtres",
-      "episode_nums": {
-        "xmltv_ns": "2.7.0/1",
-        "onscreen": "S03E08"
-      }
-    },
-    {
-      "start": "2026-12-28T20:10:00+00:00",
-      "stop": "2026-12-28T21:45:00+00:00",
-      "channel": "France 2",
-      "title": "Meurtres au paradis",
-      "subtitle": "Le meurtre de Noël",
-      "description": "Alors que Noël approche, le PDG Gabriel Pendleford est retrouvé mort dans sa villa sur une île privée. Mervin ne croit pas à la thèse du cambriolage qui a mal tourné.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Meurtres au paradis",
-      "episode_nums": {}
-    },
-    {
-      "start": "2026-12-28T21:45:00+00:00",
-      "stop": "2026-12-28T23:15:00+00:00",
-      "channel": "France 2",
-      "title": "Meurtres au paradis",
-      "subtitle": "Le fantôme de Noël",
-      "description": "Neville tente toujours de se remettre de l'échec de sa tentative de conquête de Florence. Mais il semble maintenant désireux d'aller de l'avant. Des événements inattendus l'obligent à sortir de sa coquille. Une ancienne affaire de Selwyn revient en effet le hanter après le meurtre d'un podcaster spécialisé dans les crimes, qui était à la recherche d'un enfant disparu. Marlon est obligé de passer la nuit dans une maison hantée et Darlene fait le point sur ses choix de vie. Après une rencontre fortuite sur le parking d'un aéroport, l'amour serait-il enfin dans l'air pour Neville ?...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Meurtres au paradis",
-      "episode_nums": {
-        "xmltv_ns": ".89.0/1",
-        "onscreen": "E90"
-      }
-    },
-    {
-      "start": "2026-12-28T23:15:00+00:00",
-      "stop": "2026-12-29T00:45:00+00:00",
-      "channel": "France 2",
-      "title": "Meurtres au paradis",
-      "subtitle": "L'étrange Noël de Debbie",
-      "description": "Debbie Clumson travaille pour une entreprise familiale dont le propriétaire est Gerry Stableforth. Lorsqu'elle est invitée à passer Noël aux Caraïbes, où réside la famille.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Meurtres au paradis",
-      "episode_nums": {
-        "xmltv_ns": ".13100.0/1",
-        "onscreen": "E13101"
-      }
-    },
     {
       "start": "2026-12-29T01:29:00+00:00",
       "stop": "2026-12-29T02:20:00+00:00",
@@ -591,6 +466,150 @@
       "origine": "telefilm",
       "serie": null,
       "episode_nums": {}
+    },
+    {
+      "start": "2027-01-04T08:16:00+00:00",
+      "stop": "2027-01-04T09:47:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Meurtres à...",
+      "subtitle": "Meurtres en Gironde",
+      "description": "Éliane Caron, militante écologique, a été assassinée. À côté du cadavre se trouve une édition rare du célèbre roman « Thérèse Desqueroux » de François Mauriac, natif de la région. La capitaine Clara Castella s'associe avec le commandant Julien Belmont pour tenter de résoudre cette enquête bien mystérieuse.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "telefilm",
+      "serie": null,
+      "episode_nums": {
+        "xmltv_ns": "11.8.0/1",
+        "onscreen": "S12E09"
+      }
+    },
+    {
+      "start": "2027-01-04T13:05:00+00:00",
+      "stop": "2027-01-04T13:56:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "OPJ, Pacifique Sud",
+      "subtitle": "En eaux troubles (1/2)",
+      "description": "Le corps d'un homme est repêché dans le port. À la vue du sac à dos qu'il porte, la brigade est sous le choc. Cet objet appartenait à Gabriel, le fils de Cléo, disparu huit ans plus tôt.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "OPJ",
+      "episode_nums": {
+        "xmltv_ns": "6.0.0/1",
+        "onscreen": "S07E01"
+      }
+    },
+    {
+      "start": "2027-01-04T13:25:00+00:00",
+      "stop": "2027-01-04T14:30:00+00:00",
+      "channel": "France 3",
+      "title": "Candice Renoir",
+      "subtitle": "Il faut se méfier de l'eau qui dort",
+      "description": "En plein divorce, Candice Renoir revient de Singapour avec ses quatre enfants et retrouve avec difficulté son métier de policière dans le Sud de la France.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Candice Renoir",
+      "episode_nums": {
+        "xmltv_ns": "0.0.0/1",
+        "onscreen": "S01E01"
+      }
+    },
+    {
+      "start": "2027-01-04T13:56:00+00:00",
+      "stop": "2027-01-04T14:51:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "OPJ, Pacifique Sud",
+      "subtitle": "En eaux troubles (2/2)",
+      "description": "Pour Cléo, ancienne policière, cette découverte est une piste inespérée. Aux côtés de Clarissa, elle replonge dans l'enquête avec le fervent espoir de trouver enfin une explication à la disparition de son fils.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "OPJ",
+      "episode_nums": {
+        "xmltv_ns": "6.1.0/1",
+        "onscreen": "S07E02"
+      }
+    },
+    {
+      "start": "2027-01-04T14:23:00+00:00",
+      "stop": "2027-01-04T15:19:00+00:00",
+      "channel": "La Une",
+      "title": "L'art du crime",
+      "subtitle": "Une beauté faite au naturel - 1",
+      "description": "Antoine Verlay est un policier intuitif qui apprécie l'efficacité et les enquêtes compliquées. Apprécié de sa hiérarchie, il se voit confier par le commandant Pardo un dossier singulier. En effet, au château d'Amboise, un tableau représentant Anne de Bretagne a été dérobé. Or, cet larcin a fait une victime : un cadavre a été retrouvé dans les jardins. Ignorant tout de la peinture de la Renaissance, Verlay est contraint de collaborer avec Florence Chassagne. Cette spécialiste de l'histoire de l'art se montre brillante mais totalement dénuée de tact. Ensemble, ils tentent de déterminer si l'oeuvre a priori quelconque ne cachait une peinture inestimable..",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "0.0.0/1",
+        "onscreen": "S01E01"
+      }
+    },
+    {
+      "start": "2027-01-04T14:30:00+00:00",
+      "stop": "2027-01-04T15:30:00+00:00",
+      "channel": "France 3",
+      "title": "Candice Renoir",
+      "subtitle": "Plus on est de fous, plus on rit ?",
+      "description": "Candice et sa nouvelle amie Pascale, responsable de l'Identité judiciaire, enquêtent sur la mort d'un homme, retrouvé poignardé près de son barbecue.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Candice Renoir",
+      "episode_nums": {
+        "xmltv_ns": "0.1.0/1",
+        "onscreen": "S01E02"
+      }
+    },
+    {
+      "start": "2027-01-04T15:19:00+00:00",
+      "stop": "2027-01-04T16:15:00+00:00",
+      "channel": "La Une",
+      "title": "L'art du crime",
+      "subtitle": "Une beauté faite au naturel - 2",
+      "description": "Malgré les tensions qui naissent entre Florence et Antoine, le commandant Pardo demeure convaincu de l'efficacité de leur duo. Il tient à ce qu'ils fassent toute la lumière sur l'affaire du tableau volé à Amboise. Peu à peu, Florence en vient à accumuler les éléments de preuve permettant d'aboutir à une hypothèse stupéfiante : le portrait d'Anne de Bretagne dissimulerait-il en fait une oeuvre méconnue de Léonard de Vinci ? A ses côtés, Antoine souhaite essentiellement résoudre le meurtre qui a été commis dans les jardins du château d'Amboise, et se montre peu sensible à l'excitation artistique de son binôme...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "0.1.0/1",
+        "onscreen": "S01E02"
+      }
+    },
+    {
+      "start": "2027-01-04T15:30:00+00:00",
+      "stop": "2027-01-04T16:25:00+00:00",
+      "channel": "France 3",
+      "title": "Candice Renoir",
+      "subtitle": "... Pourvu qu'on ait l'ivresse",
+      "description": "Ultraféminine et mère de 4 enfants, Candice Renoir, surnommée Barbie, vient de prendre la tête d'une équipe de policiers dans le sud de la France.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Candice Renoir",
+      "episode_nums": {
+        "xmltv_ns": "0.2.0/1",
+        "onscreen": "S01E03"
+      }
+    },
+    {
+      "start": "2027-01-04T23:45:00+00:00",
+      "stop": "2027-01-05T01:15:00+00:00",
+      "channel": "France 2",
+      "title": "Meurtres au paradis",
+      "subtitle": "Noël aux Caraïbes",
+      "description": "Philip Carlton, un riche homme d'affaires, se suicide lors d'une fête organisée dans sa somptueuse villa de Sainte-Marie. Sur lui, les policiers retrouvent son portable, contenant un message d'adieu qui ne laisse planer aucun doute. L'affaire semble donc résolue, et chacun retourne à ses préparatifs de Noël. Mais le lendemain, à Londres, un jeune chauffeur de taxi reçoit une mystérieuse carte de vœux avec le message suivant : \"Philip Carlton a été assassiné\".",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Meurtres au paradis",
+      "episode_nums": {
+        "xmltv_ns": ".80.0/1",
+        "onscreen": "E81"
+      }
     }
   ]
 }
