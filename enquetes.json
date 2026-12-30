@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T16:50:05.127521+00:00",
-  "window_start": "2026-12-29",
-  "window_end": "2027-01-05",
+  "generated_at": "2026-12-30T13:02:55.514438+00:00",
+  "window_start": "2026-12-30",
+  "window_end": "2027-01-06",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,136 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 38,
+  "count": 41,
   "programmes": [
-    {
-      "start": "2026-12-29T01:32:00+00:00",
-      "stop": "2026-12-29T02:23:00+00:00",
-      "channel": "TF1",
-      "title": "Le mystère de la chambre jaune",
-      "subtitle": "Episode 4",
-      "description": "Le principal suspect est retrouvé mort et les soupçons se portent sur Darzac. Trahie par Sinclair, Joséphine s'allie à Larsan pour élucider l'affaire. De son côté, Mathilde semble déterminée à se faire justice elle-même, au péril de sa vie.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Le Mystère de la chambre jaune",
-      "episode_nums": {
-        "xmltv_ns": "0.3.0/1",
-        "onscreen": "S01E04"
-      }
-    },
-    {
-      "start": "2026-12-29T02:23:00+00:00",
-      "stop": "2026-12-29T03:12:00+00:00",
-      "channel": "TF1",
-      "title": "Le mystère de la chambre jaune",
-      "subtitle": "Episode 5",
-      "description": "Après une nouvelle agression visant Mathilde, les soupçons se portent sur Darzac. Joséphine refuse de croire à sa culpabilité et suit une piste inattendue : un chrysanthème découvert dans la crypte la mène vers Roussel, un tueur en série pourtant décédé depuis des années.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Le Mystère de la chambre jaune",
-      "episode_nums": {
-        "xmltv_ns": "0.4.0/1",
-        "onscreen": "S01E05"
-      }
-    },
-    {
-      "start": "2026-12-29T03:12:00+00:00",
-      "stop": "2026-12-29T04:06:00+00:00",
-      "channel": "TF1",
-      "title": "Le mystère de la chambre jaune",
-      "subtitle": "Episode 6",
-      "description": "Joséphine découvre qui menace Mathilde, mais Sinclair est pris en otage avant qu'elle ne puisse alerter quiconque. Sans autre choix, elle se lance seule à sa rencontre, risquant sa propre vie pour le sauver.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Le Mystère de la chambre jaune",
-      "episode_nums": {
-        "xmltv_ns": "0.5.0/1",
-        "onscreen": "S01E06"
-      }
-    },
-    {
-      "start": "2026-12-29T20:05:00+00:00",
-      "stop": "2026-12-29T21:41:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "L'art du crime",
-      "subtitle": "Mourir avec Cézanne",
-      "description": "Mourir avec Cézanne Une professeure de dessin, grande admiratrice de Cézanne, est assassinée dans son atelier parisien.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "L'Art du crime",
-      "episode_nums": {
-        "xmltv_ns": "8.0.0/1",
-        "onscreen": "S09E01"
-      }
-    },
-    {
-      "start": "2026-12-29T20:10:00+00:00",
-      "stop": "2026-12-29T21:00:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "A contre courant",
-      "description": "Un matin, à l'IML, Gaëlle se réveille comme droguée, et découvre son amant assassiné. Tout l'accuse. Lola et la brigade feront tout pour l'innocenter.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "2.8.0/1",
-        "onscreen": "S03E09"
-      }
-    },
-    {
-      "start": "2026-12-29T21:00:00+00:00",
-      "stop": "2026-12-29T21:50:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "Hors la loi",
-      "description": "Au parc O.K. Corral, une saisonnière est retrouvée morte dans une attraction, sous une fausse identité. Elle avait laissé une vie bien rangée derrière elle et avait étrangement trouvé refuge ici.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "2.9.0/1",
-        "onscreen": "S03E10"
-      }
-    },
-    {
-      "start": "2026-12-29T21:50:00+00:00",
-      "stop": "2026-12-29T22:40:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "Chaud, froid",
-      "description": "Une femme se réveille comme droguée et découvre son amant assassiné. Tout l'accuse. Alors que les éléments à charge continuent de tomber, Lola fera tout pour l'innocenter. Elle aura seulement le temps de sa garde à vue pour trouver le vrai coupable.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "0.8.0/1",
-        "onscreen": "S01E09"
-      }
-    },
-    {
-      "start": "2026-12-29T22:40:00+00:00",
-      "stop": "2026-12-29T23:35:00+00:00",
-      "channel": "France 3",
-      "title": "Tom et Lola",
-      "subtitle": "Astronomie et plus",
-      "description": "Un groupe d'astrologues de tous âges observe les étoiles à travers un télescope. Soudain, un éclair les aveugle tous et un cri fend l'air. Alors qu'ils recouvrent difficilement la vue, ils constatent avec effroi la disparition d'un des leurs.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Tom et Lola",
-      "episode_nums": {
-        "xmltv_ns": "0.9.0/1",
-        "onscreen": "S01E10"
-      }
-    },
     {
       "start": "2026-12-30T13:05:00+00:00",
       "stop": "2026-12-30T14:41:00+00:00",
@@ -473,7 +345,7 @@
       "channel": "TV5 Monde",
       "title": "Meurtres à...",
       "subtitle": "Meurtres en Gironde",
-      "description": "Éliane Caron, militante écologique, a été assassinée. À côté du cadavre se trouve une édition rare du célèbre roman « Thérèse Desqueroux » de François Mauriac, natif de la région. La capitaine Clara Castella s'associe avec le commandant Julien Belmont pour tenter de résoudre cette enquête bien mystérieuse.",
+      "description": "Éliane Caron, militante écologique, a été assassinée. À côté du cadavre se trouve une édition rare du célèbre roman « Thérèse Desqueroux » de François Mauriac, natif de la région.",
       "category": "Crime",
       "icon": "",
       "origine": "telefilm",
@@ -521,7 +393,7 @@
       "channel": "TV5 Monde",
       "title": "OPJ, Pacifique Sud",
       "subtitle": "En eaux troubles (2/2)",
-      "description": "Pour Cléo, ancienne policière, cette découverte est une piste inespérée. Aux côtés de Clarissa, elle replonge dans l'enquête avec le fervent espoir de trouver enfin une explication à la disparition de son fils.",
+      "description": "Pour Cléo, ancienne policière, cette découverte est une piste inespérée. Aux côtés de Clarissa.",
       "category": "Crime",
       "icon": "",
       "origine": "serie",
@@ -609,6 +481,182 @@
       "episode_nums": {
         "xmltv_ns": ".80.0/1",
         "onscreen": "E81"
+      }
+    },
+    {
+      "start": "2027-01-05T00:35:00+00:00",
+      "stop": "2027-01-05T02:14:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "L'art du crime",
+      "subtitle": "Mourir avec Cézanne",
+      "description": "Mourir avec Cézanne Une professeure de dessin, grande admiratrice de Cézanne, est assassinée dans son atelier parisien.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "8.0.0/1",
+        "onscreen": "S09E01"
+      }
+    },
+    {
+      "start": "2027-01-05T08:52:00+00:00",
+      "stop": "2027-01-05T09:49:00+00:00",
+      "channel": "Tipik",
+      "title": "L'art du crime",
+      "subtitle": "Une beauté faite au naturel - 1",
+      "description": "Antoine Verlay est un policier intuitif qui apprécie l'efficacité et les enquêtes compliquées. Apprécié de sa hiérarchie, il se voit confier par le commandant Pardo un dossier singulier. En effet, au château d'Amboise, un tableau représentant Anne de Bretagne a été dérobé. Or, cet larcin a fait une victime : un cadavre a été retrouvé dans les jardins. Ignorant tout de la peinture de la Renaissance, Verlay est contraint de collaborer avec Florence Chassagne. Cette spécialiste de l'histoire de l'art se montre brillante mais totalement dénuée de tact. Ensemble, ils tentent de déterminer si l'oeuvre a priori quelconque ne cachait une peinture inestimable..",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "0.0.0/1",
+        "onscreen": "S01E01"
+      }
+    },
+    {
+      "start": "2027-01-05T09:49:00+00:00",
+      "stop": "2027-01-05T10:44:00+00:00",
+      "channel": "Tipik",
+      "title": "L'art du crime",
+      "subtitle": "Une beauté faite au naturel - 2",
+      "description": "Malgré les tensions qui naissent entre Florence et Antoine, le commandant Pardo demeure convaincu de l'efficacité de leur duo. Il tient à ce qu'ils fassent toute la lumière sur l'affaire du tableau volé à Amboise. Peu à peu, Florence en vient à accumuler les éléments de preuve permettant d'aboutir à une hypothèse stupéfiante : le portrait d'Anne de Bretagne dissimulerait-il en fait une oeuvre méconnue de Léonard de Vinci ? A ses côtés, Antoine souhaite essentiellement résoudre le meurtre qui a été commis dans les jardins du château d'Amboise, et se montre peu sensible à l'excitation artistique de son binôme...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "0.1.0/1",
+        "onscreen": "S01E02"
+      }
+    },
+    {
+      "start": "2027-01-05T13:20:00+00:00",
+      "stop": "2027-01-05T14:25:00+00:00",
+      "channel": "France 3",
+      "title": "Candice Renoir",
+      "subtitle": "À tout seigneur, tout honneur",
+      "description": "Candice, qui enquête sur la mort d'une prostituée occasionnelle, infiltre une soirée libertine, usant de méthodes peu académiques pour faire parler les témoins. Une attitude qui irrite Antoine, son capitaine, jaloux du succès de cette supérieure qui commence à lui faire de l'ombre. Côté coeur, Candice, qui n'a connu jusque-là qu'un seul amant, son mari, est paniquée à l'idée de passer la nuit avec Hervé...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Candice Renoir",
+      "episode_nums": {
+        "xmltv_ns": "0.3.0/1",
+        "onscreen": "S01E04"
+      }
+    },
+    {
+      "start": "2027-01-05T14:16:00+00:00",
+      "stop": "2027-01-05T15:14:00+00:00",
+      "channel": "La Une",
+      "title": "L'art du crime",
+      "subtitle": "Une mort galante - 1",
+      "description": "L'Office central de lutte contre le trafic des biens culturels mène l'enquête sur le meurtre d'un étudiant lors d'une fête organisée dans les sous-sols d'une prestigieuse école d'art parisienne. Florence Chassagne est contactée par le commandant Prado afin d'aider Antoine Verlay. Leur collaboration n'enthousiasme guère le jeune policier. Pourtant, Florence apporte un éclairage précieux lors des premières investigations. Lorsqu'il apparaît que le défunt avait subtilisé deux oeuvres de Watteau, sa théorie bouscule les certitudes d'Antoine. Parallèlement, les difficultés de Pierre Chassagne s'accroissent. Il se tourne alors vers sa fille mais celle-ci entend se protéger maintenant qu'elle commence à surmonter ses récurrentes difficultés psychologiques...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "0.2.0/1",
+        "onscreen": "S01E03"
+      }
+    },
+    {
+      "start": "2027-01-05T14:25:00+00:00",
+      "stop": "2027-01-05T15:25:00+00:00",
+      "channel": "France 3",
+      "title": "Candice Renoir",
+      "subtitle": "Tel est pris qui croyait prendre",
+      "description": "Candice est appelée en urgence : le client d'un hôtel de charme, un homme en fauteuil roulant, est plongé dans le coma après une chute suspecte.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Candice Renoir",
+      "episode_nums": {
+        "xmltv_ns": "0.4.0/1",
+        "onscreen": "S01E05"
+      }
+    },
+    {
+      "start": "2027-01-05T15:14:00+00:00",
+      "stop": "2027-01-05T16:17:00+00:00",
+      "channel": "La Une",
+      "title": "L'art du crime",
+      "subtitle": "Une mort galante - 2",
+      "description": "L'enquête se poursuit mais la différence d'approche de Florence et Antoine complique l'enquête. De plus, la présence d'un ex petit ami de Florence ne fait que compliquer les investigations en cours. La victime menait-elle une double existence ? Quel esthète criminel pouvait lui en vouloir au point de l'égorger au pied de l'une des œuvres majeures du Louvre ? Engoncé dans ses méthodes expéditives héritées de la PJ dont il a été écarté, Antoine trépigne. Petit à petit, dans les couloirs du prestigieux établissement, ils découvrent un indice majeur...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "0.3.0/1",
+        "onscreen": "S01E04"
+      }
+    },
+    {
+      "start": "2027-01-05T15:25:00+00:00",
+      "stop": "2027-01-05T16:25:00+00:00",
+      "channel": "France 3",
+      "title": "Candice Renoir",
+      "subtitle": "Est assez riche qui ne doit rien",
+      "description": "Une femme d'une quarantaine d'années est morte de détresse respiratoire au volant de sa voiture. Candice décèle sur la victime la présence d'un poison.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Candice Renoir",
+      "episode_nums": {
+        "xmltv_ns": "0.5.0/1",
+        "onscreen": "S01E06"
+      }
+    },
+    {
+      "start": "2027-01-05T20:05:00+00:00",
+      "stop": "2027-01-05T21:42:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "L'art du crime",
+      "subtitle": "Le serment de David",
+      "description": "Le serment de David Scène macabre au musée Grévin : dans la baignoire du célèbre révolutionnaire Marat se trouve... un véritable cadavre ! Celui d'un historien spécialiste du peintre Jacques-Louis David. Pour démasquer le meurtrier, Antoine Verlay et Florence Chassagne doivent infiltrer un colloque d'historiens de l'art en se faisant passer pour un couple.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "8.1.0/1",
+        "onscreen": "S09E02"
+      }
+    },
+    {
+      "start": "2027-01-05T20:10:00+00:00",
+      "stop": "2027-01-05T21:00:00+00:00",
+      "channel": "France 3",
+      "title": "Tom et Lola",
+      "subtitle": "Obsession",
+      "description": "Un corps entièrement tatoué est retrouvé sur une plage de Toulon. Son identité intrigue, mais ce sont surtout les symboles gravés sur sa peau qui interrogent. En les décryptant, Tom et Lola réalisent que leur victime s'était lancée dans une enquête avant de mourir. Mais jusqu'où cette quête l'avait-elle mené ?",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tom et Lola",
+      "episode_nums": {
+        "xmltv_ns": "2.10.0/1",
+        "onscreen": "S03E11"
+      }
+    },
+    {
+      "start": "2027-01-05T21:00:00+00:00",
+      "stop": "2027-01-05T21:50:00+00:00",
+      "channel": "France 3",
+      "title": "Tom et Lola",
+      "subtitle": "Le dernier Evangile",
+      "description": "Une jeune femme est découverte sans vie dans la médiathèque de Toulon. Le manuscrit du XVe siècle qu'elle étudiait a disparu. Très vite, Tom et Lola comprennent que ce vol dépasse tout ce qu'ils imaginaient : il pourrait s'agir du dernier évangile de Marie-Madeleine, un texte capable de bouleverser l'histoire de la chrétienté...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Tom et Lola",
+      "episode_nums": {
+        "xmltv_ns": "2.11.0/1",
+        "onscreen": "S03E12"
       }
     }
   ]
