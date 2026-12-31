@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T16:38:58.602347+00:00",
-  "window_start": "2026-12-30",
-  "window_end": "2027-01-06",
+  "generated_at": "2026-12-31T13:23:01.640470+00:00",
+  "window_start": "2026-12-31",
+  "window_end": "2027-01-07",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,40 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 41,
+  "count": 50,
   "programmes": [
-    {
-      "start": "2026-12-30T13:05:00+00:00",
-      "stop": "2026-12-30T14:41:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "L'art du crime",
-      "subtitle": "Mourir avec Cézanne",
-      "description": "Mourir avec Cézanne Une professeure de dessin, grande admiratrice de Cézanne, est assassinée dans son atelier parisien.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "L'Art du crime",
-      "episode_nums": {
-        "xmltv_ns": "8.0.0/1",
-        "onscreen": "S09E01"
-      }
-    },
-    {
-      "start": "2026-12-30T14:50:00+00:00",
-      "stop": "2026-12-30T16:25:00+00:00",
-      "channel": "France 3",
-      "title": "Commissaire Dupin",
-      "subtitle": "Triple meurtre aux Glénan",
-      "description": "Le commissaire Dupin mène l'enquête sur la mort de trois hommes, liés par un projet immobilier dans une zone protégée de l'archipel des Glénan.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "telefilm",
-      "serie": null,
-      "episode_nums": {
-        "xmltv_ns": "0.1.0/1",
-        "onscreen": "S01E02"
-      }
-    },
     {
       "start": "2026-12-31T01:00:00+00:00",
       "stop": "2026-12-31T02:35:00+00:00",
@@ -617,7 +585,7 @@
       "channel": "TV5 Monde",
       "title": "L'art du crime",
       "subtitle": "Le serment de David",
-      "description": "Le serment de David Scène macabre au musée Grévin : dans la baignoire du célèbre révolutionnaire Marat se trouve... un véritable cadavre ! Celui d'un historien spécialiste du peintre Jacques-Louis David. Pour démasquer le meurtrier, Antoine Verlay et Florence Chassagne doivent infiltrer un colloque d'historiens de l'art en se faisant passer pour un couple.",
+      "description": "Le serment de David Scène macabre au musée Grévin : dans la baignoire du célèbre révolutionnaire Marat se trouve... un véritable cadavre .",
       "category": "Crime",
       "icon": "",
       "origine": "serie",
@@ -657,6 +625,182 @@
       "episode_nums": {
         "xmltv_ns": "2.11.0/1",
         "onscreen": "S03E12"
+      }
+    },
+    {
+      "start": "2027-01-06T00:10:00+00:00",
+      "stop": "2027-01-06T01:02:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Caïn",
+      "subtitle": "Larmes de combat",
+      "description": "Rien n'est réglé entre le trio amoureux composé de Caïn, Legrand et Lucie... Dans cette équation à trois inconnus, il y en a un de trop ! Et cerise sur le gâteau, cette enquête attise encore un peu plus la tension dans les relations entre Lucie et Caïn parce que la victime est un militaire et que pour Lucie, l'armée était sa famille d'adoption. Caïn a beau promettre qu'il va mettre de côté ses origines anarchistes, Lucie ne le trouve pas très crédible. La seule chose qui va la détendre un peu est la présence de son ancien chef de section, quand Lucie avait fait l'école militaire, Marie Saint-Hilaire. C'est elle qui doit leur faciliter le travail d'enquête au sein du régiment... Enfin ça, Caïn n'y croit pas vraiment.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Caïn",
+      "episode_nums": {
+        "xmltv_ns": "7.0.0/1",
+        "onscreen": "S08E01"
+      }
+    },
+    {
+      "start": "2027-01-06T01:02:00+00:00",
+      "stop": "2027-01-06T01:59:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Caïn",
+      "subtitle": "Prédictions",
+      "description": "Une voyante, Sandra Vernon, débarque au SRPJ pour déposer... Elle a été témoin d'un meurtre... dans une de ses visions ! Cela fait beaucoup rire Caïn jusqu'au moment où le témoignage coïncide avec une disparition réelle. Nos policiers vont très vite avoir un suspect, un garagiste qui collectionne les femmes comme d'autres les voitures... et un cadavre ! Mais comment prouver sa culpabilité, alors qu'elle ne repose que sur les sciences occultes et que la science de la médecine légale bute sur un os ! Un second crime va permettre à Caïn de retrouver un peu de clairvoyance dans cette affaire décidément très étrange... Caïn, le matérialiste, ne résistera pas, en tout cas, à son désir de questionner Sandra sur son avenir avec Lucie.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Caïn",
+      "episode_nums": {
+        "xmltv_ns": "7.1.0/1",
+        "onscreen": "S08E02"
+      }
+    },
+    {
+      "start": "2027-01-06T08:15:00+00:00",
+      "stop": "2027-01-06T09:46:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Les petits meurtres d'Agatha Christie",
+      "subtitle": "Le vallon",
+      "description": "Gréco et Max enquêtent dans une clinique de chirurgie esthétique où se fait opérer la jet-set du monde entier, dans le plus grand secret. Un jeune chirurgien a été assassiné, puis c'est au tour du grand patron d'être tué par balle. Que cache la luxueuse clinique du Docteur Rivière ? Rose est très embarrassée car sa propre mère, la richissime Barbara Bellecour, se retrouve sur la liste des suspects. Barbara était en effet non seulement la fidèle patiente mais une des maîtresses du Docteur Rivière.",
+      "category": "Mystery",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Les Petits Meurtres",
+      "episode_nums": {
+        "xmltv_ns": "2.2.0/1",
+        "onscreen": "S03E03"
+      }
+    },
+    {
+      "start": "2027-01-06T08:42:00+00:00",
+      "stop": "2027-01-06T09:39:00+00:00",
+      "channel": "Tipik",
+      "title": "L'art du crime",
+      "subtitle": "Une mort galante - 1",
+      "description": "L'Office central de lutte contre le trafic des biens culturels mène l'enquête sur le meurtre d'un étudiant lors d'une fête organisée dans les sous-sols d'une prestigieuse école d'art parisienne. Florence Chassagne est contactée par le commandant Prado afin d'aider Antoine Verlay. Leur collaboration n'enthousiasme guère le jeune policier. Pourtant, Florence apporte un éclairage précieux lors des premières investigations. Lorsqu'il apparaît que le défunt avait subtilisé deux oeuvres de Watteau, sa théorie bouscule les certitudes d'Antoine. Parallèlement, les difficultés de Pierre Chassagne s'accroissent. Il se tourne alors vers sa fille mais celle-ci entend se protéger maintenant qu'elle commence à surmonter ses récurrentes difficultés psychologiques...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "0.2.0/1",
+        "onscreen": "S01E03"
+      }
+    },
+    {
+      "start": "2027-01-06T09:39:00+00:00",
+      "stop": "2027-01-06T10:40:00+00:00",
+      "channel": "Tipik",
+      "title": "L'art du crime",
+      "subtitle": "Une mort galante - 2",
+      "description": "L'enquête se poursuit mais la différence d'approche de Florence et Antoine complique l'enquête. De plus, la présence d'un ex petit ami de Florence ne fait que compliquer les investigations en cours. La victime menait-elle une double existence ? Quel esthète criminel pouvait lui en vouloir au point de l'égorger au pied de l'une des œuvres majeures du Louvre ? Engoncé dans ses méthodes expéditives héritées de la PJ dont il a été écarté, Antoine trépigne. Petit à petit, dans les couloirs du prestigieux établissement, ils découvrent un indice majeur...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "0.3.0/1",
+        "onscreen": "S01E04"
+      }
+    },
+    {
+      "start": "2027-01-06T13:05:00+00:00",
+      "stop": "2027-01-06T14:41:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "L'art du crime",
+      "subtitle": "Le serment de David",
+      "description": "Le serment de David Scène macabre au musée Grévin : dans la baignoire du célèbre révolutionnaire Marat se trouve... un véritable cadavre .",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "8.1.0/1",
+        "onscreen": "S09E02"
+      }
+    },
+    {
+      "start": "2027-01-06T13:20:00+00:00",
+      "stop": "2027-01-06T14:25:00+00:00",
+      "channel": "France 3",
+      "title": "Candice Renoir",
+      "subtitle": "Malheur à celui par qui le scandale arrive",
+      "description": "Un adolescent est retrouvé assassiné en possession de cannabis. Antoine avance la thèse du trafic qui a mal tourné, mais Candice privilégie une autre hypothèse.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Candice Renoir",
+      "episode_nums": {
+        "xmltv_ns": "0.6.0/1",
+        "onscreen": "S01E07"
+      }
+    },
+    {
+      "start": "2027-01-06T14:17:00+00:00",
+      "stop": "2027-01-06T15:17:00+00:00",
+      "channel": "La Une",
+      "title": "L'art du crime",
+      "subtitle": "Une oeuvre au noir - 1",
+      "description": "Au musée du Louvre, à Paris, Delphine, une jeune conférencière, s'écroule devant le tableau : « Le Radeau de la Méduse ». Du cyanure a été versé dans son thé. L'enquête est menée par le policier Antoine Verlay et la spécialiste de l'art, Florence Chassagne. Cette dernière est persuadée que le meurtre est lié à la grande toile exécutée par Théodore Géricault au début du XIXe siècle. Peu après Fabien, l'amant de Delphine, est poignardé près de la tombe du peintre au Père La Chaise.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "0.4.0/1",
+        "onscreen": "S01E05"
+      }
+    },
+    {
+      "start": "2027-01-06T14:25:00+00:00",
+      "stop": "2027-01-06T15:30:00+00:00",
+      "channel": "France 3",
+      "title": "Candice Renoir",
+      "subtitle": "La fin justifie les moyens",
+      "description": "Antoine est réquisitionné par la Brigade de recherche et d'intervention pour une enquête sur une série de braquages et Candice enquête sur un meurtre.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Candice Renoir",
+      "episode_nums": {
+        "xmltv_ns": "0.7.0/1",
+        "onscreen": "S01E08"
+      }
+    },
+    {
+      "start": "2027-01-06T15:17:00+00:00",
+      "stop": "2027-01-06T16:18:00+00:00",
+      "channel": "La Une",
+      "title": "L'art du crime",
+      "subtitle": "Une oeuvre au noir - 2",
+      "description": "L'enquête sur la mort de la conférencière, Delphine Etiembe, se poursuit avec l'arrestation d'une schizophrène, Emilie Bazin. Cette dernière travaillait à la restauration du « Radeau de la Méduse » et n'appréciait pas que Delphine et Jacques, son mari, eussent sous-estimé la dégradation de l'œuvre et se fussent moqués d'elle. Emilie était aussi en contact avec Arthur, le fils des Etiembe, mais le capitaine Verlay doute de la culpabilité de la jeune femme.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "0.5.0/1",
+        "onscreen": "S01E06"
+      }
+    },
+    {
+      "start": "2027-01-06T15:30:00+00:00",
+      "stop": "2027-01-06T16:25:00+00:00",
+      "channel": "France 3",
+      "title": "Candice Renoir",
+      "subtitle": "La vérité sort de la bouche des enfants",
+      "description": "Candice enquête sur l'agression d'un entraîneur de rugby, qui aurait pu être la victime d'une vengeance. Le coach cachait toutefois quelques secrets.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Candice Renoir",
+      "episode_nums": {
+        "xmltv_ns": "1.0.0/1",
+        "onscreen": "S02E01"
       }
     }
   ]
