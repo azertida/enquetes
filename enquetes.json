@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T16:57:47.885631+00:00",
-  "window_start": "2027-01-01",
-  "window_end": "2027-01-08",
+  "generated_at": "2027-01-02T12:33:03.154056+00:00",
+  "window_start": "2027-01-02",
+  "window_end": "2027-01-09",
   "source": "Pickx via iptv-org/epg",
   "channels": [
     "France 2",
@@ -13,98 +13,8 @@
   ],
   "missing_channels": [],
   "series_count": 66,
-  "count": 54,
+  "count": 63,
   "programmes": [
-    {
-      "start": "2027-01-01T00:50:00+00:00",
-      "stop": "2027-01-01T02:20:00+00:00",
-      "channel": "France 3",
-      "title": "Brigade du fleuve - Le prix à payer",
-      "subtitle": "",
-      "description": "Un critique d'art et une galériste sont retrouvés dans la cabine d'un bateau dérivant sur la Loire, morts après avoir été forcés d'ingurgiter de la peinture. Si les premiers éléments de l'enquête tendent vers la thèse du crime passionnel, les membres de la brigade fluviale prennent vite conscience que l'affaire est plus complexe qu'il n'y parait. Creusant le passé des deux victimes, ils découvrent que, loin de partager une relation intime, elles vivaient dans un rapport de domination/soumission, le chantage du premier forçant la seconde à organiser à son corps défendant des soirées au cours desquelles il pouvait laisser libre cours à ses pulsions les plus malsaines...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Brigade du fleuve",
-      "episode_nums": {}
-    },
-    {
-      "start": "2027-01-01T02:20:00+00:00",
-      "stop": "2027-01-01T03:50:00+00:00",
-      "channel": "France 3",
-      "title": "Brigade du fleuve - Sacrifices",
-      "subtitle": "",
-      "description": "Le corps sans vie de l'entraîneur d'un club de natation local est découvert sur les berges du Cher, provoquant une onde de choc parmi ses élèves. Cependant, son principal rival, Nicolas Chevalier, un ancien athlète aux méthodes très controversées que Katia connaît bien, ne semble pas du tout affecté par cette tragédie. Alors que la brigade commence ses investigations pour élucider ce crime mystérieux, les enquêteurs découvrent rapidement que ce meurtre sordide cache des enjeux bien plus sombres qu'une simple rivalité sportive...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Brigade du fleuve",
-      "episode_nums": {}
-    },
-    {
-      "start": "2027-01-01T20:10:00+00:00",
-      "stop": "2027-01-01T21:00:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Les survivants",
-      "description": "Le corps d'un père de famille est retrouvé en pleine forêt, tué par une flèche. L'affaire se corse pour nos enquêteurs lorsqu'ils découvrent que la victime était adepte du survivalisme.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "6.5.0/1",
-        "onscreen": "S07E06"
-      }
-    },
-    {
-      "start": "2027-01-01T21:00:00+00:00",
-      "stop": "2027-01-01T21:55:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "La part du diable",
-      "description": "Le cadavre d'un homme étrangement mutilé est retrouvé dans un centre de données. L'enquête met progressivement Astrid et Raphaëlle sur la piste d'un mystérieux pacte faustien...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "5.5.0/1",
-        "onscreen": "S06E06"
-      }
-    },
-    {
-      "start": "2027-01-01T21:55:00+00:00",
-      "stop": "2027-01-01T22:50:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Immortel",
-      "description": "Un homme est découvert mort dans un parc, apparemment suicidé malgré des blessures étranges. Deux enquêtrices doivent élucider un mystère défiant science et morale.",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "3.3.0/1",
-        "onscreen": "S04E04"
-      }
-    },
-    {
-      "start": "2027-01-01T22:50:00+00:00",
-      "stop": "2027-01-01T23:40:00+00:00",
-      "channel": "France 2",
-      "title": "Astrid et Raphaëlle",
-      "subtitle": "Sacrifice du fou",
-      "description": "Au cours d'un prestigieux tournoi d'échecs, l'un des joueurs favoris s'effondre en plein match, foudroyé par un poison ! Astrid et Raphaëlle prennent alors conscience qu'elles sont au cœur d'une sanglante partie d'échecs grandeur nature...",
-      "category": "Crime",
-      "icon": "",
-      "origine": "serie",
-      "serie": "Astrid et Raphaëlle",
-      "episode_nums": {
-        "xmltv_ns": "3.4.0/1",
-        "onscreen": "S04E05"
-      }
-    },
     {
       "start": "2027-01-02T20:10:00+00:00",
       "stop": "2027-01-02T21:40:00+00:00",
@@ -868,6 +778,243 @@
       "episode_nums": {
         "xmltv_ns": "6.2.0/1",
         "onscreen": "S07E03"
+      }
+    },
+    {
+      "start": "2027-01-08T08:51:00+00:00",
+      "stop": "2027-01-08T09:51:00+00:00",
+      "channel": "Tipik",
+      "title": "L'art du crime",
+      "subtitle": "Une ombre au tableau: Partie 1",
+      "description": "Le capitaine et l'historienne de l'art enquêtent sur le vol d'une copie d'un tableau. L'affaire est d'autant plus mystérieuse que le propriétaire de cette contrefaçon d'une oeuvre de Claude Monet a été assassiné. Les deux enquêteurs se demandent pourquoi commettre un crime pour une banale imitation. Ils se retrouvent bientot sur les traces d'un copiste de talent, dont la vie ressemble etrangement a celle du maitre.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "1.0.0/1",
+        "onscreen": "S02E01"
+      }
+    },
+    {
+      "start": "2027-01-08T09:51:00+00:00",
+      "stop": "2027-01-08T10:52:00+00:00",
+      "channel": "Tipik",
+      "title": "L'art du crime",
+      "subtitle": "Une Ombre au Tableau: Partie 2",
+      "description": "Alors que Pardo reste injoignable, Antoine pense avoir decouvert le mobile du crime. Frederic Roussel etait sans doute au courant que sa femme le trompait.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "1.1.0/1",
+        "onscreen": "S02E02"
+      }
+    },
+    {
+      "start": "2027-01-08T13:05:00+00:00",
+      "stop": "2027-01-08T13:57:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Caïn",
+      "subtitle": "Larmes de combat",
+      "description": "Rien n'est réglé entre le trio amoureux composé de Caïn, Legrand et Lucie... Dans cette équation à trois inconnus, il y en a un de trop ! Et cerise sur le gâteau, cette enquête attise encore un peu plus la tension dans les relations entre Lucie et Caïn parce que la victime est un militaire et que pour Lucie, l'armée était sa famille d'adoption. Caïn a beau promettre qu'il va mettre de côté ses origines anarchistes, Lucie ne le trouve pas très crédible. La seule chose qui va la détendre un peu est la présence de son ancien chef de section, quand Lucie avait fait l'école militaire, Marie Saint-Hilaire. C'est elle qui doit leur faciliter le travail d'enquête au sein du régiment... Enfin ça, Caïn n'y croit pas vraiment.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Caïn",
+      "episode_nums": {
+        "xmltv_ns": "7.0.0/1",
+        "onscreen": "S08E01"
+      }
+    },
+    {
+      "start": "2027-01-08T13:20:00+00:00",
+      "stop": "2027-01-08T14:25:00+00:00",
+      "channel": "France 3",
+      "title": "Candice Renoir",
+      "subtitle": "L'homme est un loup pour l'homme",
+      "description": "Une adolescente de 17 ans signale la disparition de sa mère, une vétérinaire qui menait des actions spectaculaires pour défendre la cause animale.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Candice Renoir",
+      "episode_nums": {
+        "xmltv_ns": "1.4.0/1",
+        "onscreen": "S02E05"
+      }
+    },
+    {
+      "start": "2027-01-08T13:57:00+00:00",
+      "stop": "2027-01-08T14:56:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Caïn",
+      "subtitle": "Prédictions",
+      "description": "Une voyante, Sandra Vernon, débarque au SRPJ pour déposer... Elle a été témoin d'un meurtre... dans une de ses visions ! Cela fait beaucoup rire Caïn jusqu'au moment où le témoignage coïncide avec une disparition réelle. Nos policiers vont très vite avoir un suspect, un garagiste qui collectionne les femmes comme d'autres les voitures... et un cadavre ! Mais comment prouver sa culpabilité, alors qu'elle ne repose que sur les sciences occultes et que la science de la médecine légale bute sur un os ! Un second crime va permettre à Caïn de retrouver un peu de clairvoyance dans cette affaire décidément très étrange... Caïn, le matérialiste, ne résistera pas, en tout cas, à son désir de questionner Sandra sur son avenir avec Lucie.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Caïn",
+      "episode_nums": {
+        "xmltv_ns": "7.1.0/1",
+        "onscreen": "S08E02"
+      }
+    },
+    {
+      "start": "2027-01-08T14:18:00+00:00",
+      "stop": "2027-01-08T15:13:00+00:00",
+      "channel": "La Une",
+      "title": "L'art du crime",
+      "subtitle": "Un homme blessé - 1",
+      "description": "Le duo Antoine Verlay et Florence Chassagne se lancent sur les traces d'un mystérieux interlocuteur qui prend un malin plaisir à les entraîner dans un jeu de piste autour de l'oeuvre du peintre Gustave Courbet. Mais à chaque énigme résolue, ils trouvent un nouveau cadavre. Une question subsiste tout au long de ce macabre divertissement : pourquoi le meurtrier s'adresse-t-il personnellement à Antoine ? Ce dernier ne tarde d'ailleurs pas à faire des découvertes surprenantes sur son passé...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "1.2.0/1",
+        "onscreen": "S02E03"
+      }
+    },
+    {
+      "start": "2027-01-08T14:25:00+00:00",
+      "stop": "2027-01-08T15:25:00+00:00",
+      "channel": "France 3",
+      "title": "Candice Renoir",
+      "subtitle": "L'habit ne fait pas le moine",
+      "description": "Candice enquête sur le meurtre d'une quadragénaire, retrouvée dans une réserve naturelle de la région. La victime faisait partie d'une congrégation religieuse.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Candice Renoir",
+      "episode_nums": {
+        "xmltv_ns": "1.5.0/1",
+        "onscreen": "S02E06"
+      }
+    },
+    {
+      "start": "2027-01-08T15:13:00+00:00",
+      "stop": "2027-01-08T16:12:00+00:00",
+      "channel": "La Une",
+      "title": "L'art du crime",
+      "subtitle": "Un homme blessé - 2",
+      "description": "L'enquête a des retombées sur les proches d'Antoine, indirectement menacés par Jérôme Kalanski, qui rend visite à sa femme et ses enfants. Cette dernière est en colère et demande à Antoine de prendre de la distance avec son travail. Jérôme semble en savoir long sur le passé du capitaine. Il déclare avoir ses sources à la PJ...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "L'Art du crime",
+      "episode_nums": {
+        "xmltv_ns": "1.3.0/1",
+        "onscreen": "S02E04"
+      }
+    },
+    {
+      "start": "2027-01-08T15:25:00+00:00",
+      "stop": "2027-01-08T16:25:00+00:00",
+      "channel": "France 3",
+      "title": "Candice Renoir",
+      "subtitle": "La plus belle fille ne peut donner que ce qu'elle a",
+      "description": "Candice mène l'enquête dans un camping, qui loue des bungalows à des personnes dans le besoin, après que le cadavre d'une femme est rejeté par la mer.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Candice Renoir",
+      "episode_nums": {
+        "xmltv_ns": "1.6.0/1",
+        "onscreen": "S02E07"
+      }
+    },
+    {
+      "start": "2027-01-08T19:58:00+00:00",
+      "stop": "2027-01-08T21:40:00+00:00",
+      "channel": "La Une",
+      "title": "Le voyageur - La permission de minuit",
+      "subtitle": "",
+      "description": "Sans attache, Thomas Bareski n'est pas seulement un homme pas comme les autres, mais surtout un policier hors norme qui va jusqu'à modifier son mode de vie pour mener à bien sa mission. Depuis trois ans, Bareski s'est mis en disponibilité de la Police et s'est affranchi des codes de la société de consommation pour suivre les meurtriers partout où ils se trouvent. Itinérant, sa maison c'est son Van, il parvient à se nourrir grâce à la chasse, la pêche, et à sa parfaite connaissance de la nature. Lorsque son van arrive au Pays d'Arles pour enquêter sur le meurtre d'une jeune femme, Bareski a la certitude que cette dernière est la troisième victime d'un tueur qui sévit depuis 2012 dans la région. Mais cette fois, il ne sera pas le seul à vouloir retrouver ce criminel, une femme, énigmatique, se joindra à lui.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Le Voyageur",
+      "episode_nums": {}
+    },
+    {
+      "start": "2027-01-08T20:10:00+00:00",
+      "stop": "2027-01-08T21:00:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Sati",
+      "description": "Lakshmi Chandra, une danseuse d'origine indienne, a disparu. La porte de son appartement a été retrouvée enfoncée et le logement en partie saccagé. Un voisin a aperçu deux hommes partir en trombe dans une camionnette bleue. Sur place, des traces de sang sont également relevées. Leur analyse ADN permet d'établir l'identité d'un des agresseurs supposés. Le seul problème est que l'homme, membre d'un dangereux gang tamoul, est mort depuis trois ans. Reste une question : Lakshmi Chandra a-t-elle été victime d'un kidnapping ou d'un meurtre ? L'enquête d'Astrid et Raphaëlle révèle bientôt que l'artiste vivait depuis peu sous une nouvelle identité...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "6.6.0/1",
+        "onscreen": "S07E07"
+      }
+    },
+    {
+      "start": "2027-01-08T21:00:00+00:00",
+      "stop": "2027-01-08T21:50:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "La Veuve",
+      "description": "Un homme est retrouvé mort guillotiné en plein Paris. Très vite, l'affaire se corse pour nos deux héroïnes lorsqu'un nouveau crime est perpétré avec la guillotine. Pour retrouver le meurtrier, un jeu de piste macabre se met en place...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "5.6.0/1",
+        "onscreen": "S06E07"
+      }
+    },
+    {
+      "start": "2027-01-08T21:50:00+00:00",
+      "stop": "2027-01-08T22:45:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "La passagère du temps",
+      "description": "Un célèbre activiste écologique est assassiné en public par une jeune femme, immédiatement arrêtée. L'affaire se corse pour nos héroïnes quand la criminelle prétend venir du futur...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "3.5.0/1",
+        "onscreen": "S04E06"
+      }
+    },
+    {
+      "start": "2027-01-08T22:45:00+00:00",
+      "stop": "2027-01-08T23:50:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "L'Ankou",
+      "description": "L'héritier d'une riche famille bretonne est retrouvé mort dans un bar. Problème : il est déjà mort deux ans auparavant ! Raphaëlle et Astrid se déplacent en Bretagne afin de percer les secrets les plus sombres de cette illustre famille...",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "3.6.0/1",
+        "onscreen": "S04E07"
+      }
+    },
+    {
+      "start": "2027-01-08T23:50:00+00:00",
+      "stop": "2027-01-09T00:40:00+00:00",
+      "channel": "France 2",
+      "title": "Astrid et Raphaëlle",
+      "subtitle": "Immortel",
+      "description": "Un homme est découvert mort dans un parc, apparemment suicidé malgré des blessures étranges. Deux enquêtrices doivent élucider un mystère défiant science et morale.",
+      "category": "Crime",
+      "icon": "",
+      "origine": "serie",
+      "serie": "Astrid et Raphaëlle",
+      "episode_nums": {
+        "xmltv_ns": "3.3.0/1",
+        "onscreen": "S04E04"
       }
     }
   ]
